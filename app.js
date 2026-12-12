@@ -22,6 +22,7 @@
   var showAllCards = true;   /* the left panel always shows the whole deck */
   var byId = {};
   var build = [];
+  var turnStart = [];   /* the sentence as it stood when this turn began */
   var attempts = [];
   var roundTotal = 0;
   var longest = 0;
@@ -398,7 +399,14 @@
     var empty = build.length === 0;
     var who = game ? SEATS[game.active].name : 'the player';
     $('score').textContent = empty ? '0' : (r.legal ? r.score : '0');
-    $('scorelabel').textContent = empty ? 'points this turn' : (r.legal ? 'points for ' + who : 'no legal sentence, no points');
+    var carried = empty ? 0 : build.filter(function (id) { return turnStart.indexOf(id) === -1; }).length;
+    var label = 'points this turn';
+    if (!empty) {
+      if (!r.legal) label = 'no legal sentence, no points';
+      else if (build.length > carried && carried > 0) label = 'points for ' + who + ' — ' + carried + ' of these cards were already on the table';
+      else label = 'points for ' + who;
+    }
+    $('scorelabel').textContent = label;
 
     var clash = $('clash');
     if (!empty && !r.legal && r.primary) {
@@ -584,29 +592,39 @@
 
   function endTurn() {
     if (!game || game.done || !build.length) return;
+    /* Only the cards placed since the turn began count as this player's own;
+       everything already on the table belongs to earlier players. */
+    var pending = build.filter(function (id) { return turnStart.indexOf(id) === -1; });
+    if (!pending.length) return;
     var r = currentResult();
     var player = game.active;
     attempts.push({
       turn: game.turn + 1,
       player: player,
       ids: build.slice(),
+      own: pending.slice(),
       legal: r.legal,
       score: r.legal ? r.score : 0,
       oneLine: r.oneLine || 'Legal.',
       bd: r.breakdown
     });
     if (r.legal) {
+      /* A sentence that stays legitimate stays on the table, and the player
+         who extends it scores every card in it — the earlier players' cards
+         plus their own. */
       game.scores[player] += r.score;
       roundTotal += r.score;
       bestTurn = Math.max(bestTurn, r.score);
       longest = Math.max(longest, build.length);
-      /* the cards in a legal sentence leave that player's hand */
-      game.hands[player] = game.hands[player].filter(function (id) { return build.indexOf(id) === -1; });
+      pending.forEach(function (id) { game.owner[id] = player; });
+      game.hands[player] = game.hands[player].filter(function (id) { return pending.indexOf(id) === -1; });
+    } else {
+      /* A broken sentence takes this player's new cards back; the table
+         returns to the sentence it had before the turn. */
+      build = turnStart.slice();
     }
-    /* A rejected sentence never takes cards off the table for good: they go
-       back to the hand and the turn passes. */
-    build = [];
     topUpHand(player);
+    turnStart = build.slice();
     game.turn += 1;
     if (game.turn >= TURNS_PER_ROUND) {
       game.done = true;
@@ -669,6 +687,7 @@
     });
     game = {
       hands: hands,
+      owner: {},
       scores: [0, 0, 0, 0],
       active: 0,
       turn: 0,
@@ -676,7 +695,7 @@
       pool: pool,
       dealtThisTurn: 0
     };
-    build = []; attempts = []; roundTotal = 0; longest = 0; bestTurn = 0;
+    build = []; turnStart = []; attempts = []; roundTotal = 0; longest = 0; bestTurn = 0;
     render();
   }
 
