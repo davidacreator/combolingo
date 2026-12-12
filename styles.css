@@ -675,3 +675,84 @@ h1 em { font-weight: 500; }
 .wordorder dt { font: 600 11px/1.3 var(--display); margin-top: 6px; }
 .wordorder dd { margin: 1px 0 0; font-size: 11.5px; color: var(--muted); line-height: 1.4; }
 .wordorder dd i { color: var(--ink); font-style: normal; opacity: .8; }
+
+/* ============================================================
+   card colour: three quarters the language, one quarter the group
+   ============================================================ */
+:root {
+  --langc-ES: #b8860b; --lt-ES: #f8ecc9;
+  --langc-FR: #2f5fa8; --lt-FR: #dce6f6;
+  --langc-IT: #1f7a4d; --lt-IT: #d9efe3;
+  --langc-DE: #5c6670; --lt-DE: #e4e7ea;
+  --langc-EN: #9c3b5a; --lt-EN: #f3dde3;
+  --langc-JA: #b0468a; --lt-JA: #f8deee;
+  --langc-ZH: #0f6f74; --lt-ZH: #d7eeef;
+  --langc-DA: #5f7d2a; --lt-DA: #e6edd4;
+  --langc-PIC: #23707f; --lt-PIC: #dbeaed;
+  --bt-verb: #c0705c; --bt-pronoun: #9b86bf; --bt-noun: #6aa48c; --bt-detadj: #c9a24b;
+  --bt-connector: #7fa7c6; --bt-phrase: #b99a76; --bt-expression: #c887ab; --bt-image: #6cabb4;
+}
+[data-theme="dark"] {
+  --langc-ES: #d9ac3f; --lt-ES: #463a1f;
+  --langc-FR: #6f97d6; --lt-FR: #26334a;
+  --langc-IT: #5fae85; --lt-IT: #234135;
+  --langc-DE: #97a2ad; --lt-DE: #333a41;
+  --langc-EN: #cf8199; --lt-EN: #452b34;
+  --langc-JA: #d78bb8; --lt-JA: #45263a;
+  --langc-ZH: #58b4b9; --lt-ZH: #1d3d3f;
+  --langc-DA: #9cb863; --lt-DA: #333d24;
+  --langc-PIC: #58b4c6; --lt-PIC: #1d3a41;
+  --bt-verb: #7a4334; --bt-pronoun: #54457a; --bt-noun: #2f6050; --bt-detadj: #6d5626;
+  --bt-connector: #3d5b74; --bt-phrase: #66503a; --bt-expression: #6d4356; --bt-image: #2b5b62;
+}
+.lang-ES { --langc: var(--langc-ES); --lt: var(--lt-ES); }
+.lang-FR { --langc: var(--langc-FR); --lt: var(--lt-FR); }
+.lang-IT { --langc: var(--langc-IT); --lt: var(--lt-IT); }
+.lang-DE { --langc: var(--langc-DE); --lt: var(--lt-DE); }
+.lang-EN { --langc: var(--langc-EN); --lt: var(--lt-EN); }
+.lang-JA { --langc: var(--langc-JA); --lt: var(--lt-JA); }
+.lang-ZH { --langc: var(--langc-ZH); --lt: var(--lt-ZH); }
+.lang-DA { --langc: var(--langc-DA); --lt: var(--lt-DA); }
+.lang-PIC { --langc: var(--langc-PIC); --lt: var(--lt-PIC); }
+.cat-verb { --bt: var(--bt-verb); }
+.cat-pronoun { --bt: var(--bt-pronoun); }
+.cat-noun { --bt: var(--bt-noun); }
+.cat-detadj { --bt: var(--bt-detadj); }
+.cat-connector { --bt: var(--bt-connector); }
+.cat-phrase { --bt: var(--bt-phrase); }
+.cat-expression { --bt: var(--bt-expression); }
+.cat-image { --bt: var(--bt-image); }
+
+/* the face is three quarters the language's colour, the foot its group's */
+.deckcard, .bc, .handcard {
+  background: linear-gradient(180deg,
+    var(--lt, var(--tint, var(--card))) 0 75%,
+    var(--bt, var(--tint, var(--card))) 75% 100%);
+}
+/* a picture card carries no language, so its group colour fills the face */
+.deckcard.lang-PIC, .bc.lang-PIC, .handcard.lang-PIC { background: var(--tint, var(--card)); }
+
+.langdot {
+  display: inline-block; width: 8px; height: 8px; border-radius: 2px;
+  background: var(--langc, var(--line)); margin-right: 4px; vertical-align: -1px;
+}
+
+/* ---------- a hand card is a small square card with rounded corners ---------- */
+.seatfan { gap: 4px; }
+.handcard {
+  flex: 0 0 auto;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 1px;
+  width: 50px; height: 50px;
+  padding: 3px;
+  box-sizing: border-box;
+  border-radius: 11px;
+  font: 500 9px/1.15 var(--body);
+  text-align: center;
+  overflow: hidden;
+}
+.handcard b { font: 600 9px/1.1 var(--display); max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.handcard .say { max-width: 100%; font: 500 7.5px/1.1 var(--mono); letter-spacing: .01em; opacity: .72; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.handcard em { max-width: 100%; font: 400 7.5px/1.1 var(--body); font-style: normal; opacity: .55; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.handcard img { width: 100%; height: 100%; max-width: none; object-fit: contain; border-radius: 7px; }
+.seat-w .handcard, .seat-e .handcard { width: 54px; height: 54px; }

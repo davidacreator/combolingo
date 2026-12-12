@@ -152,7 +152,7 @@
     var langs = Object.keys(counts);
     var html = '<button class="langchip" data-lang="ALL" aria-pressed="' + (langFilter === 'ALL') + '">All <small>' + pool.length + '</small></button>';
     langs.forEach(function (l) {
-      html += '<button class="langchip" data-lang="' + l + '" aria-pressed="' + (langFilter === l) + '">' + l +
+      html += '<button class="langchip lang-' + l + '" data-lang="' + l + '" aria-pressed="' + (langFilter === l) + '"><i class="langdot"></i>' + l +
         ' <small>' + counts[l] + '</small></button>';
     });
     $('langchips').innerHTML = html;
@@ -241,7 +241,7 @@
     var html = list.map(function (c) {
       var used = build.indexOf(c.id) !== -1;
       var owned = !hand || hand.indexOf(c.id) !== -1;
-      return '<button class="deckcard cat-' + c.group + (used ? ' used' : '') + (owned ? '' : ' dim') + '" data-id="' + c.id + '"' + (used ? ' aria-disabled="true"' : '') +
+      return '<button class="deckcard lang-' + c.lang + ' cat-' + c.group + (used ? ' used' : '') + (owned ? '' : ' dim') + '" data-id="' + c.id + '"' + (used ? ' aria-disabled="true"' : '') +
         ' title="' + (c.img ? 'Picture card · value ' + c.value
           : esc(c.word + ' — ' + c.gloss + ' · ' + LANG_NAMES[c.lang] + ' · value ' + c.value + ' · ' + ComboLingo.groupLabel(c.group))) + '">' +
         (c.img ? '' : '<span class="langtag">' + c.lang + '</span>') +
@@ -330,8 +330,10 @@
       for (var k = 0; k < hand.length; k++) {
         var hc = byId[hand[k]];
         if (!hc) continue;
-        fan += '<span class="handcard cat-' + hc.group + '" title="' + esc(hc.img ? 'picture card' : hc.word + (hc.gloss ? ' — ' + hc.gloss : '')) + '">' +
+        fan += '<span class="handcard lang-' + hc.lang + ' cat-' + hc.group + '" title="' + esc(hc.img ? 'picture card · ' + hc.word
+            : hc.word + (hc.say ? ' [' + hc.say + ']' : '') + (hc.gloss ? ' — ' + hc.gloss : '')) + '">' +
           (hc.img ? '<img src="' + esc(hc.img) + '" alt="">' : '<b>' + esc(hc.word) + '</b>' +
+            (hc.say ? '<span class="say">' + esc(hc.say) + '</span>' : '') +
             (hc.gloss && hc.gloss !== hc.word ? '<em>(' + esc(hc.gloss) + ')</em>' : '')) +
           '</span>';
       }
@@ -354,7 +356,7 @@
     }
     strip.innerHTML = build.map(function (id, i) {
       var c = byId[id];
-      return '<div class="bc cat-' + c.group + '" draggable="true" data-index="' + i + '" data-id="' + id + '" tabindex="0">' +
+      return '<div class="bc lang-' + c.lang + ' cat-' + c.group + '" draggable="true" data-index="' + i + '" data-id="' + id + '" tabindex="0">' +
         '<button class="remove" type="button" title="Remove" aria-label="Remove ' + esc(c.word) + '">×</button>' +
         '<div class="bctop">' +
         (c.img ? '<img class="bcimg" src="' + esc(c.img) + '" alt="" aria-hidden="true">'
