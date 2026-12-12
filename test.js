@@ -47,8 +47,8 @@ const cases = [
 
   // picture cards
   { name: 'Picture verb in English', cards: B('EN-P2', 'EN-I1', 'EN-D1', 'EN-N2'), legal: true, score: 7, note: 'face 7, no bonus' },
-  { name: 'Picture noun and verb in Chinese', cards: B('ZH-P1', 'ZH-I2', 'ZH-D1', 'ZH-I1'), legal: true, score: 36, note: 'face 9 + ZH 3x9' },
-  { name: 'Japanese picture verb, frame B', cards: B('JA-P1', 'JA-N1', 'JA-C2', 'JA-I1'), legal: true, score: 24, note: 'face 6 + JA 3x6' }
+  { name: 'Picture noun and verb in Chinese', cards: B('ZH-P1', 'ZH-I2', 'ZH-D1', 'ZH-I1'), legal: true, score: 15, note: 'face 9 + ZH 2x3; pictures carry no language' },
+  { name: 'Japanese picture verb, frame B', cards: B('JA-P1', 'JA-N1', 'JA-C2', 'JA-I1'), legal: true, score: 9, note: 'face 6 + JA 1x3; pictures carry no language' }
 ];
 
 // synthetic: a card with no A position forces the frame decision
@@ -77,10 +77,10 @@ const imgCards = deck.cards.filter(c => c.group === 'image');
 if (imgCards.length !== 22) { fails++; console.log('FAIL image card count ' + imgCards.length); }
 if (imgCards.some(c => !c.img || !c.word)) { fails++; console.log('FAIL an image card is missing its picture or its word'); }
 const expr = deck.cards.filter(c => c.group === 'expression');
-if (expr.length !== 28) { fails++; console.log('FAIL expression card count ' + expr.length); }
-if (expr.filter(c => c.floats).length !== 14) { fails++; console.log('FAIL floating sayings ' + expr.filter(c => c.floats).length); }
+if (expr.length !== 34) { fails++; console.log('FAIL expression card count ' + expr.length); }
+if (expr.filter(c => c.floats).length !== 17) { fails++; console.log('FAIL floating sayings ' + expr.filter(c => c.floats).length); }
 if (deck.handLimit !== 7) { fails++; console.log('FAIL hand limit ' + deck.handLimit); }
-if (deck.cards.length !== 232) { fails++; console.log('FAIL deck size ' + deck.cards.length); }
+if (deck.cards.length !== 273) { fails++; console.log('FAIL deck size ' + deck.cards.length); }
 
 console.log(fails ? `\n${fails} failing` : '\nall cases pass');
 process.exit(fails ? 1 : 0);

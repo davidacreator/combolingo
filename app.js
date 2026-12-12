@@ -10,7 +10,7 @@
     { key: 'n', cls: 'seat-n', name: 'Player 3', dir: 'north' },
     { key: 'e', cls: 'seat-e', name: 'Player 4', dir: 'east' }
   ];
-  var LANG_NAMES = { ES: 'Spanish', FR: 'French', IT: 'Italian', DE: 'German', EN: 'English', JA: 'Japanese', ZH: 'Chinese' };
+  var LANG_NAMES = { ES: 'Spanish', FR: 'French', IT: 'Italian', DE: 'German', EN: 'English', JA: 'Japanese', ZH: 'Chinese', PIC: 'Picture', DA: 'Danish' };
   var CTX_ABBR = { neutral: 'neu', informal: 'inf', formal: 'fml', polite: 'pol', written: 'wrt' };
   var TENSE_ABBR = { PRES: 'PRE', PAST: 'PST', FUT: 'FUT', COND: 'CND', SUBJ: 'SBJ', IMP: 'IMP', '—': '—', '*': 'any' };
 
@@ -125,7 +125,7 @@
     if (!deck.minCards) deck.minCards = 3;
     HAND = deck.handLimit || 7;
     $('factCards').textContent = deck.cards.length;
-    $('factLangs').textContent = Object.keys(deck.cards.reduce(function (m, c) { m[c.lang] = 1; return m; }, {})).length;
+    $('factLangs').textContent = Object.keys(deck.cards.reduce(function (m, c) { if (c.lang !== 'PIC') m[c.lang] = 1; return m; }, {})).length;
     $('factHand').textContent = HAND;
     $('deckname').textContent = deck.name || 'Loaded deck';
     buildLangChips();
@@ -189,7 +189,7 @@
 
   function cardFace(c) {
     if (c.img) {
-      return '<span class="wordline pic"><img class="cardimg" src="' + esc(c.img) + '" alt="' + esc(c.gloss) + '" loading="lazy"></span>';
+      return '<span class="wordline pic"><img class="cardimg" src="' + esc(c.img) + '" alt="" aria-hidden="true" loading="lazy"></span>';
     }
     return '<span class="wordline"><b class="' + (c.lang === 'JA' ? 'jp' : c.lang === 'ZH' ? 'cn' : '') + '">' + esc(c.word) + '</b>' +
       (c.say ? '<span class="say">' + esc(c.say) + '</span>' : '') +
@@ -226,10 +226,11 @@
       var used = build.indexOf(c.id) !== -1;
       var owned = !hand || hand.indexOf(c.id) !== -1;
       return '<button class="deckcard cat-' + c.group + (used ? ' used' : '') + (owned ? '' : ' dim') + '" data-id="' + c.id + '"' + (used ? ' aria-disabled="true"' : '') +
-        ' title="' + esc(c.word + ' — ' + c.gloss + ' · ' + LANG_NAMES[c.lang] + ' · value ' + c.value + ' · ' + ComboLingo.groupLabel(c.group)) + '">' +
-        '<span class="langtag">' + c.lang + '</span>' +
+        ' title="' + (c.img ? 'Picture card · value ' + c.value
+          : esc(c.word + ' — ' + c.gloss + ' · ' + LANG_NAMES[c.lang] + ' · value ' + c.value + ' · ' + ComboLingo.groupLabel(c.group))) + '">' +
+        (c.img ? '' : '<span class="langtag">' + c.lang + '</span>') +
         cardFace(c) +
-        exHTML(c) +
+        (c.img ? '' : exHTML(c)) +
         '<span class="valuebadge">' + c.value + '</span>' +
         stripHTML(c) +
         '</button>';
@@ -308,14 +309,23 @@
       if (!el) return;
       var hand = game ? game.hands[i] : [];
       var active = !!game && !game.done && game.active === i;
+      /* the seat shows the actual hand: every card that player is holding,
+         tinted by its category, a picture card showing its picture */
       var fan = '';
-      for (var k = 0; k < hand.length; k++) fan += '<i class="cback"></i>';
+      for (var k = 0; k < hand.length; k++) {
+        var hc = byId[hand[k]];
+        if (!hc) continue;
+        fan += '<span class="handcard cat-' + hc.group + '" title="' + esc(hc.img ? 'picture card' : hc.word + (hc.gloss ? ' — ' + hc.gloss : '')) + '">' +
+          (hc.img ? '<img src="' + esc(hc.img) + '" alt="">' : '<b>' + esc(hc.word) + '</b>' +
+            (hc.gloss && hc.gloss !== hc.word ? '<em>' + esc(hc.gloss) + '</em>' : '')) +
+          '</span>';
+      }
       el.className = 'seat ' + s.cls + (active ? ' active' : '') + (game && game.done ? ' done' : '');
       el.innerHTML = '<div class="seattop"><span class="seatname">' + s.name + '</span>' +
         (active ? '<span class="seatbadge">to play</span>' : '') + '</div>' +
         '<div class="seatdir">' + s.dir + ' seat</div>' +
         '<div class="seatscore">' + (game ? game.scores[i] : 0) + '</div>' +
-        '<div class="seatfan" aria-hidden="true">' + fan + '</div>' +
+        '<div class="seatfan">' + fan + '</div>' +
         '<div class="seatcards">' + hand.length + (hand.length === 1 ? ' card' : ' cards') + '</div>';
     });
   }
@@ -332,13 +342,13 @@
       return '<div class="bc cat-' + c.group + '" draggable="true" data-index="' + i + '" data-id="' + id + '" tabindex="0">' +
         '<button class="remove" type="button" title="Remove" aria-label="Remove ' + esc(c.word) + '">×</button>' +
         '<div class="bctop">' +
-        (c.img ? '<img class="bcimg" src="' + esc(c.img) + '" alt="' + esc(c.gloss) + '">'
+        (c.img ? '<img class="bcimg" src="' + esc(c.img) + '" alt="" aria-hidden="true">'
           : '<span class="bcword' + (c.lang === 'JA' ? ' jp' : c.lang === 'ZH' ? ' cn' : '') + '">' + esc(c.word) + '</span>') +
-        '<span class="bclang">' + c.lang + '</span></div>' +
+        (c.img ? '' : '<span class="bclang">' + c.lang + '</span>') + '</div>' +
         (c.say && !c.img ? '<div class="bcsay">' + esc(c.say) + '</div>' : '') +
         (c.img ? '' : '<div class="bcgloss">' + esc(c.gloss) + '</div>') +
-        exHTML(c) +
-        '<div class="bcmeta"><span class="slotbadge">' + esc(slotShort(c)) + '</span>' +
+        (c.img ? '' : exHTML(c)) +
+        '<div class="bcmeta">' + (c.img ? '' : '<span class="slotbadge">' + esc(slotShort(c)) + '</span>') +
         '<span class="bcvalue">face ' + c.value + '</span>' +
         '<span class="arrows"><button class="arrow" type="button" data-dir="-1" aria-label="Move left" title="Move left">‹</button>' +
         '<button class="arrow" type="button" data-dir="1" aria-label="Move right" title="Move right">›</button></span></div>' +

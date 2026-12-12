@@ -20,6 +20,7 @@ SUBJ = {
     "EN": {"1s": "I", "2s": "You", "3s": "He", "1p": "We", "2p": "You", "3p": "They"},
     "JA": {"1s": "わたしは", "2s": "あなたは", "3s": "かれは", "1p": "わたしたちは", "2p": "あなたがたは", "3p": "かれらは"},
     "ZH": {"1s": "我", "2s": "你", "3s": "他", "1p": "我们", "2p": "你们", "3p": "他们"},
+    "DA": {"1s": "Jeg", "2s": "Du", "3s": "Han", "1p": "Vi", "2p": "I", "3p": "De"},
 }
 
 OBJ = {
@@ -31,11 +32,24 @@ OBJ = {
     "go":   {"ES": "a casa", "FR": "à la maison", "IT": "a casa", "DE": "nach Hause", "EN": "home"},
     "want": {"ES": "un café", "FR": "un café", "IT": "un caffè", "DE": "einen Kaffee", "EN": "a coffee"},
 }
+OBJ["write"] = {"ES": "una carta", "FR": "une lettre", "IT": "una lettera",
+                "DE": "einen Brief", "EN": "a letter", "DA": "et brev"}
+OBJ["buy"] = {"ES": "un libro", "FR": "un livre", "IT": "un libro",
+              "DE": "ein Buch", "EN": "a book", "DA": "en bog"}
+OBJ["read"]["DA"] = "en bog"
+OBJ["see"]["DA"] = "havet"
+OBJ["speak"]["DA"] = "dansk"
+OBJ["eat"]["DA"] = "noget"
+OBJ["live"]["DA"] = "her"
+OBJ["go"]["DA"] = "hjem"
+OBJ["want"]["DA"] = "en kaffe"
 
 OBJ_JA = {"read": "ほんを", "see": "うみを", "speak": "にほんごを",
-          "eat": "なにかを", "live": "ここに", "go": "がっこうに", "want": "コーヒーを"}
+          "eat": "なにかを", "live": "ここに", "go": "がっこうに", "want": "コーヒーを",
+          "write": "てがみを", "buy": "ほんを"}
 OBJ_ZH = {"read": "书", "see": "海", "speak": "中文",
-          "eat": "东西", "live": "这里", "go": "家", "want": "咖啡"}
+          "eat": "东西", "live": "这里", "go": "家", "want": "咖啡",
+          "write": "信", "buy": "书"}
 
 RAIN = {"ES": "Llueve mucho hoy.", "FR": "Il pleut beaucoup aujourd'hui.",
         "IT": "Piove molto oggi.", "DE": "Es regnet heute.", "EN": "It rains a lot here.",
@@ -43,16 +57,18 @@ RAIN = {"ES": "Llueve mucho hoy.", "FR": "Il pleut beaucoup aujourd'hui.",
 
 ART = {"ES": {"m": "El", "f": "La"}, "FR": {"m": "Le", "f": "La"},
        "IT": {"m": "Il", "f": "La"}, "DE": {"m": "Der", "f": "Die", "n": "Das"},
-       "EN": {"m": "The", "f": "The", "n": "The"}}
+       "EN": {"m": "The", "f": "The", "n": "The"},
+       "DA": {"m": "Den", "f": "Den", "n": "Det", "c": "Den"}}
 ART_PL = {"ES": {"m": "Los", "f": "Las", "n": "Los"},
           "FR": {"m": "Les", "f": "Les", "n": "Les"},
           "IT": {"m": "I", "f": "Le", "n": "I"},
           "DE": {"m": "Die", "f": "Die", "n": "Die"},
-          "EN": {"m": "The", "f": "The", "n": "The"}}
+          "EN": {"m": "The", "f": "The", "n": "The"},
+       "DA": {"m": "Den", "f": "Den", "n": "Det", "c": "Den"}}
 COPULA = {"ES": "está aquí.", "FR": "est ici.", "IT": "è qui.",
-          "DE": "ist hier.", "EN": "is here."}
+          "DE": "ist hier.", "EN": "is here.", "DA": "er her."}
 COPULA_PL = {"ES": "están aquí.", "FR": "sont ici.", "IT": "sono qui.",
-             "DE": "sind hier.", "EN": "are here."}
+             "DE": "sind hier.", "EN": "are here.", "DA": "er her."}
 
 PRON_VERB = {
     "ES": {"1s": "leo", "2s": "lees", "3s": "lee", "1p": "leemos", "2p": "leéis", "3p": "leen"},
@@ -60,34 +76,39 @@ PRON_VERB = {
     "IT": {"1s": "leggo", "2s": "leggi", "3s": "legge", "1p": "leggiamo", "2p": "leggete", "3p": "leggono"},
     "DE": {"1s": "lese", "2s": "liest", "3s": "liest", "1p": "lesen", "2p": "lest", "3p": "lesen"},
     "EN": {"1s": "read", "2s": "read", "3s": "reads", "1p": "read", "2p": "read", "3p": "read"},
+    "DA": {"1s": "læser", "2s": "læser", "3s": "læser", "1p": "læser", "2p": "læser", "3p": "læser"},
 }
-PRON_OBJ = {"ES": "un libro", "FR": "un livre", "IT": "un libro", "DE": "ein Buch", "EN": "a book"}
+PRON_OBJ = {"ES": "un libro", "FR": "un livre", "IT": "un libro", "DE": "ein Buch", "EN": "a book", "DA": "en bog"}
 
 ADJ = {"ES": "Es muy {w}.", "FR": "C'est très {w}.", "IT": "È molto {w}.",
        "DE": "Das ist sehr {w}.", "EN": "It is very {w}.",
-       "JA": "とても {w} です。", "ZH": "很{w}。"}
+       "JA": "とても {w} です。", "ZH": "很{w}。", "DA": "Han er meget {w}."}
 
 DET = {"ES": "{w} libro está aquí.", "FR": "{w} livre est ici.", "IT": "{w} libro è qui.",
        "DE": "{w} Buch ist hier.", "EN": "{w} book is here.",
-       "JA": "{w} ほん は おもしろい です。", "ZH": "{w}书很好看。"}
+       "JA": "{w} ほん は おもしろい です。", "ZH": "{w}书很好看。", "DA": "{w} bog er god."}
 
 CONN = {
     "and": {"ES": "Yo leo y ella lee.", "FR": "Je lis et elle lit.", "IT": "Io leggo e lei legge.",
             "DE": "Ich lese und sie liest.", "EN": "I read and she reads.",
+            "DA": "Jeg læser og hun læser.",
             "JA": "わたしは ほんを よみます。", "ZH": "我看书和写字。"},
     "but": {"ES": "Quiero ir, pero no puedo.", "FR": "Je veux y aller, mais je ne peux pas.",
             "IT": "Voglio andare, ma non posso.", "DE": "Ich will gehen, aber ich kann nicht.",
             "EN": "I want to go, but I cannot.",
-            "JA": "いきます。でも いそがしいです。", "ZH": "我想去，但是不能去。"},
+            "JA": "いきます。でも いそがしいです。", "ZH": "我想去，但是不能去。",
+            "DA": "Jeg vil gå, men jeg kan ikke."},
     "yesterday": {"ES": "Ayer leí un libro.", "FR": "Hier, j'ai lu un livre.",
                   "IT": "Ieri ho letto un libro.", "DE": "Gestern las ich ein Buch.",
-                  "EN": "Yesterday I read a book.", "ZH": "昨天我看了一本书。"},
+                  "EN": "Yesterday I read a book.", "ZH": "昨天我看了一本书。",
+                  "DA": "I går læste jeg en bog."},
     "particle": {"JA": "{w} ほんを よみます。"},
 }
 
 SAID = {"ES": "«{w}», dijo él.", "FR": "«{w}», dit-il.", "IT": "«{w}», disse lui.",
         "DE": "«{w}», sagte er.", "EN": "«{w}», he said.",
-        "JA": "「{w}」と いいました。", "ZH": "「{w}」，他说。"}
+        "JA": "「{w}」と いいました。", "ZH": "「{w}」，他说。",
+        "DA": "«{w}», sagde han."}
 
 SAY = {"ES": "dice", "FR": "dit", "IT": "dice", "DE": "sagt", "EN": "says",
        "JA": "いいます", "ZH": "说"}
@@ -105,8 +126,12 @@ def verb_kind(gloss):
         return "eat"
     if "live" in g:
         return "live"
-    if "go" in g:
+    if "go" in g or "walk" in g:
         return "go"
+    if "write" in g:
+        return "write"
+    if "buy" in g:
+        return "buy"
     if "rain" in g:
         return "rain"
     return "want"
@@ -189,9 +214,10 @@ BUILD = {
 
 made = 0
 for c in deck["cards"]:
-    fn = BUILD.get(c["group"])
     if c["group"] == "image":
-        fn = verb_sentence if c.get("cardType") == "verb" else noun_sentence
+        c.pop("example", None)   # a picture card carries no text at all
+        continue
+    fn = BUILD.get(c["group"])
     if not fn:
         continue
     text = fn(c)

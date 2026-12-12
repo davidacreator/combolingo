@@ -259,8 +259,10 @@
 
   function finish(cards, violations, clauses, pairs, opts, minCards, handLimit) {
     var legal = violations.length === 0;
+    /* Picture cards carry no language at all, so they never count towards a
+       language's bonus and never make a sentence "mono" on their own. */
     var langs = [];
-    cards.forEach(function (c) { if (langs.indexOf(c.lang) === -1) langs.push(c.lang); });
+    cards.forEach(function (c) { if (c.lang === 'PIC') return; if (langs.indexOf(c.lang) === -1) langs.push(c.lang); });
     var face = cards.reduce(function (s, c) { return s + (c.value || 0); }, 0);
 
     /* Points are the numbers printed on the cards. A second layer pays for
@@ -298,7 +300,7 @@
 
     var breakdown = {
       face: face, bonus: bonus, bonusLangs: bonusLangs,
-      langCount: langs.length, langs: langs, mono: langs.length === 1,
+      langCount: langs.length, langs: langs, mono: langs.length <= 1,
       pairCount: pairs.length
     };
     breakdown.total = legal ? face + bonus : 0;

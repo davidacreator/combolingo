@@ -554,3 +554,118 @@ h1 em { font-style: normal; font-weight: 400; color: var(--muted); }
   padding-bottom: 1px;
 }
 .bc .exline { font-size: 10.5px; margin-top: 4px; }
+
+/* ============================================================
+   family-table skin — warm paper, rounded cards, whole-card
+   category colour, played for a table of friends
+   ============================================================ */
+:root {
+  --ground: #fdf4e6;
+  --panel: #fffdf8;
+  --card: #fffaf0;
+  --ink: #33261f;
+  --muted: #7b6455;
+  --line: #e6d5bd;
+  --line-soft: #f0e3d0;
+  --accent: #e2622f;
+  --accent-soft: #ffe4d6;
+  --legal: #1f7a5a;
+  --legal-soft: #dcf2e6;
+  --radius: 14px;
+  --display: "Baloo 2", "Nunito", system-ui, sans-serif;
+  --body: "Nunito", "Helvetica Neue", Arial, sans-serif;
+
+  --tint-verb: #ffdcd2;
+  --tint-pronoun: #e6dcff;
+  --tint-noun: #d8f2e4;
+  --tint-detadj: #fff0c8;
+  --tint-connector: #dbeeff;
+  --tint-phrase: #f6e2cd;
+  --tint-expression: #ffdcee;
+  --tint-image: #d9f4f9;
+}
+[data-theme="dark"] {
+  --ground: #221b16;
+  --panel: #2b221c;
+  --card: #312721;
+  --ink: #f7ecdf;
+  --muted: #c0a992;
+  --line: #4a3a2e;
+  --line-soft: #3b2e25;
+  --tint-verb: #4a2a22;
+  --tint-pronoun: #362b52;
+  --tint-noun: #1f3d33;
+  --tint-detadj: #463619;
+  --tint-connector: #1f3550;
+  --tint-phrase: #43301f;
+  --tint-expression: #4a2439;
+  --tint-image: #1d3a41;
+}
+
+.cat-verb { --tint: var(--tint-verb); }
+.cat-pronoun { --tint: var(--tint-pronoun); }
+.cat-noun { --tint: var(--tint-noun); }
+.cat-detadj { --tint: var(--tint-detadj); }
+.cat-connector { --tint: var(--tint-connector); }
+.cat-phrase { --tint: var(--tint-phrase); }
+.cat-expression { --tint: var(--tint-expression); }
+.cat-image { --tint: var(--tint-image); }
+
+h1 { font-weight: 700; }
+h1 em { font-weight: 500; }
+.tagline { color: var(--muted); }
+
+/* whole card, not just an edge stripe */
+.deckcard {
+  background: var(--tint, var(--card));
+  border: 1px solid rgba(0, 0, 0, .07);
+  border-left: 1px solid rgba(0, 0, 0, .07);
+  border-radius: 12px;
+  margin: 4px 2px;
+  padding: 9px 8px;
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+.deckcard:hover { transform: translateY(-1px); box-shadow: 0 6px 14px rgba(80, 50, 30, .12); }
+.deckcard.used { opacity: .45; }
+.deckcard.dim { opacity: .55; }
+.bc {
+  background: var(--tint, var(--card));
+  border: 1px solid rgba(0, 0, 0, .08);
+  border-left: 1px solid rgba(0, 0, 0, .08);
+  border-radius: 12px;
+}
+[data-theme="dark"] .deckcard, [data-theme="dark"] .bc { border-color: rgba(255, 255, 255, .1); }
+[data-theme="dark"] .deckcard:hover { box-shadow: 0 6px 14px rgba(0, 0, 0, .35); }
+
+.deckcard .langtag { background: rgba(255, 255, 255, .55); border-color: rgba(0, 0, 0, .12); }
+[data-theme="dark"] .deckcard .langtag { background: rgba(0, 0, 0, .22); }
+
+.panel, .card { border-radius: var(--radius); }
+.mat { border-radius: 18px; }
+.seat { border-radius: 14px; }
+.endturn, button.primary { border-radius: 999px; }
+.cardimg, .bcimg { background: rgba(255, 255, 255, .5); border-radius: 10px; }
+[data-theme="dark"] .cardimg, [data-theme="dark"] .bcimg { background: rgba(0, 0, 0, .25); }
+.exline { font-family: var(--body); font-size: 12px; opacity: .82; }
+
+/* ---------- a player's hand sits on their own seat ---------- */
+.seatfan { gap: 3px; }
+.handcard {
+  display: flex; align-items: baseline; gap: 3px;
+  max-width: 100%; padding: 2px 5px; border-radius: 7px;
+  background: var(--tint, var(--card));
+  border: 1px solid rgba(0, 0, 0, .08);
+  font: 500 9.5px/1.25 var(--body);
+  color: var(--ink);
+  overflow: hidden;
+}
+.handcard b { font: 600 9.5px/1.25 var(--display); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.handcard em { font-style: normal; font-size: 8.5px; opacity: .6; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.handcard img { display: block; width: 100%; max-width: 54px; height: 30px; object-fit: contain; border-radius: 4px; background: rgba(255,255,255,.55); }
+.seat-w .handcard b, .seat-e .handcard b { max-width: 74px; }
+.seat-s .handcard, .seat-n .handcard { max-width: 120px; }
+[data-theme="dark"] .handcard { border-color: rgba(255, 255, 255, .12); }
+
+.seatfan { overflow: hidden; }
+.handcard { flex: 0 1 auto; min-width: 0; }
+.seat-s .handcard, .seat-n .handcard { max-width: 104px; }

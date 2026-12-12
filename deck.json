@@ -5924,7 +5924,7 @@
     },
     {
       "id": "EN-I1",
-      "lang": "EN",
+      "lang": "PIC",
       "group": "image",
       "word": "eats",
       "gloss": "eats",
@@ -5942,17 +5942,12 @@
         "R9"
       ],
       "finite": true,
-      "say": "eets",
       "img": "assets/cards/eating-man.png",
-      "cardType": "verb",
-      "example": {
-        "text": "He eats something.",
-        "word": "eats"
-      }
+      "cardType": "verb"
     },
     {
       "id": "EN-I2",
-      "lang": "EN",
+      "lang": "PIC",
       "group": "image",
       "word": "house",
       "gloss": "house",
@@ -5972,17 +5967,12 @@
       "context": "neutral",
       "rule": [],
       "finite": false,
-      "say": "howss",
       "img": "assets/cards/house.png",
-      "cardType": "noun",
-      "example": {
-        "text": "The house is here.",
-        "word": "house"
-      }
+      "cardType": "noun"
     },
     {
       "id": "ES-I1",
-      "lang": "ES",
+      "lang": "PIC",
       "group": "image",
       "word": "café",
       "gloss": "coffee",
@@ -6002,17 +5992,12 @@
       "context": "neutral",
       "rule": [],
       "finite": false,
-      "say": "kah-FEH",
       "img": "assets/cards/coffee.png",
-      "cardType": "noun",
-      "example": {
-        "text": "El café está aquí.",
-        "word": "café"
-      }
+      "cardType": "noun"
     },
     {
       "id": "FR-I1",
-      "lang": "FR",
+      "lang": "PIC",
       "group": "image",
       "word": "chat",
       "gloss": "cat",
@@ -6032,17 +6017,12 @@
       "context": "neutral",
       "rule": [],
       "finite": false,
-      "say": "shah",
       "img": "assets/cards/cat.png",
-      "cardType": "noun",
-      "example": {
-        "text": "Le chat est ici.",
-        "word": "chat"
-      }
+      "cardType": "noun"
     },
     {
       "id": "FR-I2",
-      "lang": "FR",
+      "lang": "PIC",
       "group": "image",
       "word": "lit",
       "gloss": "reads",
@@ -6060,17 +6040,12 @@
         "R1"
       ],
       "finite": true,
-      "say": "lee",
       "img": "assets/cards/reading-woman.png",
-      "cardType": "verb",
-      "example": {
-        "text": "Il lit un livre.",
-        "word": "lit"
-      }
+      "cardType": "verb"
     },
     {
       "id": "IT-I1",
-      "lang": "IT",
+      "lang": "PIC",
       "group": "image",
       "word": "cane",
       "gloss": "dog",
@@ -6090,17 +6065,12 @@
       "context": "neutral",
       "rule": [],
       "finite": false,
-      "say": "KAH-neh",
       "img": "assets/cards/dog.png",
-      "cardType": "noun",
-      "example": {
-        "text": "Il cane è qui.",
-        "word": "cane"
-      }
+      "cardType": "noun"
     },
     {
       "id": "IT-I2",
-      "lang": "IT",
+      "lang": "PIC",
       "group": "image",
       "word": "dorme",
       "gloss": "sleeps",
@@ -6118,17 +6088,12 @@
         "R3"
       ],
       "finite": true,
-      "say": "DOR-meh",
       "img": "assets/cards/sleeping.png",
-      "cardType": "verb",
-      "example": {
-        "text": "Lui dorme un caffè.",
-        "word": "dorme"
-      }
+      "cardType": "verb"
     },
     {
       "id": "DE-I1",
-      "lang": "DE",
+      "lang": "PIC",
       "group": "image",
       "word": "Auto",
       "gloss": "car",
@@ -6148,17 +6113,12 @@
       "context": "neutral",
       "rule": [],
       "finite": false,
-      "say": "OW-toh",
       "img": "assets/cards/car.png",
-      "cardType": "noun",
-      "example": {
-        "text": "Das Auto ist hier.",
-        "word": "Auto"
-      }
+      "cardType": "noun"
     },
     {
       "id": "DE-I2",
-      "lang": "DE",
+      "lang": "PIC",
       "group": "image",
       "word": "regnet",
       "gloss": "it rains",
@@ -6177,17 +6137,12 @@
         "R7"
       ],
       "finite": true,
-      "say": "RAYG-net",
       "img": "assets/cards/rain-cloud.png",
-      "cardType": "verb",
-      "example": {
-        "text": "Es regnet heute.",
-        "word": "regnet"
-      }
+      "cardType": "verb"
     },
     {
       "id": "JA-I1",
-      "lang": "JA",
+      "lang": "PIC",
       "group": "image",
       "word": "たべます",
       "gloss": "eats (polite)",
@@ -6206,17 +6161,12 @@
         "R8"
       ],
       "finite": true,
-      "say": "tabemasu",
       "img": "assets/cards/eating-chopsticks.png",
-      "cardType": "verb",
-      "example": {
-        "text": "わたしは なにかをたべます。",
-        "word": "たべます"
-      }
+      "cardType": "verb"
     },
     {
       "id": "ZH-I1",
-      "lang": "ZH",
+      "lang": "PIC",
       "group": "image",
       "word": "茶",
       "gloss": "tea",
@@ -6236,17 +6186,12 @@
       "context": "neutral",
       "rule": [],
       "finite": false,
-      "say": "chá",
       "img": "assets/cards/tea.png",
-      "cardType": "noun",
-      "example": {
-        "text": "这是茶。",
-        "word": "茶"
-      }
+      "cardType": "noun"
     },
     {
       "id": "ZH-I2",
-      "lang": "ZH",
+      "lang": "PIC",
       "group": "image",
       "word": "下雨",
       "gloss": "it rains",
@@ -6264,17 +6209,12 @@
         "R3"
       ],
       "finite": true,
-      "say": "xiàyǔ",
       "img": "assets/cards/umbrella-rain.png",
-      "cardType": "verb",
-      "example": {
-        "text": "今天下雨。",
-        "word": "下雨"
-      }
+      "cardType": "verb"
     },
     {
       "id": "ES-I2",
-      "lang": "ES",
+      "lang": "PIC",
       "group": "image",
       "word": "libro",
       "gloss": "book",
@@ -6294,17 +6234,12 @@
       "context": "neutral",
       "rule": [],
       "finite": false,
-      "say": "LEE-broh",
       "cardType": "noun",
-      "img": "assets/cards/book.png",
-      "example": {
-        "text": "El libro está aquí.",
-        "word": "libro"
-      }
+      "img": "assets/cards/book.png"
     },
     {
       "id": "ES-I3",
-      "lang": "ES",
+      "lang": "PIC",
       "group": "image",
       "word": "flores",
       "gloss": "flowers",
@@ -6324,17 +6259,12 @@
       "context": "neutral",
       "rule": [],
       "finite": false,
-      "say": "FLOH-rehs",
       "cardType": "noun",
-      "img": "assets/cards/flowers.png",
-      "example": {
-        "text": "Las flores están aquí.",
-        "word": "flores"
-      }
+      "img": "assets/cards/flowers.png"
     },
     {
       "id": "FR-I3",
-      "lang": "FR",
+      "lang": "PIC",
       "group": "image",
       "word": "livre",
       "gloss": "book",
@@ -6354,17 +6284,12 @@
       "context": "neutral",
       "rule": [],
       "finite": false,
-      "say": "LEE-vruh",
       "cardType": "noun",
-      "img": "assets/cards/book.png",
-      "example": {
-        "text": "Le livre est ici.",
-        "word": "livre"
-      }
+      "img": "assets/cards/book.png"
     },
     {
       "id": "IT-I3",
-      "lang": "IT",
+      "lang": "PIC",
       "group": "image",
       "word": "fiori",
       "gloss": "flowers",
@@ -6384,17 +6309,12 @@
       "context": "neutral",
       "rule": [],
       "finite": false,
-      "say": "FYOH-ree",
       "cardType": "noun",
-      "img": "assets/cards/flowers.png",
-      "example": {
-        "text": "I fiori sono qui.",
-        "word": "fiori"
-      }
+      "img": "assets/cards/flowers.png"
     },
     {
       "id": "DE-I3",
-      "lang": "DE",
+      "lang": "PIC",
       "group": "image",
       "word": "Tisch",
       "gloss": "table",
@@ -6414,17 +6334,12 @@
       "context": "neutral",
       "rule": [],
       "finite": false,
-      "say": "tish",
       "cardType": "noun",
-      "img": "assets/cards/table.png",
-      "example": {
-        "text": "Der Tisch ist hier.",
-        "word": "Tisch"
-      }
+      "img": "assets/cards/table.png"
     },
     {
       "id": "DE-I4",
-      "lang": "DE",
+      "lang": "PIC",
       "group": "image",
       "word": "Buch",
       "gloss": "book",
@@ -6444,17 +6359,12 @@
       "context": "neutral",
       "rule": [],
       "finite": false,
-      "say": "bookh",
       "cardType": "noun",
-      "img": "assets/cards/book.png",
-      "example": {
-        "text": "Das Buch ist hier.",
-        "word": "Buch"
-      }
+      "img": "assets/cards/book.png"
     },
     {
       "id": "JA-I2",
-      "lang": "JA",
+      "lang": "PIC",
       "group": "image",
       "word": "ほん",
       "gloss": "book",
@@ -6476,17 +6386,12 @@
         "R9"
       ],
       "finite": false,
-      "say": "hon",
       "cardType": "noun",
-      "img": "assets/cards/book.png",
-      "example": {
-        "text": "これは ほん です。",
-        "word": "ほん"
-      }
+      "img": "assets/cards/book.png"
     },
     {
       "id": "JA-I3",
-      "lang": "JA",
+      "lang": "PIC",
       "group": "image",
       "word": "みず",
       "gloss": "water",
@@ -6502,17 +6407,12 @@
       "context": "neutral",
       "rule": [],
       "finite": false,
-      "say": "mizu",
       "cardType": "noun",
-      "img": "assets/cards/water.png",
-      "example": {
-        "text": "これは みず です。",
-        "word": "みず"
-      }
+      "img": "assets/cards/water.png"
     },
     {
       "id": "ZH-I3",
-      "lang": "ZH",
+      "lang": "PIC",
       "group": "image",
       "word": "书",
       "gloss": "book",
@@ -6532,17 +6432,12 @@
       "context": "neutral",
       "rule": [],
       "finite": false,
-      "say": "shū",
       "cardType": "noun",
-      "img": "assets/cards/book.png",
-      "example": {
-        "text": "这是书。",
-        "word": "书"
-      }
+      "img": "assets/cards/book.png"
     },
     {
       "id": "ZH-I4",
-      "lang": "ZH",
+      "lang": "PIC",
       "group": "image",
       "word": "水",
       "gloss": "water",
@@ -6558,12 +6453,1116 @@
       "context": "neutral",
       "rule": [],
       "finite": false,
-      "say": "shuǐ",
       "cardType": "noun",
-      "img": "assets/cards/water.png",
+      "img": "assets/cards/water.png"
+    },
+    {
+      "id": "DA-V1",
+      "lang": "DA",
+      "group": "verb",
+      "word": "læser",
+      "gloss": "reads",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "PRES",
+      "conj": "-r (same for every person)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "LEH-ser",
       "example": {
-        "text": "这是水。",
-        "word": "水"
+        "text": "Jeg læser en bog.",
+        "word": "læser"
+      }
+    },
+    {
+      "id": "DA-V2",
+      "lang": "DA",
+      "group": "verb",
+      "word": "skriver",
+      "gloss": "writes",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "PRES",
+      "conj": "-r (same for every person)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "SKREE-ver",
+      "example": {
+        "text": "Jeg skriver et brev.",
+        "word": "skriver"
+      }
+    },
+    {
+      "id": "DA-V3",
+      "lang": "DA",
+      "group": "verb",
+      "word": "taler",
+      "gloss": "speaks",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "PRES",
+      "conj": "-r (same for every person)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "TAH-ler",
+      "example": {
+        "text": "Jeg taler dansk.",
+        "word": "taler"
+      }
+    },
+    {
+      "id": "DA-V4",
+      "lang": "DA",
+      "group": "verb",
+      "word": "spiser",
+      "gloss": "eats",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "PRES",
+      "conj": "-r (same for every person)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "SPEE-ser",
+      "example": {
+        "text": "Jeg spiser noget.",
+        "word": "spiser"
+      }
+    },
+    {
+      "id": "DA-V5",
+      "lang": "DA",
+      "group": "verb",
+      "word": "bor",
+      "gloss": "lives",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "PRES",
+      "conj": "-r (same for every person)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "bor",
+      "example": {
+        "text": "Jeg bor her.",
+        "word": "bor"
+      }
+    },
+    {
+      "id": "DA-V6",
+      "lang": "DA",
+      "group": "verb",
+      "word": "går",
+      "gloss": "walks",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "PRES",
+      "conj": "-r (same for every person)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "gawr",
+      "example": {
+        "text": "Jeg går hjem.",
+        "word": "går"
+      }
+    },
+    {
+      "id": "DA-V7",
+      "lang": "DA",
+      "group": "verb",
+      "word": "ser",
+      "gloss": "sees",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "PRES",
+      "conj": "-r (same for every person)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "sehr",
+      "example": {
+        "text": "Jeg ser havet.",
+        "word": "ser"
+      }
+    },
+    {
+      "id": "DA-V8",
+      "lang": "DA",
+      "group": "verb",
+      "word": "køber",
+      "gloss": "buys",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "PRES",
+      "conj": "-r (same for every person)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "KUH-ber",
+      "example": {
+        "text": "Jeg køber en bog.",
+        "word": "køber"
+      }
+    },
+    {
+      "id": "DA-N1",
+      "lang": "DA",
+      "group": "noun",
+      "word": "bog",
+      "gloss": "book",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "c",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "boh",
+      "example": {
+        "text": "Den bog er her.",
+        "word": "bog"
+      }
+    },
+    {
+      "id": "DA-N2",
+      "lang": "DA",
+      "group": "noun",
+      "word": "hus",
+      "gloss": "house",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "n",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "hoos",
+      "example": {
+        "text": "Det hus er her.",
+        "word": "hus"
+      }
+    },
+    {
+      "id": "DA-N3",
+      "lang": "DA",
+      "group": "noun",
+      "word": "kat",
+      "gloss": "cat",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "c",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "kat",
+      "example": {
+        "text": "Den kat er her.",
+        "word": "kat"
+      }
+    },
+    {
+      "id": "DA-N4",
+      "lang": "DA",
+      "group": "noun",
+      "word": "blomst",
+      "gloss": "flower",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "c",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "blomst",
+      "example": {
+        "text": "Den blomst er her.",
+        "word": "blomst"
+      }
+    },
+    {
+      "id": "DA-N5",
+      "lang": "DA",
+      "group": "noun",
+      "word": "bord",
+      "gloss": "table",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "n",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "bohr",
+      "example": {
+        "text": "Det bord er her.",
+        "word": "bord"
+      }
+    },
+    {
+      "id": "DA-N6",
+      "lang": "DA",
+      "group": "noun",
+      "word": "vand",
+      "gloss": "water",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "n",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "van",
+      "example": {
+        "text": "Det vand er her.",
+        "word": "vand"
+      }
+    },
+    {
+      "id": "DA-N7",
+      "lang": "DA",
+      "group": "noun",
+      "word": "te",
+      "gloss": "tea",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "c",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "teh",
+      "example": {
+        "text": "Den te er her.",
+        "word": "te"
+      }
+    },
+    {
+      "id": "DA-N8",
+      "lang": "DA",
+      "group": "noun",
+      "word": "bil",
+      "gloss": "car",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "c",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "beel",
+      "example": {
+        "text": "Den bil er her.",
+        "word": "bil"
+      }
+    },
+    {
+      "id": "DA-N9",
+      "lang": "DA",
+      "group": "noun",
+      "word": "hund",
+      "gloss": "dog",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "c",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "hoon",
+      "example": {
+        "text": "Den hund er her.",
+        "word": "hund"
+      }
+    },
+    {
+      "id": "DA-N10",
+      "lang": "DA",
+      "group": "noun",
+      "word": "kaffe",
+      "gloss": "coffee",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "c",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "KAH-fuh",
+      "example": {
+        "text": "Den kaffe er her.",
+        "word": "kaffe"
+      }
+    },
+    {
+      "id": "DA-P1",
+      "lang": "DA",
+      "group": "pronoun",
+      "word": "jeg",
+      "gloss": "I",
+      "value": 1,
+      "pronoun": "1s",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "sg",
+        "case": "NOM"
+      },
+      "slot": {
+        "A": 1,
+        "B": 1
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "yigh",
+      "example": {
+        "text": "Jeg læser en bog.",
+        "word": "jeg"
+      }
+    },
+    {
+      "id": "DA-P2",
+      "lang": "DA",
+      "group": "pronoun",
+      "word": "du",
+      "gloss": "you",
+      "value": 1,
+      "pronoun": "2s",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "sg",
+        "case": "NOM"
+      },
+      "slot": {
+        "A": 1,
+        "B": 1
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "doo",
+      "example": {
+        "text": "Du læser en bog.",
+        "word": "du"
+      }
+    },
+    {
+      "id": "DA-P3",
+      "lang": "DA",
+      "group": "pronoun",
+      "word": "han",
+      "gloss": "he",
+      "value": 1,
+      "pronoun": "3s",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "sg",
+        "case": "NOM"
+      },
+      "slot": {
+        "A": 1,
+        "B": 1
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "han",
+      "example": {
+        "text": "Han læser en bog.",
+        "word": "han"
+      }
+    },
+    {
+      "id": "DA-P4",
+      "lang": "DA",
+      "group": "pronoun",
+      "word": "vi",
+      "gloss": "we",
+      "value": 1,
+      "pronoun": "1p",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "pl",
+        "case": "NOM"
+      },
+      "slot": {
+        "A": 1,
+        "B": 1
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "vee",
+      "example": {
+        "text": "Vi læser en bog.",
+        "word": "vi"
+      }
+    },
+    {
+      "id": "DA-P5",
+      "lang": "DA",
+      "group": "pronoun",
+      "word": "de",
+      "gloss": "they",
+      "value": 1,
+      "pronoun": "3p",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "pl",
+        "case": "NOM"
+      },
+      "slot": {
+        "A": 1,
+        "B": 1
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "dee",
+      "example": {
+        "text": "De læser en bog.",
+        "word": "de"
+      }
+    },
+    {
+      "id": "DA-D1",
+      "lang": "DA",
+      "group": "detadj",
+      "word": "den",
+      "gloss": "the",
+      "value": 2,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "c",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 3,
+        "B": 2
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "den",
+      "example": {
+        "text": "Den bog er god.",
+        "word": "den"
+      }
+    },
+    {
+      "id": "DA-D2",
+      "lang": "DA",
+      "group": "detadj",
+      "word": "det",
+      "gloss": "the",
+      "value": 2,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "n",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 3,
+        "B": 2
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "deh",
+      "example": {
+        "text": "Det bog er god.",
+        "word": "det"
+      }
+    },
+    {
+      "id": "DA-D3",
+      "lang": "DA",
+      "group": "detadj",
+      "word": "stor",
+      "gloss": "big",
+      "value": 2,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "*",
+        "case": "*"
+      },
+      "slot": {
+        "A": 4,
+        "B": 3
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "stohr",
+      "example": {
+        "text": "Han er meget stor.",
+        "word": "stor"
+      }
+    },
+    {
+      "id": "DA-D4",
+      "lang": "DA",
+      "group": "detadj",
+      "word": "lille",
+      "gloss": "small",
+      "value": 2,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "*",
+        "case": "*"
+      },
+      "slot": {
+        "A": 4,
+        "B": 3
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "LEEL-uh",
+      "example": {
+        "text": "Han er meget lille.",
+        "word": "lille"
+      }
+    },
+    {
+      "id": "DA-D5",
+      "lang": "DA",
+      "group": "detadj",
+      "word": "smuk",
+      "gloss": "beautiful",
+      "value": 2,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "*",
+        "case": "*"
+      },
+      "slot": {
+        "A": 4,
+        "B": 3
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "smook",
+      "example": {
+        "text": "Han er meget smuk.",
+        "word": "smuk"
+      }
+    },
+    {
+      "id": "DA-D6",
+      "lang": "DA",
+      "group": "detadj",
+      "word": "rød",
+      "gloss": "red",
+      "value": 2,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "*",
+        "case": "*"
+      },
+      "slot": {
+        "A": 4,
+        "B": 3
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "ruhth",
+      "example": {
+        "text": "Han er meget rød.",
+        "word": "rød"
+      }
+    },
+    {
+      "id": "DA-C1",
+      "lang": "DA",
+      "group": "connector",
+      "word": "og",
+      "gloss": "and",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "oh",
+      "connectorType": "clause",
+      "example": {
+        "text": "Jeg læser og hun læser.",
+        "word": "og"
+      }
+    },
+    {
+      "id": "DA-C2",
+      "lang": "DA",
+      "group": "connector",
+      "word": "men",
+      "gloss": "but",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "men",
+      "connectorType": "clause",
+      "example": {
+        "text": "Jeg vil gå, men jeg kan ikke.",
+        "word": "men"
+      }
+    },
+    {
+      "id": "DA-C3",
+      "lang": "DA",
+      "group": "connector",
+      "word": "i går",
+      "gloss": "yesterday",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "PAST",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "ee gawr",
+      "connectorType": "time",
+      "example": {
+        "text": "I går læste jeg en bog.",
+        "word": "i går"
+      }
+    },
+    {
+      "id": "DA-E1",
+      "lang": "DA",
+      "group": "expression",
+      "word": "jeg er sulten",
+      "gloss": "I am hungry",
+      "value": 3,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "fixed form",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R1"
+      ],
+      "finite": true,
+      "say": "yigh air SOOL-ten",
+      "selfSubject": true,
+      "example": {
+        "text": "«jeg er sulten», sagde han.",
+        "word": "jeg er sulten"
+      }
+    },
+    {
+      "id": "DA-E2",
+      "lang": "DA",
+      "group": "expression",
+      "word": "det er koldt",
+      "gloss": "it is cold",
+      "value": 3,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "fixed form",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R1"
+      ],
+      "finite": true,
+      "say": "deh air kolt",
+      "selfSubject": true,
+      "example": {
+        "text": "«det er koldt», sagde han.",
+        "word": "det er koldt"
+      }
+    },
+    {
+      "id": "DA-E3",
+      "lang": "DA",
+      "group": "expression",
+      "word": "vejret er godt",
+      "gloss": "the weather is nice",
+      "value": 3,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "fixed form",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R1"
+      ],
+      "finite": true,
+      "say": "VY-reht air got",
+      "selfSubject": true,
+      "example": {
+        "text": "«vejret er godt», sagde han.",
+        "word": "vejret er godt"
+      }
+    },
+    {
+      "id": "DA-E4",
+      "lang": "DA",
+      "group": "expression",
+      "word": "god morgen",
+      "gloss": "good morning",
+      "value": 3,
+      "pronoun": "*",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "goh MOR-en",
+      "selfSubject": true,
+      "example": {
+        "text": "«god morgen», sagde han.",
+        "word": "god morgen"
+      },
+      "floats": true
+    },
+    {
+      "id": "DA-E5",
+      "lang": "DA",
+      "group": "expression",
+      "word": "tak",
+      "gloss": "thank you",
+      "value": 3,
+      "pronoun": "*",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "tak",
+      "selfSubject": true,
+      "example": {
+        "text": "«tak», sagde han.",
+        "word": "tak"
+      },
+      "floats": true
+    },
+    {
+      "id": "DA-E6",
+      "lang": "DA",
+      "group": "expression",
+      "word": "mange tak",
+      "gloss": "many thanks",
+      "value": 3,
+      "pronoun": "*",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "MANG-uh tak",
+      "selfSubject": true,
+      "example": {
+        "text": "«mange tak», sagde han.",
+        "word": "mange tak"
+      },
+      "floats": true
+    },
+    {
+      "id": "DA-X1",
+      "lang": "DA",
+      "group": "phrase",
+      "word": "jeg kan lide det",
+      "gloss": "I like it",
+      "value": 3,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "fixed form",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": true,
+      "say": "yigh kan LEE-uh deh",
+      "selfSubject": true,
+      "example": {
+        "text": "«jeg kan lide det», sagde han.",
+        "word": "jeg kan lide det"
+      }
+    },
+    {
+      "id": "DA-X2",
+      "lang": "DA",
+      "group": "phrase",
+      "word": "der er",
+      "gloss": "there is",
+      "value": 3,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "fixed form",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R1"
+      ],
+      "finite": true,
+      "say": "dair air",
+      "selfSubject": true,
+      "example": {
+        "text": "«der er», sagde han.",
+        "word": "der er"
+      }
+    },
+    {
+      "id": "DA-X3",
+      "lang": "DA",
+      "group": "phrase",
+      "word": "jeg vil gerne",
+      "gloss": "I would like",
+      "value": 3,
+      "pronoun": "1s",
+      "tense": "COND",
+      "conj": "fixed form",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "polite",
+      "rule": [
+        "R1"
+      ],
+      "finite": true,
+      "say": "yigh vil GAIR-nuh",
+      "selfSubject": true,
+      "example": {
+        "text": "«jeg vil gerne», sagde han.",
+        "word": "jeg vil gerne"
       }
     }
   ]
