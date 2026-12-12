@@ -75,20 +75,19 @@
     return '';
   }
 
-  function stripHTML(card, compact) {
-    var cells = [
-      ['PRO', 'PRONOUN', card.pronoun === '*' ? 'any' : card.pronoun],
-      ['TEN', 'TENSE', TENSE_ABBR[card.tense] || card.tense],
-      ['CON', 'CONJUGATION', conjShort(card.conj)],
-      ['AGR', 'AGREEMENT', agrShort(card)],
-      ['SLO', 'SLOT', slotShort(card)],
-      ['CTX', 'CONTEXT', CTX_ABBR[card.context] || card.context],
-      ['RUL', 'RULE', ComboLingo.ruleLabel(card.rule)]
-    ];
-    return '<div class="strip">' + cells.map(function (x) {
-      return '<span class="cell" data-field="' + x[1] + '" title="' + esc(x[1] + ': ' + cardFieldValue(card, x[1])) + '">' +
-        '<span class="k">' + x[0] + '</span><span class="v">' + esc(x[2]) + '</span></span>';
-    }).join('') + '</div>';
+  /* The seven-field strip is off every card face by D W's call: the card
+     shows its word, how to say it and one full example sentence. The fields
+     still ride on the card data, so the ledger rules exactly as before. */
+  function stripHTML() { return ''; }
+
+  /* One full sentence in the card's own language, the card's own word marked. */
+  function exHTML(c) {
+    var ex = c && c.example;
+    if (!ex || !ex.text) return '';
+    var t = ex.text, w = ex.word || '', k = t.toLowerCase().indexOf(String(w).toLowerCase());
+    var body = k < 0 ? esc(t)
+      : esc(t.slice(0, k)) + '<mark class="exword">' + esc(t.substr(k, w.length)) + '</mark>' + esc(t.slice(k + w.length));
+    return '<span class="exline">' + body + '</span>';
   }
 
   function cssLang(l) { return 'lang-' + l; }
@@ -230,6 +229,7 @@
         ' title="' + esc(c.word + ' — ' + c.gloss + ' · ' + LANG_NAMES[c.lang] + ' · value ' + c.value + ' · ' + ComboLingo.groupLabel(c.group)) + '">' +
         '<span class="langtag">' + c.lang + '</span>' +
         cardFace(c) +
+        exHTML(c) +
         '<span class="valuebadge">' + c.value + '</span>' +
         stripHTML(c) +
         '</button>';
@@ -337,7 +337,7 @@
         '<span class="bclang">' + c.lang + '</span></div>' +
         (c.say && !c.img ? '<div class="bcsay">' + esc(c.say) + '</div>' : '') +
         (c.img ? '' : '<div class="bcgloss">' + esc(c.gloss) + '</div>') +
-        stripHTML(c) +
+        exHTML(c) +
         '<div class="bcmeta"><span class="slotbadge">' + esc(slotShort(c)) + '</span>' +
         '<span class="bcvalue">face ' + c.value + '</span>' +
         '<span class="arrows"><button class="arrow" type="button" data-dir="-1" aria-label="Move left" title="Move left">‹</button>' +

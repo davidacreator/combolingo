@@ -1,6 +1,6 @@
 {
   "name": "ComboLingo starter deck",
-  "version": 5,
+  "version": 6,
   "minCards": 3,
   "handLimit": 7,
   "notes": "Seven languages, word + phrase + expression + picture layers. 232 cards. Text cards carry no illustration; picture-only cards carry an image instead of a word with the same strip as their word card.",
@@ -73,7 +73,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "LEH-oh"
+      "say": "LEH-oh",
+      "example": {
+        "text": "Yo leo un libro.",
+        "word": "leo"
+      }
     },
     {
       "id": "ES-V2",
@@ -95,7 +99,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "LEH-eh"
+      "say": "LEH-eh",
+      "example": {
+        "text": "Él lee un libro.",
+        "word": "lee"
+      }
     },
     {
       "id": "ES-V3",
@@ -117,7 +125,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "leh-EE"
+      "say": "leh-EE",
+      "example": {
+        "text": "Yo leí un libro.",
+        "word": "leí"
+      }
     },
     {
       "id": "ES-V4",
@@ -139,7 +151,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "ten-DREE-ah"
+      "say": "ten-DREE-ah",
+      "example": {
+        "text": "Yo tendría un café.",
+        "word": "tendría"
+      }
     },
     {
       "id": "ES-P1",
@@ -165,7 +181,11 @@
         "—"
       ],
       "finite": false,
-      "say": "yoh"
+      "say": "yoh",
+      "example": {
+        "text": "Yo leo un libro.",
+        "word": "yo"
+      }
     },
     {
       "id": "ES-P2",
@@ -191,7 +211,11 @@
         "—"
       ],
       "finite": false,
-      "say": "el"
+      "say": "el",
+      "example": {
+        "text": "Él lee un libro.",
+        "word": "él"
+      }
     },
     {
       "id": "ES-P3",
@@ -217,7 +241,11 @@
         "—"
       ],
       "finite": false,
-      "say": "noh-SOH-trohs"
+      "say": "noh-SOH-trohs",
+      "example": {
+        "text": "Nosotros leemos un libro.",
+        "word": "nosotros"
+      }
     },
     {
       "id": "ES-N1",
@@ -243,7 +271,11 @@
         "—"
       ],
       "finite": false,
-      "say": "LEE-broh"
+      "say": "LEE-broh",
+      "example": {
+        "text": "El libro está aquí.",
+        "word": "libro"
+      }
     },
     {
       "id": "ES-N2",
@@ -269,7 +301,11 @@
         "—"
       ],
       "finite": false,
-      "say": "KAH-sah"
+      "say": "KAH-sah",
+      "example": {
+        "text": "La casa está aquí.",
+        "word": "casa"
+      }
     },
     {
       "id": "ES-N3",
@@ -295,7 +331,11 @@
         "—"
       ],
       "finite": false,
-      "say": "proh-BLEH-mah"
+      "say": "proh-BLEH-mah",
+      "example": {
+        "text": "El problema está aquí.",
+        "word": "problema"
+      }
     },
     {
       "id": "ES-N4",
@@ -321,7 +361,11 @@
         "—"
       ],
       "finite": false,
-      "say": "FLOH-rehs"
+      "say": "FLOH-rehs",
+      "example": {
+        "text": "Las flores están aquí.",
+        "word": "flores"
+      }
     },
     {
       "id": "ES-D1",
@@ -348,7 +392,11 @@
       ],
       "finite": false,
       "detType": "determiner",
-      "say": "el"
+      "say": "el",
+      "example": {
+        "text": "El libro está aquí.",
+        "word": "el"
+      }
     },
     {
       "id": "ES-D2",
@@ -375,7 +423,11 @@
       ],
       "finite": false,
       "detType": "adjective",
-      "say": "grahn"
+      "say": "grahn",
+      "example": {
+        "text": "Es muy gran.",
+        "word": "gran"
+      }
     },
     {
       "id": "ES-C1",
@@ -398,7 +450,11 @@
       ],
       "finite": false,
       "connectorType": "clause",
-      "say": "ee"
+      "say": "ee",
+      "example": {
+        "text": "Yo leo y ella lee.",
+        "word": "y"
+      }
     },
     {
       "id": "ES-C2",
@@ -421,7 +477,11 @@
       ],
       "finite": false,
       "connectorType": "time",
-      "say": "ah-YEHR"
+      "say": "ah-YEHR",
+      "example": {
+        "text": "Ayer leí un libro.",
+        "word": "ayer"
+      }
     },
     {
       "id": "FR-V1",
@@ -443,7 +503,11 @@
         "R1"
       ],
       "finite": true,
-      "say": "lee"
+      "say": "lee",
+      "example": {
+        "text": "Je lis un livre.",
+        "word": "lis"
+      }
     },
     {
       "id": "FR-V2",
@@ -465,7 +529,11 @@
         "R1"
       ],
       "finite": true,
-      "say": "lee-ZOHN"
+      "say": "lee-ZOHN",
+      "example": {
+        "text": "Nous lisons un livre.",
+        "word": "lisons"
+      }
     },
     {
       "id": "FR-V3",
@@ -487,7 +555,11 @@
         "R1"
       ],
       "finite": true,
-      "say": "lee-ZEH"
+      "say": "lee-ZEH",
+      "example": {
+        "text": "Je lisais un livre.",
+        "word": "lisais"
+      }
     },
     {
       "id": "FR-V4",
@@ -509,7 +581,11 @@
         "R1"
       ],
       "finite": true,
-      "say": "voo-DREH"
+      "say": "voo-DREH",
+      "example": {
+        "text": "Je voudrais un café.",
+        "word": "voudrais"
+      }
     },
     {
       "id": "FR-P1",
@@ -535,7 +611,11 @@
         "—"
       ],
       "finite": false,
-      "say": "zhuh"
+      "say": "zhuh",
+      "example": {
+        "text": "Je lis un livre.",
+        "word": "je"
+      }
     },
     {
       "id": "FR-P2",
@@ -561,7 +641,11 @@
         "—"
       ],
       "finite": false,
-      "say": "eel"
+      "say": "eel",
+      "example": {
+        "text": "Il lit un livre.",
+        "word": "il"
+      }
     },
     {
       "id": "FR-P3",
@@ -587,7 +671,11 @@
         "—"
       ],
       "finite": false,
-      "say": "noo"
+      "say": "noo",
+      "example": {
+        "text": "Nous lisons un livre.",
+        "word": "nous"
+      }
     },
     {
       "id": "FR-N1",
@@ -613,7 +701,11 @@
         "—"
       ],
       "finite": false,
-      "say": "LEE-vruh"
+      "say": "LEE-vruh",
+      "example": {
+        "text": "Le livre est ici.",
+        "word": "livre"
+      }
     },
     {
       "id": "FR-N2",
@@ -639,7 +731,11 @@
         "—"
       ],
       "finite": false,
-      "say": "meh-ZOHN"
+      "say": "meh-ZOHN",
+      "example": {
+        "text": "La maison est ici.",
+        "word": "maison"
+      }
     },
     {
       "id": "FR-N3",
@@ -665,7 +761,11 @@
         "—"
       ],
       "finite": false,
-      "say": "shah"
+      "say": "shah",
+      "example": {
+        "text": "Le chat est ici.",
+        "word": "chat"
+      }
     },
     {
       "id": "FR-N4",
@@ -691,7 +791,11 @@
         "—"
       ],
       "finite": false,
-      "say": "fluhr"
+      "say": "fluhr",
+      "example": {
+        "text": "Les fleurs sont ici.",
+        "word": "fleurs"
+      }
     },
     {
       "id": "FR-D1",
@@ -718,7 +822,11 @@
       ],
       "finite": false,
       "detType": "determiner",
-      "say": "luh"
+      "say": "luh",
+      "example": {
+        "text": "Le livre est ici.",
+        "word": "le"
+      }
     },
     {
       "id": "FR-D2",
@@ -745,7 +853,11 @@
       ],
       "finite": false,
       "detType": "adjective",
-      "say": "puh-TEE"
+      "say": "puh-TEE",
+      "example": {
+        "text": "C'est très petit.",
+        "word": "petit"
+      }
     },
     {
       "id": "FR-C1",
@@ -768,7 +880,11 @@
       ],
       "finite": false,
       "connectorType": "clause",
-      "say": "ay"
+      "say": "ay",
+      "example": {
+        "text": "Je lis et elle lit.",
+        "word": "et"
+      }
     },
     {
       "id": "FR-C2",
@@ -791,7 +907,11 @@
       ],
       "finite": false,
       "connectorType": "time",
-      "say": "ee-YEHR"
+      "say": "ee-YEHR",
+      "example": {
+        "text": "Hier, j'ai lu un livre.",
+        "word": "hier"
+      }
     },
     {
       "id": "IT-V1",
@@ -813,7 +933,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "LEHG-goh"
+      "say": "LEHG-goh",
+      "example": {
+        "text": "Io leggo un libro.",
+        "word": "leggo"
+      }
     },
     {
       "id": "IT-V2",
@@ -835,7 +959,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "LEHG-jeh"
+      "say": "LEHG-jeh",
+      "example": {
+        "text": "Lui legge un libro.",
+        "word": "legge"
+      }
     },
     {
       "id": "IT-V3",
@@ -857,7 +985,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "lehj-JEH-voh"
+      "say": "lehj-JEH-voh",
+      "example": {
+        "text": "Io leggevo un libro.",
+        "word": "leggevo"
+      }
     },
     {
       "id": "IT-V4",
@@ -879,7 +1011,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "lehj-jeh-REH-ee"
+      "say": "lehj-jeh-REH-ee",
+      "example": {
+        "text": "Io leggerei un libro.",
+        "word": "leggerei"
+      }
     },
     {
       "id": "IT-P1",
@@ -905,7 +1041,11 @@
         "—"
       ],
       "finite": false,
-      "say": "EE-oh"
+      "say": "EE-oh",
+      "example": {
+        "text": "Io leggo un libro.",
+        "word": "io"
+      }
     },
     {
       "id": "IT-P2",
@@ -931,7 +1071,11 @@
         "—"
       ],
       "finite": false,
-      "say": "LOO-ee"
+      "say": "LOO-ee",
+      "example": {
+        "text": "Lui legge un libro.",
+        "word": "lui"
+      }
     },
     {
       "id": "IT-P3",
@@ -957,7 +1101,11 @@
         "—"
       ],
       "finite": false,
-      "say": "noy"
+      "say": "noy",
+      "example": {
+        "text": "Noi leggiamo un libro.",
+        "word": "noi"
+      }
     },
     {
       "id": "IT-N1",
@@ -983,7 +1131,11 @@
         "—"
       ],
       "finite": false,
-      "say": "LEE-broh"
+      "say": "LEE-broh",
+      "example": {
+        "text": "Il libro è qui.",
+        "word": "libro"
+      }
     },
     {
       "id": "IT-N2",
@@ -1009,7 +1161,11 @@
         "—"
       ],
       "finite": false,
-      "say": "KAH-zah"
+      "say": "KAH-zah",
+      "example": {
+        "text": "La casa è qui.",
+        "word": "casa"
+      }
     },
     {
       "id": "IT-N3",
@@ -1035,7 +1191,11 @@
         "—"
       ],
       "finite": false,
-      "say": "proh-BLEH-mah"
+      "say": "proh-BLEH-mah",
+      "example": {
+        "text": "Il problema è qui.",
+        "word": "problema"
+      }
     },
     {
       "id": "IT-N4",
@@ -1061,7 +1221,11 @@
         "—"
       ],
       "finite": false,
-      "say": "FYOH-ree"
+      "say": "FYOH-ree",
+      "example": {
+        "text": "I fiori sono qui.",
+        "word": "fiori"
+      }
     },
     {
       "id": "IT-D1",
@@ -1088,7 +1252,11 @@
       ],
       "finite": false,
       "detType": "determiner",
-      "say": "eel"
+      "say": "eel",
+      "example": {
+        "text": "Il libro è qui.",
+        "word": "il"
+      }
     },
     {
       "id": "IT-D2",
@@ -1115,7 +1283,11 @@
       ],
       "finite": false,
       "detType": "adjective",
-      "say": "bel"
+      "say": "bel",
+      "example": {
+        "text": "È molto bel.",
+        "word": "bel"
+      }
     },
     {
       "id": "IT-C1",
@@ -1138,7 +1310,11 @@
       ],
       "finite": false,
       "connectorType": "clause",
-      "say": "eh"
+      "say": "eh",
+      "example": {
+        "text": "Io leggo e lei legge.",
+        "word": "e"
+      }
     },
     {
       "id": "IT-C2",
@@ -1161,7 +1337,11 @@
       ],
       "finite": false,
       "connectorType": "time",
-      "say": "YEH-ree"
+      "say": "YEH-ree",
+      "example": {
+        "text": "Ieri ho letto un libro.",
+        "word": "ieri"
+      }
     },
     {
       "id": "DE-V1",
@@ -1184,7 +1364,11 @@
         "R7"
       ],
       "finite": true,
-      "say": "LEH-zuh"
+      "say": "LEH-zuh",
+      "example": {
+        "text": "Ich lese ein Buch.",
+        "word": "lese"
+      }
     },
     {
       "id": "DE-V2",
@@ -1207,7 +1391,11 @@
         "R7"
       ],
       "finite": true,
-      "say": "leest"
+      "say": "leest",
+      "example": {
+        "text": "Er liest ein Buch.",
+        "word": "liest"
+      }
     },
     {
       "id": "DE-V3",
@@ -1230,7 +1418,11 @@
         "R7"
       ],
       "finite": true,
-      "say": "lahs"
+      "say": "lahs",
+      "example": {
+        "text": "Ich las ein Buch.",
+        "word": "las"
+      }
     },
     {
       "id": "DE-V4",
@@ -1253,7 +1445,11 @@
         "R7"
       ],
       "finite": true,
-      "say": "LEH-zuh"
+      "say": "LEH-zuh",
+      "example": {
+        "text": "Ich läse ein Buch.",
+        "word": "läse"
+      }
     },
     {
       "id": "DE-P1",
@@ -1279,7 +1475,11 @@
         "—"
       ],
       "finite": false,
-      "say": "ikh"
+      "say": "ikh",
+      "example": {
+        "text": "Ich lese ein Buch.",
+        "word": "ich"
+      }
     },
     {
       "id": "DE-P2",
@@ -1305,7 +1505,11 @@
         "—"
       ],
       "finite": false,
-      "say": "air"
+      "say": "air",
+      "example": {
+        "text": "Er liest ein Buch.",
+        "word": "er"
+      }
     },
     {
       "id": "DE-P3",
@@ -1331,7 +1535,11 @@
         "—"
       ],
       "finite": false,
-      "say": "veer"
+      "say": "veer",
+      "example": {
+        "text": "Wir lesen ein Buch.",
+        "word": "wir"
+      }
     },
     {
       "id": "DE-N1",
@@ -1357,7 +1565,11 @@
         "—"
       ],
       "finite": false,
-      "say": "bookh"
+      "say": "bookh",
+      "example": {
+        "text": "Das Buch ist hier.",
+        "word": "Buch"
+      }
     },
     {
       "id": "DE-N2",
@@ -1383,7 +1595,11 @@
         "—"
       ],
       "finite": false,
-      "say": "hows"
+      "say": "hows",
+      "example": {
+        "text": "Das Haus ist hier.",
+        "word": "Haus"
+      }
     },
     {
       "id": "DE-N3",
@@ -1409,7 +1625,11 @@
         "—"
       ],
       "finite": false,
-      "say": "tish"
+      "say": "tish",
+      "example": {
+        "text": "Der Tisch ist hier.",
+        "word": "Tisch"
+      }
     },
     {
       "id": "DE-N4",
@@ -1435,7 +1655,11 @@
         "—"
       ],
       "finite": false,
-      "say": "BLOO-men"
+      "say": "BLOO-men",
+      "example": {
+        "text": "Die Blumen sind hier.",
+        "word": "Blumen"
+      }
     },
     {
       "id": "DE-D1",
@@ -1462,7 +1686,11 @@
       ],
       "finite": false,
       "detType": "determiner",
-      "say": "dahs"
+      "say": "dahs",
+      "example": {
+        "text": "Das Buch ist hier.",
+        "word": "das"
+      }
     },
     {
       "id": "DE-D2",
@@ -1489,7 +1717,11 @@
       ],
       "finite": false,
       "detType": "adjective",
-      "say": "ROH-tuh"
+      "say": "ROH-tuh",
+      "example": {
+        "text": "Das ist sehr rote.",
+        "word": "rote"
+      }
     },
     {
       "id": "DE-C1",
@@ -1512,7 +1744,11 @@
       ],
       "finite": false,
       "connectorType": "clause",
-      "say": "oont"
+      "say": "oont",
+      "example": {
+        "text": "Ich lese und sie liest.",
+        "word": "und"
+      }
     },
     {
       "id": "DE-C2",
@@ -1535,7 +1771,11 @@
       ],
       "finite": false,
       "connectorType": "time",
-      "say": "GESS-tern"
+      "say": "GESS-tern",
+      "example": {
+        "text": "Gestern las ich ein Buch.",
+        "word": "gestern"
+      }
     },
     {
       "id": "EN-V1",
@@ -1557,7 +1797,11 @@
         "R9"
       ],
       "finite": true,
-      "say": "reed"
+      "say": "reed",
+      "example": {
+        "text": "I read a book.",
+        "word": "read"
+      }
     },
     {
       "id": "EN-V2",
@@ -1579,7 +1823,11 @@
         "R9"
       ],
       "finite": true,
-      "say": "red"
+      "say": "red",
+      "example": {
+        "text": "I read a book.",
+        "word": "read"
+      }
     },
     {
       "id": "EN-V3",
@@ -1601,7 +1849,11 @@
         "R9"
       ],
       "finite": true,
-      "say": "reedz"
+      "say": "reedz",
+      "example": {
+        "text": "He reads a book.",
+        "word": "reads"
+      }
     },
     {
       "id": "EN-V4",
@@ -1623,7 +1875,11 @@
         "R9"
       ],
       "finite": true,
-      "say": "wil reed"
+      "say": "wil reed",
+      "example": {
+        "text": "I will read a book.",
+        "word": "will read"
+      }
     },
     {
       "id": "EN-P1",
@@ -1649,7 +1905,11 @@
         "—"
       ],
       "finite": false,
-      "say": "eye"
+      "say": "eye",
+      "example": {
+        "text": "I read a book.",
+        "word": "I"
+      }
     },
     {
       "id": "EN-P2",
@@ -1675,7 +1935,11 @@
         "—"
       ],
       "finite": false,
-      "say": "hee"
+      "say": "hee",
+      "example": {
+        "text": "He reads a book.",
+        "word": "he"
+      }
     },
     {
       "id": "EN-P3",
@@ -1701,7 +1965,11 @@
         "—"
       ],
       "finite": false,
-      "say": "wee"
+      "say": "wee",
+      "example": {
+        "text": "We read a book.",
+        "word": "we"
+      }
     },
     {
       "id": "EN-N1",
@@ -1727,7 +1995,11 @@
         "—"
       ],
       "finite": false,
-      "say": "book"
+      "say": "book",
+      "example": {
+        "text": "The book is here.",
+        "word": "book"
+      }
     },
     {
       "id": "EN-N2",
@@ -1753,7 +2025,11 @@
         "—"
       ],
       "finite": false,
-      "say": "hows"
+      "say": "hows",
+      "example": {
+        "text": "The house is here.",
+        "word": "house"
+      }
     },
     {
       "id": "EN-N3",
@@ -1779,7 +2055,11 @@
         "—"
       ],
       "finite": false,
-      "say": "kar"
+      "say": "kar",
+      "example": {
+        "text": "The car is here.",
+        "word": "car"
+      }
     },
     {
       "id": "EN-N4",
@@ -1805,7 +2085,11 @@
         "—"
       ],
       "finite": false,
-      "say": "FLOW-erz"
+      "say": "FLOW-erz",
+      "example": {
+        "text": "The flowers are here.",
+        "word": "flowers"
+      }
     },
     {
       "id": "EN-D1",
@@ -1832,7 +2116,11 @@
       ],
       "finite": false,
       "detType": "determiner",
-      "say": "thuh"
+      "say": "thuh",
+      "example": {
+        "text": "The book is here.",
+        "word": "the"
+      }
     },
     {
       "id": "EN-D2",
@@ -1859,7 +2147,11 @@
       ],
       "finite": false,
       "detType": "adjective",
-      "say": "red"
+      "say": "red",
+      "example": {
+        "text": "It is very red.",
+        "word": "red"
+      }
     },
     {
       "id": "EN-C1",
@@ -1882,7 +2174,11 @@
       ],
       "finite": false,
       "connectorType": "clause",
-      "say": "and"
+      "say": "and",
+      "example": {
+        "text": "I read and she reads.",
+        "word": "and"
+      }
     },
     {
       "id": "EN-C2",
@@ -1905,7 +2201,11 @@
       ],
       "finite": false,
       "connectorType": "time",
-      "say": "YESS-ter-day"
+      "say": "YESS-ter-day",
+      "example": {
+        "text": "Yesterday I read a book.",
+        "word": "yesterday"
+      }
     },
     {
       "id": "JA-V1",
@@ -1928,7 +2228,11 @@
         "R8"
       ],
       "finite": true,
-      "say": "yomimasu"
+      "say": "yomimasu",
+      "example": {
+        "text": "わたしは ほんをよみます。",
+        "word": "よみます"
+      }
     },
     {
       "id": "JA-V2",
@@ -1950,7 +2254,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "yonda"
+      "say": "yonda",
+      "example": {
+        "text": "わたしは ほんをよんだ。",
+        "word": "よんだ"
+      }
     },
     {
       "id": "JA-V3",
@@ -1972,7 +2280,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "yomu"
+      "say": "yomu",
+      "example": {
+        "text": "わたしは ほんをよむ。",
+        "word": "よむ"
+      }
     },
     {
       "id": "JA-V4",
@@ -1995,7 +2307,11 @@
         "R8"
       ],
       "finite": true,
-      "say": "ikimasu"
+      "say": "ikimasu",
+      "example": {
+        "text": "わたしは がっこうにいきます。",
+        "word": "いきます"
+      }
     },
     {
       "id": "JA-P1",
@@ -2021,7 +2337,11 @@
         "R3"
       ],
       "finite": false,
-      "say": "watashi"
+      "say": "watashi",
+      "example": {
+        "text": "わたし ほんを よみます。",
+        "word": "わたし"
+      }
     },
     {
       "id": "JA-P2",
@@ -2047,7 +2367,11 @@
         "R3"
       ],
       "finite": false,
-      "say": "kare"
+      "say": "kare",
+      "example": {
+        "text": "かれ ほんを よみます。",
+        "word": "かれ"
+      }
     },
     {
       "id": "JA-P3",
@@ -2073,7 +2397,11 @@
         "R3"
       ],
       "finite": false,
-      "say": "watashitachi"
+      "say": "watashitachi",
+      "example": {
+        "text": "わたしたち ほんを よみます。",
+        "word": "わたしたち"
+      }
     },
     {
       "id": "JA-N1",
@@ -2099,7 +2427,11 @@
         "R9"
       ],
       "finite": false,
-      "say": "hon"
+      "say": "hon",
+      "example": {
+        "text": "これは ほん です。",
+        "word": "ほん"
+      }
     },
     {
       "id": "JA-N2",
@@ -2125,7 +2457,11 @@
         "R9"
       ],
       "finite": false,
-      "say": "ie"
+      "say": "ie",
+      "example": {
+        "text": "これは いえ です。",
+        "word": "いえ"
+      }
     },
     {
       "id": "JA-N3",
@@ -2151,7 +2487,11 @@
         "R9"
       ],
       "finite": false,
-      "say": "kuruma"
+      "say": "kuruma",
+      "example": {
+        "text": "これは くるま です。",
+        "word": "くるま"
+      }
     },
     {
       "id": "JA-N4",
@@ -2177,7 +2517,11 @@
         "R9"
       ],
       "finite": false,
-      "say": "hana"
+      "say": "hana",
+      "example": {
+        "text": "これは はな です。",
+        "word": "はな"
+      }
     },
     {
       "id": "JA-D1",
@@ -2204,7 +2548,11 @@
       ],
       "finite": false,
       "detType": "determiner",
-      "say": "kono"
+      "say": "kono",
+      "example": {
+        "text": "この ほん は おもしろい です。",
+        "word": "この"
+      }
     },
     {
       "id": "JA-D2",
@@ -2231,7 +2579,11 @@
       ],
       "finite": false,
       "detType": "adjective",
-      "say": "ōkina"
+      "say": "ōkina",
+      "example": {
+        "text": "とても 大きな です。",
+        "word": "大きな"
+      }
     },
     {
       "id": "JA-C1",
@@ -2254,7 +2606,11 @@
       ],
       "finite": false,
       "connectorType": "particle",
-      "say": "wa"
+      "say": "wa",
+      "example": {
+        "text": "は ほんを よみます。",
+        "word": "は"
+      }
     },
     {
       "id": "JA-C2",
@@ -2277,7 +2633,11 @@
       ],
       "finite": false,
       "connectorType": "particle",
-      "say": "o"
+      "say": "o",
+      "example": {
+        "text": "を ほんを よみます。",
+        "word": "を"
+      }
     },
     {
       "id": "ES-F1",
@@ -2300,7 +2660,11 @@
       ],
       "finite": true,
       "selfSubject": true,
-      "say": "meh GOOS-tah"
+      "say": "meh GOOS-tah",
+      "example": {
+        "text": "«me gusta», dijo él.",
+        "word": "me gusta"
+      }
     },
     {
       "id": "ES-F2",
@@ -2323,7 +2687,11 @@
       ],
       "finite": true,
       "selfSubject": true,
-      "say": "eh leh-EE-doh"
+      "say": "eh leh-EE-doh",
+      "example": {
+        "text": "«he leído», dijo él.",
+        "word": "he leído"
+      }
     },
     {
       "id": "FR-F1",
@@ -2346,7 +2714,11 @@
       ],
       "finite": true,
       "selfSubject": true,
-      "say": "eel-ee-AH"
+      "say": "eel-ee-AH",
+      "example": {
+        "text": "«il y a», dit-il.",
+        "word": "il y a"
+      }
     },
     {
       "id": "FR-F2",
@@ -2369,7 +2741,11 @@
       ],
       "finite": true,
       "selfSubject": true,
-      "say": "zhay LOO"
+      "say": "zhay LOO",
+      "example": {
+        "text": "«j'ai lu», dit-il.",
+        "word": "j'ai lu"
+      }
     },
     {
       "id": "IT-F1",
@@ -2392,7 +2768,11 @@
       ],
       "finite": true,
       "selfSubject": true,
-      "say": "mee PYAH-cheh"
+      "say": "mee PYAH-cheh",
+      "example": {
+        "text": "«mi piace», disse lui.",
+        "word": "mi piace"
+      }
     },
     {
       "id": "IT-F2",
@@ -2415,7 +2795,11 @@
       ],
       "finite": true,
       "selfSubject": true,
-      "say": "oh LEHT-toh"
+      "say": "oh LEHT-toh",
+      "example": {
+        "text": "«ho letto», disse lui.",
+        "word": "ho letto"
+      }
     },
     {
       "id": "DE-F1",
@@ -2439,7 +2823,11 @@
       ],
       "finite": true,
       "selfSubject": true,
-      "say": "ess geept"
+      "say": "ess geept",
+      "example": {
+        "text": "«es gibt», sagte er.",
+        "word": "es gibt"
+      }
     },
     {
       "id": "DE-F2",
@@ -2463,7 +2851,11 @@
       ],
       "finite": true,
       "selfSubject": true,
-      "say": "ikh MURKH-tuh"
+      "say": "ikh MURKH-tuh",
+      "example": {
+        "text": "«ich möchte», sagte er.",
+        "word": "ich möchte"
+      }
     },
     {
       "id": "EN-F1",
@@ -2486,7 +2878,11 @@
       ],
       "finite": true,
       "selfSubject": true,
-      "say": "eye wood lighk"
+      "say": "eye wood lighk",
+      "example": {
+        "text": "«I would like», he said.",
+        "word": "I would like"
+      }
     },
     {
       "id": "JA-F1",
@@ -2510,7 +2906,11 @@
       ],
       "finite": true,
       "selfSubject": true,
-      "say": "onegaishimasu"
+      "say": "onegaishimasu",
+      "example": {
+        "text": "「おねがいします」と いいました。",
+        "word": "おねがいします"
+      }
     },
     {
       "id": "ES-V5",
@@ -2532,7 +2932,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "AH-bloh"
+      "say": "AH-bloh",
+      "example": {
+        "text": "Yo hablo español.",
+        "word": "hablo"
+      }
     },
     {
       "id": "ES-V6",
@@ -2554,7 +2958,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "AH-blah"
+      "say": "AH-blah",
+      "example": {
+        "text": "Él habla español.",
+        "word": "habla"
+      }
     },
     {
       "id": "ES-V7",
@@ -2576,7 +2984,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "KOH-moh"
+      "say": "KOH-moh",
+      "example": {
+        "text": "Yo como algo.",
+        "word": "como"
+      }
     },
     {
       "id": "ES-V8",
@@ -2598,7 +3010,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "KOH-meh"
+      "say": "KOH-meh",
+      "example": {
+        "text": "Él come algo.",
+        "word": "come"
+      }
     },
     {
       "id": "ES-V9",
@@ -2620,7 +3036,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "VEE-voh"
+      "say": "VEE-voh",
+      "example": {
+        "text": "Yo vivo aquí.",
+        "word": "vivo"
+      }
     },
     {
       "id": "ES-V10",
@@ -2642,7 +3062,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "VEE-veh"
+      "say": "VEE-veh",
+      "example": {
+        "text": "Él vive aquí.",
+        "word": "vive"
+      }
     },
     {
       "id": "ES-V11",
@@ -2664,7 +3088,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "VEH-oh"
+      "say": "VEH-oh",
+      "example": {
+        "text": "Yo veo el mar.",
+        "word": "veo"
+      }
     },
     {
       "id": "ES-V12",
@@ -2686,7 +3114,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "veh"
+      "say": "veh",
+      "example": {
+        "text": "Él ve el mar.",
+        "word": "ve"
+      }
     },
     {
       "id": "FR-V5",
@@ -2708,7 +3140,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "parl"
+      "say": "parl",
+      "example": {
+        "text": "Je parle français.",
+        "word": "parle"
+      }
     },
     {
       "id": "FR-V6",
@@ -2730,7 +3166,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "parl"
+      "say": "parl",
+      "example": {
+        "text": "Il parle français.",
+        "word": "parle"
+      }
     },
     {
       "id": "FR-V7",
@@ -2752,7 +3192,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "mahnzh"
+      "say": "mahnzh",
+      "example": {
+        "text": "Je mange quelque chose.",
+        "word": "mange"
+      }
     },
     {
       "id": "FR-V8",
@@ -2774,7 +3218,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "mahnzh"
+      "say": "mahnzh",
+      "example": {
+        "text": "Il mange quelque chose.",
+        "word": "mange"
+      }
     },
     {
       "id": "FR-V9",
@@ -2796,7 +3244,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "vee"
+      "say": "vee",
+      "example": {
+        "text": "Je vis ici.",
+        "word": "vis"
+      }
     },
     {
       "id": "FR-V10",
@@ -2818,7 +3270,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "vee"
+      "say": "vee",
+      "example": {
+        "text": "Il vit ici.",
+        "word": "vit"
+      }
     },
     {
       "id": "FR-V11",
@@ -2840,7 +3296,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "vwah"
+      "say": "vwah",
+      "example": {
+        "text": "Je vois la mer.",
+        "word": "vois"
+      }
     },
     {
       "id": "FR-V12",
@@ -2862,7 +3322,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "vwah"
+      "say": "vwah",
+      "example": {
+        "text": "Il voit la mer.",
+        "word": "voit"
+      }
     },
     {
       "id": "IT-V5",
@@ -2884,7 +3348,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "PAR-loh"
+      "say": "PAR-loh",
+      "example": {
+        "text": "Io parlo italiano.",
+        "word": "parlo"
+      }
     },
     {
       "id": "IT-V6",
@@ -2906,7 +3374,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "PAR-lah"
+      "say": "PAR-lah",
+      "example": {
+        "text": "Lui parla italiano.",
+        "word": "parla"
+      }
     },
     {
       "id": "IT-V7",
@@ -2928,7 +3400,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "MAHN-joh"
+      "say": "MAHN-joh",
+      "example": {
+        "text": "Io mangio qualcosa.",
+        "word": "mangio"
+      }
     },
     {
       "id": "IT-V8",
@@ -2950,7 +3426,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "MAHN-jah"
+      "say": "MAHN-jah",
+      "example": {
+        "text": "Lui mangia qualcosa.",
+        "word": "mangia"
+      }
     },
     {
       "id": "IT-V9",
@@ -2972,7 +3452,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "VEE-voh"
+      "say": "VEE-voh",
+      "example": {
+        "text": "Io vivo qui.",
+        "word": "vivo"
+      }
     },
     {
       "id": "IT-V10",
@@ -2994,7 +3478,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "VEE-veh"
+      "say": "VEE-veh",
+      "example": {
+        "text": "Lui vive qui.",
+        "word": "vive"
+      }
     },
     {
       "id": "IT-V11",
@@ -3016,7 +3504,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "VEH-doh"
+      "say": "VEH-doh",
+      "example": {
+        "text": "Io vedo il mare.",
+        "word": "vedo"
+      }
     },
     {
       "id": "IT-V12",
@@ -3038,7 +3530,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "VEH-deh"
+      "say": "VEH-deh",
+      "example": {
+        "text": "Lui vede il mare.",
+        "word": "vede"
+      }
     },
     {
       "id": "DE-V5",
@@ -3060,7 +3556,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "SHPREH-khuh"
+      "say": "SHPREH-khuh",
+      "example": {
+        "text": "Ich spreche Deutsch.",
+        "word": "spreche"
+      }
     },
     {
       "id": "DE-V6",
@@ -3082,7 +3582,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "shprikht"
+      "say": "shprikht",
+      "example": {
+        "text": "Er spricht Deutsch.",
+        "word": "spricht"
+      }
     },
     {
       "id": "DE-V7",
@@ -3104,7 +3608,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "ESS-uh"
+      "say": "ESS-uh",
+      "example": {
+        "text": "Ich esse etwas.",
+        "word": "esse"
+      }
     },
     {
       "id": "DE-V8",
@@ -3126,7 +3634,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "ist"
+      "say": "ist",
+      "example": {
+        "text": "Er isst etwas.",
+        "word": "isst"
+      }
     },
     {
       "id": "DE-V9",
@@ -3148,7 +3660,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "LEH-buh"
+      "say": "LEH-buh",
+      "example": {
+        "text": "Ich lebe hier.",
+        "word": "lebe"
+      }
     },
     {
       "id": "DE-V10",
@@ -3170,7 +3686,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "laypt"
+      "say": "laypt",
+      "example": {
+        "text": "Er lebt hier.",
+        "word": "lebt"
+      }
     },
     {
       "id": "DE-V11",
@@ -3192,7 +3712,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "ZEH-uh"
+      "say": "ZEH-uh",
+      "example": {
+        "text": "Ich sehe das Meer.",
+        "word": "sehe"
+      }
     },
     {
       "id": "DE-V12",
@@ -3214,7 +3738,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "zeeht"
+      "say": "zeeht",
+      "example": {
+        "text": "Er sieht das Meer.",
+        "word": "sieht"
+      }
     },
     {
       "id": "EN-V5",
@@ -3236,7 +3764,11 @@
         "—"
       ],
       "finite": true,
-      "say": "speek"
+      "say": "speek",
+      "example": {
+        "text": "I speak English.",
+        "word": "speak"
+      }
     },
     {
       "id": "EN-V6",
@@ -3258,7 +3790,11 @@
         "—"
       ],
       "finite": true,
-      "say": "speeks"
+      "say": "speeks",
+      "example": {
+        "text": "He speaks English.",
+        "word": "speaks"
+      }
     },
     {
       "id": "EN-V7",
@@ -3280,7 +3816,11 @@
         "—"
       ],
       "finite": true,
-      "say": "eet"
+      "say": "eet",
+      "example": {
+        "text": "I eat something.",
+        "word": "eat"
+      }
     },
     {
       "id": "EN-V8",
@@ -3302,7 +3842,11 @@
         "—"
       ],
       "finite": true,
-      "say": "eets"
+      "say": "eets",
+      "example": {
+        "text": "He eats something.",
+        "word": "eats"
+      }
     },
     {
       "id": "EN-V9",
@@ -3324,7 +3868,11 @@
         "—"
       ],
       "finite": true,
-      "say": "liv"
+      "say": "liv",
+      "example": {
+        "text": "I live here.",
+        "word": "live"
+      }
     },
     {
       "id": "EN-V10",
@@ -3346,7 +3894,11 @@
         "—"
       ],
       "finite": true,
-      "say": "livz"
+      "say": "livz",
+      "example": {
+        "text": "He lives here.",
+        "word": "lives"
+      }
     },
     {
       "id": "EN-V11",
@@ -3368,7 +3920,11 @@
         "—"
       ],
       "finite": true,
-      "say": "see"
+      "say": "see",
+      "example": {
+        "text": "I see the sea.",
+        "word": "see"
+      }
     },
     {
       "id": "EN-V12",
@@ -3390,7 +3946,11 @@
         "—"
       ],
       "finite": true,
-      "say": "seez"
+      "say": "seez",
+      "example": {
+        "text": "He sees the sea.",
+        "word": "sees"
+      }
     },
     {
       "id": "JA-V5",
@@ -3413,7 +3973,11 @@
         "R8"
       ],
       "finite": true,
-      "say": "hanashimasu"
+      "say": "hanashimasu",
+      "example": {
+        "text": "わたしは にほんごをはなします。",
+        "word": "はなします"
+      }
     },
     {
       "id": "JA-V6",
@@ -3436,7 +4000,11 @@
         "R8"
       ],
       "finite": true,
-      "say": "tabemasu"
+      "say": "tabemasu",
+      "example": {
+        "text": "わたしは なにかをたべます。",
+        "word": "たべます"
+      }
     },
     {
       "id": "JA-V7",
@@ -3459,7 +4027,11 @@
         "R8"
       ],
       "finite": true,
-      "say": "sumimasu"
+      "say": "sumimasu",
+      "example": {
+        "text": "わたしは ここにすみます。",
+        "word": "すみます"
+      }
     },
     {
       "id": "JA-V8",
@@ -3482,7 +4054,11 @@
         "R8"
       ],
       "finite": true,
-      "say": "mimasu"
+      "say": "mimasu",
+      "example": {
+        "text": "わたしは うみをみます。",
+        "word": "みます"
+      }
     },
     {
       "id": "ZH-V1",
@@ -3504,7 +4080,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "shuō"
+      "say": "shuō",
+      "example": {
+        "text": "我说中文。",
+        "word": "说"
+      }
     },
     {
       "id": "ZH-V2",
@@ -3526,7 +4106,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "chī"
+      "say": "chī",
+      "example": {
+        "text": "我吃东西。",
+        "word": "吃"
+      }
     },
     {
       "id": "ZH-V3",
@@ -3548,7 +4132,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "zhù"
+      "say": "zhù",
+      "example": {
+        "text": "我住这里。",
+        "word": "住"
+      }
     },
     {
       "id": "ZH-V4",
@@ -3570,7 +4158,11 @@
         "R3"
       ],
       "finite": true,
-      "say": "kàn"
+      "say": "kàn",
+      "example": {
+        "text": "我看海。",
+        "word": "看"
+      }
     },
     {
       "id": "ZH-P1",
@@ -3592,7 +4184,11 @@
         "—"
       ],
       "finite": false,
-      "say": "wǒ"
+      "say": "wǒ",
+      "example": {
+        "text": "我看书。",
+        "word": "我"
+      }
     },
     {
       "id": "ZH-P2",
@@ -3614,7 +4210,11 @@
         "—"
       ],
       "finite": false,
-      "say": "nǐ"
+      "say": "nǐ",
+      "example": {
+        "text": "你看书。",
+        "word": "你"
+      }
     },
     {
       "id": "ZH-P3",
@@ -3636,7 +4236,11 @@
         "—"
       ],
       "finite": false,
-      "say": "tā"
+      "say": "tā",
+      "example": {
+        "text": "他看书。",
+        "word": "他"
+      }
     },
     {
       "id": "ZH-N1",
@@ -3662,7 +4266,11 @@
         "—"
       ],
       "finite": false,
-      "say": "shū"
+      "say": "shū",
+      "example": {
+        "text": "这是书。",
+        "word": "书"
+      }
     },
     {
       "id": "ZH-N2",
@@ -3688,7 +4296,11 @@
         "—"
       ],
       "finite": false,
-      "say": "chá"
+      "say": "chá",
+      "example": {
+        "text": "这是茶。",
+        "word": "茶"
+      }
     },
     {
       "id": "ZH-N3",
@@ -3714,7 +4326,11 @@
         "—"
       ],
       "finite": false,
-      "say": "diànyǐng"
+      "say": "diànyǐng",
+      "example": {
+        "text": "这是电影。",
+        "word": "电影"
+      }
     },
     {
       "id": "ZH-N4",
@@ -3740,7 +4356,11 @@
         "—"
       ],
       "finite": false,
-      "say": "huā"
+      "say": "huā",
+      "example": {
+        "text": "这是花。",
+        "word": "花"
+      }
     },
     {
       "id": "ZH-D1",
@@ -3767,7 +4387,11 @@
       ],
       "finite": false,
       "say": "zhège",
-      "detType": "determiner"
+      "detType": "determiner",
+      "example": {
+        "text": "这个书很好看。",
+        "word": "这个"
+      }
     },
     {
       "id": "ZH-D2",
@@ -3794,7 +4418,11 @@
       ],
       "finite": false,
       "say": "dà",
-      "detType": "adjective"
+      "detType": "adjective",
+      "example": {
+        "text": "很大。",
+        "word": "大"
+      }
     },
     {
       "id": "ZH-C1",
@@ -3817,7 +4445,11 @@
       ],
       "finite": false,
       "say": "hé",
-      "connectorType": "clause"
+      "connectorType": "clause",
+      "example": {
+        "text": "我看书和写字。",
+        "word": "和"
+      }
     },
     {
       "id": "ZH-C2",
@@ -3840,7 +4472,11 @@
       ],
       "finite": false,
       "say": "zuótiān",
-      "connectorType": "time"
+      "connectorType": "time",
+      "example": {
+        "text": "昨天我看了一本书。",
+        "word": "昨天"
+      }
     },
     {
       "id": "ZH-F1",
@@ -3863,7 +4499,11 @@
       ],
       "finite": true,
       "say": "wǒ xǐhuan",
-      "selfSubject": true
+      "selfSubject": true,
+      "example": {
+        "text": "「我喜欢」，他说。",
+        "word": "我喜欢"
+      }
     },
     {
       "id": "ZH-F2",
@@ -3887,7 +4527,11 @@
       ],
       "finite": true,
       "say": "qǐng",
-      "selfSubject": true
+      "selfSubject": true,
+      "example": {
+        "text": "「请」，他说。",
+        "word": "请"
+      }
     },
     {
       "id": "ES-N5",
@@ -3913,7 +4557,11 @@
         "—"
       ],
       "finite": false,
-      "say": "AH-gwah"
+      "say": "AH-gwah",
+      "example": {
+        "text": "La agua está aquí.",
+        "word": "agua"
+      }
     },
     {
       "id": "ES-N6",
@@ -3939,7 +4587,11 @@
         "—"
       ],
       "finite": false,
-      "say": "MOO-see-kah"
+      "say": "MOO-see-kah",
+      "example": {
+        "text": "La música está aquí.",
+        "word": "música"
+      }
     },
     {
       "id": "ES-C3",
@@ -3962,7 +4614,11 @@
       ],
       "finite": false,
       "say": "PEH-roh",
-      "connectorType": "clause"
+      "connectorType": "clause",
+      "example": {
+        "text": "Quiero ir, pero no puedo.",
+        "word": "pero"
+      }
     },
     {
       "id": "FR-N5",
@@ -3988,7 +4644,11 @@
         "—"
       ],
       "finite": false,
-      "say": "oh"
+      "say": "oh",
+      "example": {
+        "text": "La eau est ici.",
+        "word": "eau"
+      }
     },
     {
       "id": "FR-N6",
@@ -4014,7 +4674,11 @@
         "—"
       ],
       "finite": false,
-      "say": "moo-ZEEK"
+      "say": "moo-ZEEK",
+      "example": {
+        "text": "La musique est ici.",
+        "word": "musique"
+      }
     },
     {
       "id": "FR-C3",
@@ -4037,7 +4701,11 @@
       ],
       "finite": false,
       "say": "meh",
-      "connectorType": "clause"
+      "connectorType": "clause",
+      "example": {
+        "text": "Je veux y aller, mais je ne peux pas.",
+        "word": "mais"
+      }
     },
     {
       "id": "IT-N5",
@@ -4063,7 +4731,11 @@
         "—"
       ],
       "finite": false,
-      "say": "AH-kwah"
+      "say": "AH-kwah",
+      "example": {
+        "text": "La acqua è qui.",
+        "word": "acqua"
+      }
     },
     {
       "id": "IT-N6",
@@ -4089,7 +4761,11 @@
         "—"
       ],
       "finite": false,
-      "say": "MOO-zee-kah"
+      "say": "MOO-zee-kah",
+      "example": {
+        "text": "La musica è qui.",
+        "word": "musica"
+      }
     },
     {
       "id": "IT-C3",
@@ -4112,7 +4788,11 @@
       ],
       "finite": false,
       "say": "mah",
-      "connectorType": "clause"
+      "connectorType": "clause",
+      "example": {
+        "text": "Voglio andare, ma non posso.",
+        "word": "ma"
+      }
     },
     {
       "id": "DE-N5",
@@ -4138,7 +4818,11 @@
         "—"
       ],
       "finite": false,
-      "say": "VAH-ser"
+      "say": "VAH-ser",
+      "example": {
+        "text": "Das Wasser ist hier.",
+        "word": "Wasser"
+      }
     },
     {
       "id": "DE-N6",
@@ -4164,7 +4848,11 @@
         "—"
       ],
       "finite": false,
-      "say": "moo-ZEEK"
+      "say": "moo-ZEEK",
+      "example": {
+        "text": "Die Musik ist hier.",
+        "word": "Musik"
+      }
     },
     {
       "id": "DE-C3",
@@ -4187,7 +4875,11 @@
       ],
       "finite": false,
       "say": "AH-ber",
-      "connectorType": "clause"
+      "connectorType": "clause",
+      "example": {
+        "text": "Ich will gehen, aber ich kann nicht.",
+        "word": "aber"
+      }
     },
     {
       "id": "EN-N5",
@@ -4213,7 +4905,11 @@
         "—"
       ],
       "finite": false,
-      "say": "WAW-ter"
+      "say": "WAW-ter",
+      "example": {
+        "text": "The water is here.",
+        "word": "water"
+      }
     },
     {
       "id": "EN-N6",
@@ -4239,7 +4935,11 @@
         "—"
       ],
       "finite": false,
-      "say": "MYOO-zik"
+      "say": "MYOO-zik",
+      "example": {
+        "text": "The music is here.",
+        "word": "music"
+      }
     },
     {
       "id": "EN-C3",
@@ -4262,7 +4962,11 @@
       ],
       "finite": false,
       "say": "but",
-      "connectorType": "clause"
+      "connectorType": "clause",
+      "example": {
+        "text": "I want to go, but I cannot.",
+        "word": "but"
+      }
     },
     {
       "id": "JA-N5",
@@ -4284,7 +4988,11 @@
         "—"
       ],
       "finite": false,
-      "say": "mizu"
+      "say": "mizu",
+      "example": {
+        "text": "これは みず です。",
+        "word": "みず"
+      }
     },
     {
       "id": "JA-N6",
@@ -4306,7 +5014,11 @@
         "—"
       ],
       "finite": false,
-      "say": "ongaku"
+      "say": "ongaku",
+      "example": {
+        "text": "これは おんがく です。",
+        "word": "おんがく"
+      }
     },
     {
       "id": "JA-C3",
@@ -4329,7 +5041,11 @@
       ],
       "finite": false,
       "say": "demo",
-      "connectorType": "clause"
+      "connectorType": "clause",
+      "example": {
+        "text": "いきます。でも いそがしいです。",
+        "word": "でも"
+      }
     },
     {
       "id": "ZH-N5",
@@ -4351,7 +5067,11 @@
         "—"
       ],
       "finite": false,
-      "say": "shuǐ"
+      "say": "shuǐ",
+      "example": {
+        "text": "这是水。",
+        "word": "水"
+      }
     },
     {
       "id": "ZH-N6",
@@ -4373,7 +5093,11 @@
         "—"
       ],
       "finite": false,
-      "say": "yīnyuè"
+      "say": "yīnyuè",
+      "example": {
+        "text": "这是音乐。",
+        "word": "音乐"
+      }
     },
     {
       "id": "ZH-C3",
@@ -4396,7 +5120,11 @@
       ],
       "finite": false,
       "say": "dànshì",
-      "connectorType": "clause"
+      "connectorType": "clause",
+      "example": {
+        "text": "我想去，但是不能去。",
+        "word": "但是"
+      }
     },
     {
       "id": "ES-E1",
@@ -4420,7 +5148,11 @@
       "finite": true,
       "selfSubject": true,
       "say": "TEN-goh AHM-breh",
-      "exprType": "predicate"
+      "exprType": "predicate",
+      "example": {
+        "text": "«tengo hambre», dijo él.",
+        "word": "tengo hambre"
+      }
     },
     {
       "id": "ES-E2",
@@ -4444,7 +5176,11 @@
       "finite": true,
       "selfSubject": true,
       "say": "AH-seh FREE-oh",
-      "exprType": "predicate"
+      "exprType": "predicate",
+      "example": {
+        "text": "«hace frío», dijo él.",
+        "word": "hace frío"
+      }
     },
     {
       "id": "ES-E3",
@@ -4468,7 +5204,11 @@
       "finite": false,
       "floats": true,
       "say": "BWEH-nos DEE-as",
-      "exprType": "formula"
+      "exprType": "formula",
+      "example": {
+        "text": "«buenos días», dijo él.",
+        "word": "buenos días"
+      }
     },
     {
       "id": "ES-E4",
@@ -4493,7 +5233,11 @@
       "finite": false,
       "floats": true,
       "say": "por fah-BOR",
-      "exprType": "formula"
+      "exprType": "formula",
+      "example": {
+        "text": "«por favor», dijo él.",
+        "word": "por favor"
+      }
     },
     {
       "id": "FR-E1",
@@ -4517,7 +5261,11 @@
       "finite": true,
       "selfSubject": true,
       "say": "zhay FAN",
-      "exprType": "predicate"
+      "exprType": "predicate",
+      "example": {
+        "text": "«j'ai faim», dit-il.",
+        "word": "j'ai faim"
+      }
     },
     {
       "id": "FR-E2",
@@ -4541,7 +5289,11 @@
       "finite": true,
       "selfSubject": true,
       "say": "eel fay BOH",
-      "exprType": "predicate"
+      "exprType": "predicate",
+      "example": {
+        "text": "«il fait beau», dit-il.",
+        "word": "il fait beau"
+      }
     },
     {
       "id": "FR-E3",
@@ -4566,7 +5318,11 @@
       "finite": false,
       "floats": true,
       "say": "seel voo PLEH",
-      "exprType": "formula"
+      "exprType": "formula",
+      "example": {
+        "text": "«s'il vous plaît», dit-il.",
+        "word": "s'il vous plaît"
+      }
     },
     {
       "id": "FR-E4",
@@ -4591,7 +5347,11 @@
       "finite": false,
       "floats": true,
       "say": "mair-SEE boh-KOO",
-      "exprType": "formula"
+      "exprType": "formula",
+      "example": {
+        "text": "«merci beaucoup», dit-il.",
+        "word": "merci beaucoup"
+      }
     },
     {
       "id": "IT-E1",
@@ -4615,7 +5375,11 @@
       "finite": true,
       "selfSubject": true,
       "say": "oh FAH-meh",
-      "exprType": "predicate"
+      "exprType": "predicate",
+      "example": {
+        "text": "«ho fame», disse lui.",
+        "word": "ho fame"
+      }
     },
     {
       "id": "IT-E2",
@@ -4639,7 +5403,11 @@
       "finite": true,
       "selfSubject": true,
       "say": "fah KAHL-doh",
-      "exprType": "predicate"
+      "exprType": "predicate",
+      "example": {
+        "text": "«fa caldo», disse lui.",
+        "word": "fa caldo"
+      }
     },
     {
       "id": "IT-E3",
@@ -4663,7 +5431,11 @@
       "finite": false,
       "floats": true,
       "say": "BWOH-nah jor-NAH-tah",
-      "exprType": "formula"
+      "exprType": "formula",
+      "example": {
+        "text": "«buona giornata», disse lui.",
+        "word": "buona giornata"
+      }
     },
     {
       "id": "IT-E4",
@@ -4688,7 +5460,11 @@
       "finite": false,
       "floats": true,
       "say": "GRAH-tsee-eh MEEL-leh",
-      "exprType": "formula"
+      "exprType": "formula",
+      "example": {
+        "text": "«grazie mille», disse lui.",
+        "word": "grazie mille"
+      }
     },
     {
       "id": "DE-E1",
@@ -4713,7 +5489,11 @@
       "finite": true,
       "selfSubject": true,
       "say": "ikh HAH-buh HOONG-er",
-      "exprType": "predicate"
+      "exprType": "predicate",
+      "example": {
+        "text": "«ich habe Hunger», sagte er.",
+        "word": "ich habe Hunger"
+      }
     },
     {
       "id": "DE-E2",
@@ -4738,7 +5518,11 @@
       "finite": true,
       "selfSubject": true,
       "say": "ess ist KALT",
-      "exprType": "predicate"
+      "exprType": "predicate",
+      "example": {
+        "text": "«es ist kalt», sagte er.",
+        "word": "es ist kalt"
+      }
     },
     {
       "id": "DE-E3",
@@ -4762,7 +5546,11 @@
       "finite": false,
       "floats": true,
       "say": "GOO-ten MOR-gen",
-      "exprType": "formula"
+      "exprType": "formula",
+      "example": {
+        "text": "«guten Morgen», sagte er.",
+        "word": "guten Morgen"
+      }
     },
     {
       "id": "DE-E4",
@@ -4787,7 +5575,11 @@
       "finite": false,
       "floats": true,
       "say": "FEE-len DAHNK",
-      "exprType": "formula"
+      "exprType": "formula",
+      "example": {
+        "text": "«vielen Dank», sagte er.",
+        "word": "vielen Dank"
+      }
     },
     {
       "id": "EN-E1",
@@ -4811,7 +5603,11 @@
       "finite": true,
       "selfSubject": true,
       "say": "eyem HUNG-gree",
-      "exprType": "predicate"
+      "exprType": "predicate",
+      "example": {
+        "text": "«I'm hungry», he said.",
+        "word": "I'm hungry"
+      }
     },
     {
       "id": "EN-E2",
@@ -4835,7 +5631,11 @@
       "finite": true,
       "selfSubject": true,
       "say": "its RAY-ning",
-      "exprType": "predicate"
+      "exprType": "predicate",
+      "example": {
+        "text": "«it's raining», he said.",
+        "word": "it's raining"
+      }
     },
     {
       "id": "EN-E3",
@@ -4859,7 +5659,11 @@
       "finite": false,
       "floats": true,
       "say": "good MOR-ning",
-      "exprType": "formula"
+      "exprType": "formula",
+      "example": {
+        "text": "«good morning», he said.",
+        "word": "good morning"
+      }
     },
     {
       "id": "EN-E4",
@@ -4884,7 +5688,11 @@
       "finite": false,
       "floats": true,
       "say": "THANK yoo",
-      "exprType": "formula"
+      "exprType": "formula",
+      "example": {
+        "text": "«thank you», he said.",
+        "word": "thank you"
+      }
     },
     {
       "id": "JA-E1",
@@ -4908,7 +5716,11 @@
       "finite": true,
       "selfSubject": true,
       "say": "onaka ga suita",
-      "exprType": "predicate"
+      "exprType": "predicate",
+      "example": {
+        "text": "「おなかがすいた」と いいました。",
+        "word": "おなかがすいた"
+      }
     },
     {
       "id": "JA-E2",
@@ -4933,7 +5745,11 @@
       "finite": true,
       "selfSubject": true,
       "say": "samui desu",
-      "exprType": "predicate"
+      "exprType": "predicate",
+      "example": {
+        "text": "「さむいです」と いいました。",
+        "word": "さむいです"
+      }
     },
     {
       "id": "JA-E3",
@@ -4958,7 +5774,11 @@
       "finite": false,
       "floats": true,
       "say": "ohayō gozaimasu",
-      "exprType": "formula"
+      "exprType": "formula",
+      "example": {
+        "text": "「おはようございます」と いいました。",
+        "word": "おはようございます"
+      }
     },
     {
       "id": "JA-E4",
@@ -4983,7 +5803,11 @@
       "finite": false,
       "floats": true,
       "say": "arigatō gozaimasu",
-      "exprType": "formula"
+      "exprType": "formula",
+      "example": {
+        "text": "「ありがとうございます」と いいました。",
+        "word": "ありがとうございます"
+      }
     },
     {
       "id": "ZH-E1",
@@ -5007,7 +5831,11 @@
       "finite": true,
       "selfSubject": true,
       "say": "wǒ è le",
-      "exprType": "predicate"
+      "exprType": "predicate",
+      "example": {
+        "text": "「我饿了」，他说。",
+        "word": "我饿了"
+      }
     },
     {
       "id": "ZH-E2",
@@ -5031,7 +5859,11 @@
       "finite": true,
       "selfSubject": true,
       "say": "jīntiān hěn lěng",
-      "exprType": "predicate"
+      "exprType": "predicate",
+      "example": {
+        "text": "「今天很冷」，他说。",
+        "word": "今天很冷"
+      }
     },
     {
       "id": "ZH-E3",
@@ -5055,7 +5887,11 @@
       "finite": false,
       "floats": true,
       "say": "zǎoshang hǎo",
-      "exprType": "formula"
+      "exprType": "formula",
+      "example": {
+        "text": "「早上好」，他说。",
+        "word": "早上好"
+      }
     },
     {
       "id": "ZH-E4",
@@ -5080,7 +5916,11 @@
       "finite": false,
       "floats": true,
       "say": "fēicháng gǎnxiè",
-      "exprType": "formula"
+      "exprType": "formula",
+      "example": {
+        "text": "「非常感谢」，他说。",
+        "word": "非常感谢"
+      }
     },
     {
       "id": "EN-I1",
@@ -5104,7 +5944,11 @@
       "finite": true,
       "say": "eets",
       "img": "assets/cards/eating-man.png",
-      "cardType": "verb"
+      "cardType": "verb",
+      "example": {
+        "text": "He eats something.",
+        "word": "eats"
+      }
     },
     {
       "id": "EN-I2",
@@ -5130,7 +5974,11 @@
       "finite": false,
       "say": "howss",
       "img": "assets/cards/house.png",
-      "cardType": "noun"
+      "cardType": "noun",
+      "example": {
+        "text": "The house is here.",
+        "word": "house"
+      }
     },
     {
       "id": "ES-I1",
@@ -5156,7 +6004,11 @@
       "finite": false,
       "say": "kah-FEH",
       "img": "assets/cards/coffee.png",
-      "cardType": "noun"
+      "cardType": "noun",
+      "example": {
+        "text": "El café está aquí.",
+        "word": "café"
+      }
     },
     {
       "id": "FR-I1",
@@ -5182,7 +6034,11 @@
       "finite": false,
       "say": "shah",
       "img": "assets/cards/cat.png",
-      "cardType": "noun"
+      "cardType": "noun",
+      "example": {
+        "text": "Le chat est ici.",
+        "word": "chat"
+      }
     },
     {
       "id": "FR-I2",
@@ -5206,7 +6062,11 @@
       "finite": true,
       "say": "lee",
       "img": "assets/cards/reading-woman.png",
-      "cardType": "verb"
+      "cardType": "verb",
+      "example": {
+        "text": "Il lit un livre.",
+        "word": "lit"
+      }
     },
     {
       "id": "IT-I1",
@@ -5232,7 +6092,11 @@
       "finite": false,
       "say": "KAH-neh",
       "img": "assets/cards/dog.png",
-      "cardType": "noun"
+      "cardType": "noun",
+      "example": {
+        "text": "Il cane è qui.",
+        "word": "cane"
+      }
     },
     {
       "id": "IT-I2",
@@ -5256,7 +6120,11 @@
       "finite": true,
       "say": "DOR-meh",
       "img": "assets/cards/sleeping.png",
-      "cardType": "verb"
+      "cardType": "verb",
+      "example": {
+        "text": "Lui dorme un caffè.",
+        "word": "dorme"
+      }
     },
     {
       "id": "DE-I1",
@@ -5282,7 +6150,11 @@
       "finite": false,
       "say": "OW-toh",
       "img": "assets/cards/car.png",
-      "cardType": "noun"
+      "cardType": "noun",
+      "example": {
+        "text": "Das Auto ist hier.",
+        "word": "Auto"
+      }
     },
     {
       "id": "DE-I2",
@@ -5307,7 +6179,11 @@
       "finite": true,
       "say": "RAYG-net",
       "img": "assets/cards/rain-cloud.png",
-      "cardType": "verb"
+      "cardType": "verb",
+      "example": {
+        "text": "Es regnet heute.",
+        "word": "regnet"
+      }
     },
     {
       "id": "JA-I1",
@@ -5332,7 +6208,11 @@
       "finite": true,
       "say": "tabemasu",
       "img": "assets/cards/eating-chopsticks.png",
-      "cardType": "verb"
+      "cardType": "verb",
+      "example": {
+        "text": "わたしは なにかをたべます。",
+        "word": "たべます"
+      }
     },
     {
       "id": "ZH-I1",
@@ -5358,7 +6238,11 @@
       "finite": false,
       "say": "chá",
       "img": "assets/cards/tea.png",
-      "cardType": "noun"
+      "cardType": "noun",
+      "example": {
+        "text": "这是茶。",
+        "word": "茶"
+      }
     },
     {
       "id": "ZH-I2",
@@ -5382,7 +6266,11 @@
       "finite": true,
       "say": "xiàyǔ",
       "img": "assets/cards/umbrella-rain.png",
-      "cardType": "verb"
+      "cardType": "verb",
+      "example": {
+        "text": "今天下雨。",
+        "word": "下雨"
+      }
     },
     {
       "id": "ES-I2",
@@ -5408,7 +6296,11 @@
       "finite": false,
       "say": "LEE-broh",
       "cardType": "noun",
-      "img": "assets/cards/book.png"
+      "img": "assets/cards/book.png",
+      "example": {
+        "text": "El libro está aquí.",
+        "word": "libro"
+      }
     },
     {
       "id": "ES-I3",
@@ -5434,7 +6326,11 @@
       "finite": false,
       "say": "FLOH-rehs",
       "cardType": "noun",
-      "img": "assets/cards/flowers.png"
+      "img": "assets/cards/flowers.png",
+      "example": {
+        "text": "Las flores están aquí.",
+        "word": "flores"
+      }
     },
     {
       "id": "FR-I3",
@@ -5460,7 +6356,11 @@
       "finite": false,
       "say": "LEE-vruh",
       "cardType": "noun",
-      "img": "assets/cards/book.png"
+      "img": "assets/cards/book.png",
+      "example": {
+        "text": "Le livre est ici.",
+        "word": "livre"
+      }
     },
     {
       "id": "IT-I3",
@@ -5486,7 +6386,11 @@
       "finite": false,
       "say": "FYOH-ree",
       "cardType": "noun",
-      "img": "assets/cards/flowers.png"
+      "img": "assets/cards/flowers.png",
+      "example": {
+        "text": "I fiori sono qui.",
+        "word": "fiori"
+      }
     },
     {
       "id": "DE-I3",
@@ -5512,7 +6416,11 @@
       "finite": false,
       "say": "tish",
       "cardType": "noun",
-      "img": "assets/cards/table.png"
+      "img": "assets/cards/table.png",
+      "example": {
+        "text": "Der Tisch ist hier.",
+        "word": "Tisch"
+      }
     },
     {
       "id": "DE-I4",
@@ -5538,7 +6446,11 @@
       "finite": false,
       "say": "bookh",
       "cardType": "noun",
-      "img": "assets/cards/book.png"
+      "img": "assets/cards/book.png",
+      "example": {
+        "text": "Das Buch ist hier.",
+        "word": "Buch"
+      }
     },
     {
       "id": "JA-I2",
@@ -5566,7 +6478,11 @@
       "finite": false,
       "say": "hon",
       "cardType": "noun",
-      "img": "assets/cards/book.png"
+      "img": "assets/cards/book.png",
+      "example": {
+        "text": "これは ほん です。",
+        "word": "ほん"
+      }
     },
     {
       "id": "JA-I3",
@@ -5588,7 +6504,11 @@
       "finite": false,
       "say": "mizu",
       "cardType": "noun",
-      "img": "assets/cards/water.png"
+      "img": "assets/cards/water.png",
+      "example": {
+        "text": "これは みず です。",
+        "word": "みず"
+      }
     },
     {
       "id": "ZH-I3",
@@ -5614,7 +6534,11 @@
       "finite": false,
       "say": "shū",
       "cardType": "noun",
-      "img": "assets/cards/book.png"
+      "img": "assets/cards/book.png",
+      "example": {
+        "text": "这是书。",
+        "word": "书"
+      }
     },
     {
       "id": "ZH-I4",
@@ -5636,7 +6560,11 @@
       "finite": false,
       "say": "shuǐ",
       "cardType": "noun",
-      "img": "assets/cards/water.png"
+      "img": "assets/cards/water.png",
+      "example": {
+        "text": "这是水。",
+        "word": "水"
+      }
     }
   ]
 }

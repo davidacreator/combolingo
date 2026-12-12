@@ -534,3 +534,23 @@ h1 em { font-style: normal; font-weight: 400; color: var(--muted); }
 }
 .seat-n, .seat-s { align-self: start; }
 #buildstrip { min-height: 168px; }
+
+/* ---------- example sentence on the card face ---------- */
+.exline {
+  display: block;
+  margin-top: 5px;
+  font-size: 11px;
+  line-height: 1.35;
+  color: var(--ink);
+  opacity: 0.78;
+  font-family: var(--mono);
+}
+.exline .exword {
+  background: none;
+  color: var(--ink);
+  font-weight: 700;
+  opacity: 1;
+  border-bottom: 2px solid currentColor;
+  padding-bottom: 1px;
+}
+.bc .exline { font-size: 10.5px; margin-top: 4px; }
