@@ -597,6 +597,7 @@
     /* A rejected sentence never takes cards off the table for good: they go
        back to the hand and the turn passes. */
     build = [];
+    topUpHand(player);
     game.turn += 1;
     if (game.turn >= TURNS_PER_ROUND) {
       game.done = true;
@@ -604,6 +605,20 @@
       game.active = game.turn;
     }
     render();
+  }
+
+  /* Every seat plays with seven cards every turn: after the turn's cards leave
+     the hand, the same seat is dealt back up to the hand limit. No seat is ever
+     dealt more than the hand limit in a single turn. */
+  function topUpHand(player) {
+    if (!game || !game.pool) return;
+    var dealt = 0;
+    var hand = game.hands[player];
+    while (hand.length < HAND && dealt < HAND && game.pool.length) {
+      hand.push(game.pool.shift());
+      dealt += 1;
+    }
+    game.dealtThisTurn = dealt;
   }
 
   function newRound() {
@@ -648,7 +663,9 @@
       scores: [0, 0, 0, 0],
       active: 0,
       turn: 0,
-      done: false
+      done: false,
+      pool: pool,
+      dealtThisTurn: 0
     };
     build = []; attempts = []; roundTotal = 0; longest = 0; bestTurn = 0;
     render();

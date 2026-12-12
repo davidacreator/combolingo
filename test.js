@@ -74,13 +74,13 @@ cases.forEach((c, i) => {
 
 /* deck shape */
 const imgCards = deck.cards.filter(c => c.group === 'image');
-if (imgCards.length !== 12) { fails++; console.log('FAIL image card count ' + imgCards.length); }
+if (imgCards.length !== 22) { fails++; console.log('FAIL image card count ' + imgCards.length); }
 if (imgCards.some(c => !c.img || !c.word)) { fails++; console.log('FAIL an image card is missing its picture or its word'); }
 const expr = deck.cards.filter(c => c.group === 'expression');
 if (expr.length !== 28) { fails++; console.log('FAIL expression card count ' + expr.length); }
 if (expr.filter(c => c.floats).length !== 14) { fails++; console.log('FAIL floating sayings ' + expr.filter(c => c.floats).length); }
 if (deck.handLimit !== 7) { fails++; console.log('FAIL hand limit ' + deck.handLimit); }
-if (deck.cards.length !== 222) { fails++; console.log('FAIL deck size ' + deck.cards.length); }
+if (deck.cards.length !== 232) { fails++; console.log('FAIL deck size ' + deck.cards.length); }
 
 console.log(fails ? `\n${fails} failing` : '\nall cases pass');
 process.exit(fails ? 1 : 0);

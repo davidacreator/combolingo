@@ -1,9 +1,9 @@
 {
   "name": "ComboLingo starter deck",
-  "version": 4,
+  "version": 5,
   "minCards": 3,
   "handLimit": 7,
-  "notes": "Seven languages, word + phrase + expression + picture layers. 222 cards. Picture cards carry an image instead of a word on the face; their strip is identical to the matching word card. Starter word list: values and feature bundles conform to the strip, so Spark's curated list can drop straight in.",
+  "notes": "Seven languages, word + phrase + expression + picture layers. 232 cards. Text cards carry no illustration; picture-only cards carry an image instead of a word with the same strip as their word card.",
   "groups": {
     "verb": {
       "label": "Verb, finite",
@@ -5383,6 +5383,260 @@
       "say": "xiàyǔ",
       "img": "assets/cards/umbrella-rain.png",
       "cardType": "verb"
+    },
+    {
+      "id": "ES-I2",
+      "lang": "ES",
+      "group": "image",
+      "word": "libro",
+      "gloss": "book",
+      "value": 3,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "LEE-broh",
+      "cardType": "noun",
+      "img": "assets/cards/book.png"
+    },
+    {
+      "id": "ES-I3",
+      "lang": "ES",
+      "group": "image",
+      "word": "flores",
+      "gloss": "flowers",
+      "value": 3,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "f",
+        "number": "pl",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "FLOH-rehs",
+      "cardType": "noun",
+      "img": "assets/cards/flowers.png"
+    },
+    {
+      "id": "FR-I3",
+      "lang": "FR",
+      "group": "image",
+      "word": "livre",
+      "gloss": "book",
+      "value": 3,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "LEE-vruh",
+      "cardType": "noun",
+      "img": "assets/cards/book.png"
+    },
+    {
+      "id": "IT-I3",
+      "lang": "IT",
+      "group": "image",
+      "word": "fiori",
+      "gloss": "flowers",
+      "value": 3,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "pl",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "FYOH-ree",
+      "cardType": "noun",
+      "img": "assets/cards/flowers.png"
+    },
+    {
+      "id": "DE-I3",
+      "lang": "DE",
+      "group": "image",
+      "word": "Tisch",
+      "gloss": "table",
+      "value": 3,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "sg",
+        "case": "ACC"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "tish",
+      "cardType": "noun",
+      "img": "assets/cards/table.png"
+    },
+    {
+      "id": "DE-I4",
+      "lang": "DE",
+      "group": "image",
+      "word": "Buch",
+      "gloss": "book",
+      "value": 3,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "n",
+        "number": "sg",
+        "case": "ACC"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "bookh",
+      "cardType": "noun",
+      "img": "assets/cards/book.png"
+    },
+    {
+      "id": "JA-I2",
+      "lang": "JA",
+      "group": "image",
+      "word": "ほん",
+      "gloss": "book",
+      "value": 3,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "*",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "R9"
+      ],
+      "finite": false,
+      "say": "hon",
+      "cardType": "noun",
+      "img": "assets/cards/book.png"
+    },
+    {
+      "id": "JA-I3",
+      "lang": "JA",
+      "group": "image",
+      "word": "みず",
+      "gloss": "water",
+      "value": 3,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "mizu",
+      "cardType": "noun",
+      "img": "assets/cards/water.png"
+    },
+    {
+      "id": "ZH-I3",
+      "lang": "ZH",
+      "group": "image",
+      "word": "书",
+      "gloss": "book",
+      "value": 3,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "shū",
+      "cardType": "noun",
+      "img": "assets/cards/book.png"
+    },
+    {
+      "id": "ZH-I4",
+      "lang": "ZH",
+      "group": "image",
+      "word": "水",
+      "gloss": "water",
+      "value": 3,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "shuǐ",
+      "cardType": "noun",
+      "img": "assets/cards/water.png"
     }
   ]
 }
