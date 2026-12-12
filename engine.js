@@ -39,7 +39,8 @@
     return ({
       verb: 'Verb, finite', pronoun: 'Pronoun', noun: 'Noun',
       detadj: 'Determiner / adjective', connector: 'Connector / particle',
-      phrase: 'Phrase', expression: 'Expression / saying'
+      phrase: 'Phrase', expression: 'Expression / saying',
+      image: 'Picture card'
     })[g] || g;
   }
 
