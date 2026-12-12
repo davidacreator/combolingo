@@ -15,6 +15,7 @@
   var TENSE_ABBR = { PRES: 'PRE', PAST: 'PST', FUT: 'FUT', COND: 'CND', SUBJ: 'SBJ', IMP: 'IMP', '—': '—', '*': 'any' };
 
   var deck = null;
+  var shuffled = null;   /* the deck's display order, reshuffled on every load */
   var HAND = 7;
   var game = null;
   var roundNo = 0;
@@ -122,6 +123,7 @@
     deck = data;
     byId = {};
     deck.cards.forEach(function (c) { byId[c.id] = c; });
+    shuffleOrder();   /* a fresh order every load; the filters still cut it */
     build = []; attempts = []; roundTotal = 0; longest = 0; bestTurn = 0;
     if (!deck.minCards) deck.minCards = 3;
     HAND = deck.handLimit || 7;
@@ -205,9 +207,22 @@
     }).join('');
   }
 
+  function shuffleOrder() {
+    var ids = deck.cards.map(function (c) { return c.id; });
+    for (var i = ids.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = ids[i]; ids[i] = ids[j]; ids[j] = t;
+    }
+    shuffled = ids;
+  }
+
   function filteredCards() {
     var q = query.trim().toLowerCase();
-    return deck.cards.filter(function (c) {
+    var pos = {};
+    (shuffled || []).forEach(function (id, i) { pos[id] = i; });
+    return deck.cards.slice().sort(function (a, b) {
+      return (pos[a.id] == null ? 0 : pos[a.id]) - (pos[b.id] == null ? 0 : pos[b.id]);
+    }).filter(function (c) {
       if (langFilter !== 'ALL' && c.lang !== langFilter) return false;
       if (groupFilter !== 'all' && c.group !== groupFilter) return false;
       if (q) {
