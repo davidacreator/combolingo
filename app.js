@@ -196,7 +196,7 @@
     }
     return '<span class="wordline"><b class="' + (c.lang === 'JA' ? 'jp' : c.lang === 'ZH' ? 'cn' : '') + '">' + esc(c.word) + '</b>' +
       (c.say ? '<span class="say">' + esc(c.say) + '</span>' : '') +
-      '<span class="gloss">' + esc(c.gloss) + '</span></span>';
+      '<span class="gloss">(' + esc(c.gloss) + ')</span></span>';
   }
 
   function renderRuleCodes() {
@@ -332,7 +332,7 @@
         if (!hc) continue;
         fan += '<span class="handcard cat-' + hc.group + '" title="' + esc(hc.img ? 'picture card' : hc.word + (hc.gloss ? ' — ' + hc.gloss : '')) + '">' +
           (hc.img ? '<img src="' + esc(hc.img) + '" alt="">' : '<b>' + esc(hc.word) + '</b>' +
-            (hc.gloss && hc.gloss !== hc.word ? '<em>' + esc(hc.gloss) + '</em>' : '')) +
+            (hc.gloss && hc.gloss !== hc.word ? '<em>(' + esc(hc.gloss) + ')</em>' : '')) +
           '</span>';
       }
       el.className = 'seat ' + s.cls + (active ? ' active' : '') + (game && game.done ? ' done' : '');
@@ -361,7 +361,7 @@
           : '<span class="bcword' + (c.lang === 'JA' ? ' jp' : c.lang === 'ZH' ? ' cn' : '') + '">' + esc(c.word) + '</span>') +
         (c.img ? '' : '<span class="bclang">' + c.lang + '</span>') + '</div>' +
         (c.say && !c.img ? '<div class="bcsay">' + esc(c.say) + '</div>' : '') +
-        (c.img ? '' : '<div class="bcgloss">' + esc(c.gloss) + '</div>') +
+        (c.img ? '' : '<div class="bcgloss">(' + esc(c.gloss) + ')</div>') +
         (c.img ? '' : exHTML(c)) +
         '<div class="bcmeta">' + (c.img ? '' : '<span class="slotbadge">' + esc(slotShort(c)) + '</span>') +
         '<span class="bcvalue">face ' + c.value + '</span>' +
