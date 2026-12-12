@@ -19,7 +19,7 @@
   var game = null;
   var roundNo = 0;
   var bestTurn = 0;
-  var showAllCards = false;
+  var showAllCards = true;   /* the left panel always shows the whole deck */
   var byId = {};
   var build = [];
   var attempts = [];
@@ -127,7 +127,7 @@
     $('factCards').textContent = deck.cards.length;
     $('factLangs').textContent = Object.keys(deck.cards.reduce(function (m, c) { if (c.lang !== 'PIC') m[c.lang] = 1; return m; }, {})).length;
     $('factHand').textContent = HAND;
-    $('deckname').textContent = deck.name || 'Loaded deck';
+    if ($('deckname')) $('deckname').textContent = deck.name || 'Loaded deck';
     buildLangChips();
     buildGroupFilter();
     buildCatLegend();
@@ -296,8 +296,7 @@
         ? 'round over · deal the next one'
         : game.hands[game.active].length + ' of ' + HAND + ' cards')
       : '';
-    $('browseBtn').textContent = showAllCards ? 'Hand only' : 'Browse the whole deck';
-    $('browseBtn').setAttribute('aria-pressed', String(showAllCards));
+
     $('undoBtn').disabled = !build.length;
     $('clearBtn').disabled = !build.length;
     $('endturnBtn').disabled = !build.length || !game || game.done;
@@ -698,11 +697,13 @@
   });
   $('endturnBtn').addEventListener('click', endTurn);
   $('newroundBtn').addEventListener('click', newRound);
-  $('browseBtn').addEventListener('click', function () {
+  var browseBtn = $('browseBtn');
+  if (browseBtn) browseBtn.addEventListener('click', function () {
     showAllCards = !showAllCards;
     render();
   });
-  $('deckfile').addEventListener('change', function (e) {
+  var deckFile = $('deckfile');
+  if (deckFile) deckFile.addEventListener('change', function (e) {
     var f = e.target.files && e.target.files[0];
     if (!f) return;
     var reader = new FileReader();
