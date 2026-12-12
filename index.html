@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ComboLingo — Card Ledger</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="shell">
+
+  <header class="masthead">
+    <div class="brand">
+      <div class="mark" aria-hidden="true">
+        <span>H</span><span>A</span><span>B</span><span>L</span><span>O</span><span>P</span><span>A</span>
+      </div>
+      <div>
+        <h1>ComboLingo <em>Card Ledger</em></h1>
+        <p class="tagline">Four players around one board, seven cards each. Build a sentence of three or more cards across seven languages and the ledger rules and scores it.</p>
+      </div>
+    </div>
+    <div class="headtools">
+      <button class="themebtn" id="themeBtn" type="button" aria-pressed="false" title="Switch to dark mode">Dark</button>
+    </div>
+    <div class="deckfacts" id="deckfacts">
+      <div><strong id="factCards">222</strong><span>cards</span></div>
+      <div><strong id="factLangs">7</strong><span>languages</span></div>
+      <div><strong id="factSeats">4</strong><span>players</span></div>
+      <div><strong id="factHand">7</strong><span>card hand</span></div>
+    </div>
+  </header>
+
+  <main class="workbench">
+
+    <!-- ============ HAND ============ -->
+    <section class="panel library" aria-label="The active player's hand">
+      <div class="panel-head">
+        <h2 id="paneltitle">Hand</h2>
+        <span class="hint" id="handhint">7 of 7 cards</span>
+      </div>
+
+      <div class="filters">
+        <div class="langchips" id="langchips" role="group" aria-label="Filter by language"></div>
+        <div class="filterrow">
+          <input id="search" type="search" placeholder="Find a word or gloss" aria-label="Search cards">
+          <select id="groupfilter" aria-label="Filter by card group">
+            <option value="all">All groups</option>
+          </select>
+        </div>
+        <div class="catlegend" id="catlegend" aria-label="Colour key: category"></div>
+      </div>
+
+      <div class="decklist" id="decklist" aria-live="polite"></div>
+      <p class="emptylist" id="emptylist" hidden>No card matches that filter.</p>
+
+      <div class="library-foot">
+        <button class="quiet" id="browseBtn" type="button" aria-pressed="false">Browse the whole deck</button>
+        <a class="quiet" href="deck.json" download>Deck JSON</a>
+        <label class="quiet filelabel">
+          Load a deck
+          <input type="file" id="deckfile" accept="application/json,.json">
+        </label>
+      </div>
+    </section>
+
+    <!-- ============ BOARD ============ -->
+    <section class="panel table-panel" aria-label="The board">
+      <div class="panel-head">
+        <h2>The board</h2>
+        <span class="hint" id="tablehint">Player 1 to play · 0 of 7 placed</span>
+      </div>
+
+      <div class="mat">
+        <div class="seat seat-n" id="seat2"></div>
+        <div class="seat seat-w" id="seat1"></div>
+        <div class="board">
+          <div class="buildstrip" id="buildstrip">
+            <div class="buildempty" id="buildempty">
+              <p>Place cards here in the order they are spoken.</p>
+              <p class="sub">Three or more cards from your hand, in one of the two sentence frames.</p>
+            </div>
+          </div>
+        </div>
+        <div class="seat seat-e" id="seat3"></div>
+        <div class="seat seat-s" id="seat0"></div>
+      </div>
+
+      <div class="table-actions">
+        <button class="btn" id="undoBtn" type="button" disabled>Undo last</button>
+        <button class="btn" id="clearBtn" type="button" disabled>Clear table</button>
+        <button class="btn primary" id="endturnBtn" type="button" disabled>End turn</button>
+      </div>
+
+      <div class="verdict" id="verdict" aria-live="polite">
+        <div class="verdict-top">
+          <div class="scorewrap">
+            <div class="score" id="score">0</div>
+            <div class="scorelabel" id="scorelabel">points this turn</div>
+          </div>
+          <div class="clash" id="clash" hidden>
+            <span class="clashfield" id="clashfield">FIELD</span>
+            <span class="clashtext" id="clashtext"></span>
+          </div>
+        </div>
+
+        <div class="breakdown" id="breakdown"></div>
+
+        <div class="lesson" id="lesson" aria-live="polite"></div>
+
+        <ol class="checks" id="checks"></ol>
+      </div>
+    </section>
+
+    <!-- ============ ROUND ============ -->
+    <section class="panel logpanel" aria-label="Round">
+      <div class="panel-head">
+        <h2>Round <span id="roundno">1</span></h2>
+        <button class="quiet" id="newroundBtn" type="button">Deal next round</button>
+      </div>
+
+      <div class="roundstats">
+        <div class="bigstat"><span id="roundTotal">0</span><small>round points</small></div>
+        <div class="sidefacts">
+          <div><span id="turnCount">0</span><small>of 4 turns</small></div>
+          <div><span id="longestRun">0</span><small>best turn</small></div>
+        </div>
+      </div>
+
+      <p class="roundnote" id="roundnote" hidden></p>
+      <div class="turnpips" id="turnpips" aria-hidden="true"></div>
+
+      <h3 class="loghead">Attempts</h3>
+      <div class="log" id="log">
+        <p class="empty" id="logempty">No turns yet. Each player places three or more cards from their hand and ends the turn.</p>
+      </div>
+
+      <details class="legend">
+        <summary>How the five rules are read</summary>
+        <ol>
+          <li><b>One finite verb per clause.</b> A clause is split at a joining connector. A verb is a verb card, a phrase or a picture that carries one.</li>
+          <li><b>One frame, slots strictly increase.</b> A is subject–verb–object (English order); B is subject–object–verb (Japanese order). A word can carry a position in both frames. Connectors, particles and fixed sayings are slot-free glue.</li>
+          <li><b>Pronoun matches the conjugation.</b> A pro-drop verb may stand alone; an R1 verb may not.</li>
+          <li><b>Determiners and adjectives agree with their noun.</b> Wildcards and picture nouns satisfy anything and create no agreement.</li>
+          <li><b>One live tense per clause.</b> A time marker with another tense is a clash unless an R6 card licenses it.</li>
+        </ol>
+      </details>
+
+      <details class="legend">
+        <summary>How the points are counted</summary>
+        <ol>
+          <li><b>Card points.</b> Every card prints its value. A legal sentence scores the sum of its cards, so more cards means more points.</li>
+          <li><b>Grammar first.</b> The sentence has to pass all five rules — that is the English read of the table. Break one and it scores nothing.</li>
+          <li><b>Second-language bonus.</b> For every other language the sentence also reads in: the highest card value in that language, multiplied by the total value of that language's cards. A mixed sentence that reads in both languages collects both.</li>
+          <li><b>Picture cards.</b> No written word: the image is the card, and the strip still gives its pronoun, tense, conjugation, agreement, slot, context and rule.</li>
+        </ol>
+      </details>
+
+      <details class="legend">
+        <summary>Rule codes</summary>
+        <dl id="rulecodes"></dl>
+      </details>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span id="deckname">ComboLingo deck</span>
+    <span>Four seats, seven cards each, one sentence per turn. A legal sentence clears its cards and passes the deal clockwise; a rejected one returns them to the hand. Colour on the left edge of a card is its category: verb, pronoun, noun, determiner or adjective, connector, phrase, expression, picture.</span>
+  </footer>
+</div>
+
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

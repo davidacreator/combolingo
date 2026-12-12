@@ -1,0 +1,5388 @@
+{
+  "name": "ComboLingo starter deck",
+  "version": 4,
+  "minCards": 3,
+  "handLimit": 7,
+  "notes": "Seven languages, word + phrase + expression + picture layers. 222 cards. Picture cards carry an image instead of a word on the face; their strip is identical to the matching word card. Starter word list: values and feature bundles conform to the strip, so Spark's curated list can drop straight in.",
+  "groups": {
+    "verb": {
+      "label": "Verb, finite",
+      "value": 2
+    },
+    "pronoun": {
+      "label": "Pronoun",
+      "value": 1
+    },
+    "noun": {
+      "label": "Noun",
+      "value": 1
+    },
+    "detadj": {
+      "label": "Determiner + adjective",
+      "value": 2
+    },
+    "connector": {
+      "label": "Connector / particle",
+      "value": 1
+    },
+    "phrase": {
+      "label": "Phrase (2+ words)",
+      "value": 3
+    },
+    "expression": {
+      "label": "Expression / saying",
+      "value": 2
+    },
+    "image": {
+      "label": "Picture card",
+      "value": 3
+    }
+  },
+  "frames": {
+    "A": "subject-verb-object: 1 pronoun · 2 verb · 3 determiner · 4 adjective · 5 noun",
+    "B": "subject-object-verb: 1 pronoun · 2 determiner · 3 adjective · 4 noun · 5 verb"
+  },
+  "ruleCodes": {
+    "R1": "pronoun required",
+    "R3": "pro-drop: the pronoun may be omitted",
+    "R5": "particle: slot-free glue",
+    "R7": "verb second",
+    "R8": "politeness marked",
+    "R9": "wildcard glue: no agreement to satisfy",
+    "R6": "dependent card licensed to carry a second tense",
+    "R10": "fixed saying: slot-free, no verb of its own"
+  },
+  "cards": [
+    {
+      "id": "ES-V1",
+      "lang": "ES",
+      "group": "verb",
+      "word": "leo",
+      "gloss": "I read",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "-o (1s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "LEH-oh"
+    },
+    {
+      "id": "ES-V2",
+      "lang": "ES",
+      "group": "verb",
+      "word": "lee",
+      "gloss": "he reads",
+      "value": 2,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-e (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "LEH-eh"
+    },
+    {
+      "id": "ES-V3",
+      "lang": "ES",
+      "group": "verb",
+      "word": "leí",
+      "gloss": "I read (past)",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PAST",
+      "conj": "-í (1s pretérito)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "leh-EE"
+    },
+    {
+      "id": "ES-V4",
+      "lang": "ES",
+      "group": "verb",
+      "word": "tendría",
+      "gloss": "I would have",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "COND",
+      "conj": "irregular (tener)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "ten-DREE-ah"
+    },
+    {
+      "id": "ES-P1",
+      "lang": "ES",
+      "group": "pronoun",
+      "word": "yo",
+      "gloss": "I",
+      "value": 1,
+      "pronoun": "1s",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "sg",
+        "case": "NOM"
+      },
+      "slot": {
+        "A": 1,
+        "B": 1
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "yoh"
+    },
+    {
+      "id": "ES-P2",
+      "lang": "ES",
+      "group": "pronoun",
+      "word": "él",
+      "gloss": "he",
+      "value": 1,
+      "pronoun": "3s",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "sg",
+        "case": "NOM"
+      },
+      "slot": {
+        "A": 1,
+        "B": 1
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "el"
+    },
+    {
+      "id": "ES-P3",
+      "lang": "ES",
+      "group": "pronoun",
+      "word": "nosotros",
+      "gloss": "we",
+      "value": 1,
+      "pronoun": "1p",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "pl",
+        "case": "NOM"
+      },
+      "slot": {
+        "A": 1,
+        "B": 1
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "noh-SOH-trohs"
+    },
+    {
+      "id": "ES-N1",
+      "lang": "ES",
+      "group": "noun",
+      "word": "libro",
+      "gloss": "book",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "LEE-broh"
+    },
+    {
+      "id": "ES-N2",
+      "lang": "ES",
+      "group": "noun",
+      "word": "casa",
+      "gloss": "house",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "f",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "KAH-sah"
+    },
+    {
+      "id": "ES-N3",
+      "lang": "ES",
+      "group": "noun",
+      "word": "problema",
+      "gloss": "problem",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "proh-BLEH-mah"
+    },
+    {
+      "id": "ES-N4",
+      "lang": "ES",
+      "group": "noun",
+      "word": "flores",
+      "gloss": "flowers",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "f",
+        "number": "pl",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "FLOH-rehs"
+    },
+    {
+      "id": "ES-D1",
+      "lang": "ES",
+      "group": "detadj",
+      "word": "el",
+      "gloss": "the",
+      "value": 2,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 3,
+        "B": 2
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "detType": "determiner",
+      "say": "el"
+    },
+    {
+      "id": "ES-D2",
+      "lang": "ES",
+      "group": "detadj",
+      "word": "gran",
+      "gloss": "great",
+      "value": 2,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 4,
+        "B": 3
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "detType": "adjective",
+      "say": "grahn"
+    },
+    {
+      "id": "ES-C1",
+      "lang": "ES",
+      "group": "connector",
+      "word": "y",
+      "gloss": "and",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "clause",
+      "say": "ee"
+    },
+    {
+      "id": "ES-C2",
+      "lang": "ES",
+      "group": "connector",
+      "word": "ayer",
+      "gloss": "yesterday",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "PAST",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "time",
+      "say": "ah-YEHR"
+    },
+    {
+      "id": "FR-V1",
+      "lang": "FR",
+      "group": "verb",
+      "word": "lis",
+      "gloss": "I read",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "-s (1s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R1"
+      ],
+      "finite": true,
+      "say": "lee"
+    },
+    {
+      "id": "FR-V2",
+      "lang": "FR",
+      "group": "verb",
+      "word": "lisons",
+      "gloss": "we read",
+      "value": 2,
+      "pronoun": "1p",
+      "tense": "PRES",
+      "conj": "-ons (1p pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R1"
+      ],
+      "finite": true,
+      "say": "lee-ZOHN"
+    },
+    {
+      "id": "FR-V3",
+      "lang": "FR",
+      "group": "verb",
+      "word": "lisais",
+      "gloss": "I read (past)",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PAST",
+      "conj": "-ais (1s imparfait)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R1"
+      ],
+      "finite": true,
+      "say": "lee-ZEH"
+    },
+    {
+      "id": "FR-V4",
+      "lang": "FR",
+      "group": "verb",
+      "word": "voudrais",
+      "gloss": "I would like",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "COND",
+      "conj": "irregular (vouloir)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "polite",
+      "rule": [
+        "R1"
+      ],
+      "finite": true,
+      "say": "voo-DREH"
+    },
+    {
+      "id": "FR-P1",
+      "lang": "FR",
+      "group": "pronoun",
+      "word": "je",
+      "gloss": "I",
+      "value": 1,
+      "pronoun": "1s",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "sg",
+        "case": "NOM"
+      },
+      "slot": {
+        "A": 1,
+        "B": 1
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "zhuh"
+    },
+    {
+      "id": "FR-P2",
+      "lang": "FR",
+      "group": "pronoun",
+      "word": "il",
+      "gloss": "he",
+      "value": 1,
+      "pronoun": "3s",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "sg",
+        "case": "NOM"
+      },
+      "slot": {
+        "A": 1,
+        "B": 1
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "eel"
+    },
+    {
+      "id": "FR-P3",
+      "lang": "FR",
+      "group": "pronoun",
+      "word": "nous",
+      "gloss": "we",
+      "value": 1,
+      "pronoun": "1p",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "pl",
+        "case": "NOM"
+      },
+      "slot": {
+        "A": 1,
+        "B": 1
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "noo"
+    },
+    {
+      "id": "FR-N1",
+      "lang": "FR",
+      "group": "noun",
+      "word": "livre",
+      "gloss": "book",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "LEE-vruh"
+    },
+    {
+      "id": "FR-N2",
+      "lang": "FR",
+      "group": "noun",
+      "word": "maison",
+      "gloss": "house",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "f",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "meh-ZOHN"
+    },
+    {
+      "id": "FR-N3",
+      "lang": "FR",
+      "group": "noun",
+      "word": "chat",
+      "gloss": "cat",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "shah"
+    },
+    {
+      "id": "FR-N4",
+      "lang": "FR",
+      "group": "noun",
+      "word": "fleurs",
+      "gloss": "flowers",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "f",
+        "number": "pl",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "fluhr"
+    },
+    {
+      "id": "FR-D1",
+      "lang": "FR",
+      "group": "detadj",
+      "word": "le",
+      "gloss": "the",
+      "value": 2,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 3,
+        "B": 2
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "detType": "determiner",
+      "say": "luh"
+    },
+    {
+      "id": "FR-D2",
+      "lang": "FR",
+      "group": "detadj",
+      "word": "petit",
+      "gloss": "small",
+      "value": 2,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 4,
+        "B": 3
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "detType": "adjective",
+      "say": "puh-TEE"
+    },
+    {
+      "id": "FR-C1",
+      "lang": "FR",
+      "group": "connector",
+      "word": "et",
+      "gloss": "and",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "clause",
+      "say": "ay"
+    },
+    {
+      "id": "FR-C2",
+      "lang": "FR",
+      "group": "connector",
+      "word": "hier",
+      "gloss": "yesterday",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "PAST",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "time",
+      "say": "ee-YEHR"
+    },
+    {
+      "id": "IT-V1",
+      "lang": "IT",
+      "group": "verb",
+      "word": "leggo",
+      "gloss": "I read",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "irregular (leggere)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "LEHG-goh"
+    },
+    {
+      "id": "IT-V2",
+      "lang": "IT",
+      "group": "verb",
+      "word": "legge",
+      "gloss": "he reads",
+      "value": 2,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-e (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "LEHG-jeh"
+    },
+    {
+      "id": "IT-V3",
+      "lang": "IT",
+      "group": "verb",
+      "word": "leggevo",
+      "gloss": "I read (past)",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PAST",
+      "conj": "-evo (1s imperfetto)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "lehj-JEH-voh"
+    },
+    {
+      "id": "IT-V4",
+      "lang": "IT",
+      "group": "verb",
+      "word": "leggerei",
+      "gloss": "I would read",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "COND",
+      "conj": "-erei (1s cond)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "lehj-jeh-REH-ee"
+    },
+    {
+      "id": "IT-P1",
+      "lang": "IT",
+      "group": "pronoun",
+      "word": "io",
+      "gloss": "I",
+      "value": 1,
+      "pronoun": "1s",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "sg",
+        "case": "NOM"
+      },
+      "slot": {
+        "A": 1,
+        "B": 1
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "EE-oh"
+    },
+    {
+      "id": "IT-P2",
+      "lang": "IT",
+      "group": "pronoun",
+      "word": "lui",
+      "gloss": "he",
+      "value": 1,
+      "pronoun": "3s",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "sg",
+        "case": "NOM"
+      },
+      "slot": {
+        "A": 1,
+        "B": 1
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "LOO-ee"
+    },
+    {
+      "id": "IT-P3",
+      "lang": "IT",
+      "group": "pronoun",
+      "word": "noi",
+      "gloss": "we",
+      "value": 1,
+      "pronoun": "1p",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "pl",
+        "case": "NOM"
+      },
+      "slot": {
+        "A": 1,
+        "B": 1
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "noy"
+    },
+    {
+      "id": "IT-N1",
+      "lang": "IT",
+      "group": "noun",
+      "word": "libro",
+      "gloss": "book",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "LEE-broh"
+    },
+    {
+      "id": "IT-N2",
+      "lang": "IT",
+      "group": "noun",
+      "word": "casa",
+      "gloss": "house",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "f",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "KAH-zah"
+    },
+    {
+      "id": "IT-N3",
+      "lang": "IT",
+      "group": "noun",
+      "word": "problema",
+      "gloss": "problem",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "proh-BLEH-mah"
+    },
+    {
+      "id": "IT-N4",
+      "lang": "IT",
+      "group": "noun",
+      "word": "fiori",
+      "gloss": "flowers",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "pl",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "FYOH-ree"
+    },
+    {
+      "id": "IT-D1",
+      "lang": "IT",
+      "group": "detadj",
+      "word": "il",
+      "gloss": "the",
+      "value": 2,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 3,
+        "B": 2
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "detType": "determiner",
+      "say": "eel"
+    },
+    {
+      "id": "IT-D2",
+      "lang": "IT",
+      "group": "detadj",
+      "word": "bel",
+      "gloss": "beautiful",
+      "value": 2,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 4,
+        "B": 3
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "detType": "adjective",
+      "say": "bel"
+    },
+    {
+      "id": "IT-C1",
+      "lang": "IT",
+      "group": "connector",
+      "word": "e",
+      "gloss": "and",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "clause",
+      "say": "eh"
+    },
+    {
+      "id": "IT-C2",
+      "lang": "IT",
+      "group": "connector",
+      "word": "ieri",
+      "gloss": "yesterday",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "PAST",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "time",
+      "say": "YEH-ree"
+    },
+    {
+      "id": "DE-V1",
+      "lang": "DE",
+      "group": "verb",
+      "word": "lese",
+      "gloss": "I read",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "-e (1s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R1",
+        "R7"
+      ],
+      "finite": true,
+      "say": "LEH-zuh"
+    },
+    {
+      "id": "DE-V2",
+      "lang": "DE",
+      "group": "verb",
+      "word": "liest",
+      "gloss": "he reads",
+      "value": 2,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-t (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R1",
+        "R7"
+      ],
+      "finite": true,
+      "say": "leest"
+    },
+    {
+      "id": "DE-V3",
+      "lang": "DE",
+      "group": "verb",
+      "word": "las",
+      "gloss": "I read (past)",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PAST",
+      "conj": "irregular (lesen)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R1",
+        "R7"
+      ],
+      "finite": true,
+      "say": "lahs"
+    },
+    {
+      "id": "DE-V4",
+      "lang": "DE",
+      "group": "verb",
+      "word": "läse",
+      "gloss": "I would read",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "SUBJ",
+      "conj": "irregular (Konj. II)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R1",
+        "R7"
+      ],
+      "finite": true,
+      "say": "LEH-zuh"
+    },
+    {
+      "id": "DE-P1",
+      "lang": "DE",
+      "group": "pronoun",
+      "word": "ich",
+      "gloss": "I",
+      "value": 1,
+      "pronoun": "1s",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "sg",
+        "case": "NOM"
+      },
+      "slot": {
+        "A": 1,
+        "B": 1
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "ikh"
+    },
+    {
+      "id": "DE-P2",
+      "lang": "DE",
+      "group": "pronoun",
+      "word": "er",
+      "gloss": "he",
+      "value": 1,
+      "pronoun": "3s",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "sg",
+        "case": "NOM"
+      },
+      "slot": {
+        "A": 1,
+        "B": 1
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "air"
+    },
+    {
+      "id": "DE-P3",
+      "lang": "DE",
+      "group": "pronoun",
+      "word": "wir",
+      "gloss": "we",
+      "value": 1,
+      "pronoun": "1p",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "pl",
+        "case": "NOM"
+      },
+      "slot": {
+        "A": 1,
+        "B": 1
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "veer"
+    },
+    {
+      "id": "DE-N1",
+      "lang": "DE",
+      "group": "noun",
+      "word": "Buch",
+      "gloss": "book",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "n",
+        "number": "sg",
+        "case": "ACC"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "bookh"
+    },
+    {
+      "id": "DE-N2",
+      "lang": "DE",
+      "group": "noun",
+      "word": "Haus",
+      "gloss": "house",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "n",
+        "number": "sg",
+        "case": "ACC"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "hows"
+    },
+    {
+      "id": "DE-N3",
+      "lang": "DE",
+      "group": "noun",
+      "word": "Tisch",
+      "gloss": "table",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "sg",
+        "case": "ACC"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "tish"
+    },
+    {
+      "id": "DE-N4",
+      "lang": "DE",
+      "group": "noun",
+      "word": "Blumen",
+      "gloss": "flowers",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "f",
+        "number": "pl",
+        "case": "ACC"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "BLOO-men"
+    },
+    {
+      "id": "DE-D1",
+      "lang": "DE",
+      "group": "detadj",
+      "word": "das",
+      "gloss": "the",
+      "value": 2,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "n",
+        "number": "sg",
+        "case": "ACC"
+      },
+      "slot": {
+        "A": 3,
+        "B": 2
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "detType": "determiner",
+      "say": "dahs"
+    },
+    {
+      "id": "DE-D2",
+      "lang": "DE",
+      "group": "detadj",
+      "word": "rote",
+      "gloss": "red",
+      "value": 2,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "n",
+        "number": "sg",
+        "case": "ACC"
+      },
+      "slot": {
+        "A": 4,
+        "B": 3
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "detType": "adjective",
+      "say": "ROH-tuh"
+    },
+    {
+      "id": "DE-C1",
+      "lang": "DE",
+      "group": "connector",
+      "word": "und",
+      "gloss": "and",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "clause",
+      "say": "oont"
+    },
+    {
+      "id": "DE-C2",
+      "lang": "DE",
+      "group": "connector",
+      "word": "gestern",
+      "gloss": "yesterday",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "PAST",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "time",
+      "say": "GESS-tern"
+    },
+    {
+      "id": "EN-V1",
+      "lang": "EN",
+      "group": "verb",
+      "word": "read",
+      "gloss": "read",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "PRES",
+      "conj": "base (no person marking)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R9"
+      ],
+      "finite": true,
+      "say": "reed"
+    },
+    {
+      "id": "EN-V2",
+      "lang": "EN",
+      "group": "verb",
+      "word": "read",
+      "gloss": "read (past)",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "PAST",
+      "conj": "past (no person marking)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R9"
+      ],
+      "finite": true,
+      "say": "red"
+    },
+    {
+      "id": "EN-V3",
+      "lang": "EN",
+      "group": "verb",
+      "word": "reads",
+      "gloss": "reads",
+      "value": 2,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-s (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R9"
+      ],
+      "finite": true,
+      "say": "reedz"
+    },
+    {
+      "id": "EN-V4",
+      "lang": "EN",
+      "group": "verb",
+      "word": "will read",
+      "gloss": "will read",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "FUT",
+      "conj": "will + base",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R9"
+      ],
+      "finite": true,
+      "say": "wil reed"
+    },
+    {
+      "id": "EN-P1",
+      "lang": "EN",
+      "group": "pronoun",
+      "word": "I",
+      "gloss": "I",
+      "value": 1,
+      "pronoun": "1s",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "sg",
+        "case": "NOM"
+      },
+      "slot": {
+        "A": 1,
+        "B": 1
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "eye"
+    },
+    {
+      "id": "EN-P2",
+      "lang": "EN",
+      "group": "pronoun",
+      "word": "he",
+      "gloss": "he",
+      "value": 1,
+      "pronoun": "3s",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "sg",
+        "case": "NOM"
+      },
+      "slot": {
+        "A": 1,
+        "B": 1
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "hee"
+    },
+    {
+      "id": "EN-P3",
+      "lang": "EN",
+      "group": "pronoun",
+      "word": "we",
+      "gloss": "we",
+      "value": 1,
+      "pronoun": "1p",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "pl",
+        "case": "NOM"
+      },
+      "slot": {
+        "A": 1,
+        "B": 1
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "wee"
+    },
+    {
+      "id": "EN-N1",
+      "lang": "EN",
+      "group": "noun",
+      "word": "book",
+      "gloss": "book",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "book"
+    },
+    {
+      "id": "EN-N2",
+      "lang": "EN",
+      "group": "noun",
+      "word": "house",
+      "gloss": "house",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "hows"
+    },
+    {
+      "id": "EN-N3",
+      "lang": "EN",
+      "group": "noun",
+      "word": "car",
+      "gloss": "car",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "kar"
+    },
+    {
+      "id": "EN-N4",
+      "lang": "EN",
+      "group": "noun",
+      "word": "flowers",
+      "gloss": "flowers",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "pl",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "FLOW-erz"
+    },
+    {
+      "id": "EN-D1",
+      "lang": "EN",
+      "group": "detadj",
+      "word": "the",
+      "gloss": "the",
+      "value": 2,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "*",
+        "case": "*"
+      },
+      "slot": {
+        "A": 3,
+        "B": 2
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "detType": "determiner",
+      "say": "thuh"
+    },
+    {
+      "id": "EN-D2",
+      "lang": "EN",
+      "group": "detadj",
+      "word": "red",
+      "gloss": "red",
+      "value": 2,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "*",
+        "case": "*"
+      },
+      "slot": {
+        "A": 4,
+        "B": 3
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "detType": "adjective",
+      "say": "red"
+    },
+    {
+      "id": "EN-C1",
+      "lang": "EN",
+      "group": "connector",
+      "word": "and",
+      "gloss": "and",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "clause",
+      "say": "and"
+    },
+    {
+      "id": "EN-C2",
+      "lang": "EN",
+      "group": "connector",
+      "word": "yesterday",
+      "gloss": "yesterday",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "PAST",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "time",
+      "say": "YESS-ter-day"
+    },
+    {
+      "id": "JA-V1",
+      "lang": "JA",
+      "group": "verb",
+      "word": "よみます",
+      "gloss": "read (polite)",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "PRES",
+      "conj": "ます (polite)",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": 5
+      },
+      "context": "polite",
+      "rule": [
+        "R3",
+        "R8"
+      ],
+      "finite": true,
+      "say": "yomimasu"
+    },
+    {
+      "id": "JA-V2",
+      "lang": "JA",
+      "group": "verb",
+      "word": "よんだ",
+      "gloss": "read (past, plain)",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "PAST",
+      "conj": "ta (plain past)",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": 5
+      },
+      "context": "informal",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "yonda"
+    },
+    {
+      "id": "JA-V3",
+      "lang": "JA",
+      "group": "verb",
+      "word": "よむ",
+      "gloss": "read (plain)",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "PRES",
+      "conj": "u (plain)",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": 5
+      },
+      "context": "informal",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "yomu"
+    },
+    {
+      "id": "JA-V4",
+      "lang": "JA",
+      "group": "verb",
+      "word": "いきます",
+      "gloss": "go (polite)",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "PRES",
+      "conj": "irregular (iku)",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": 5
+      },
+      "context": "polite",
+      "rule": [
+        "R3",
+        "R8"
+      ],
+      "finite": true,
+      "say": "ikimasu"
+    },
+    {
+      "id": "JA-P1",
+      "lang": "JA",
+      "group": "pronoun",
+      "word": "わたし",
+      "gloss": "I",
+      "value": 1,
+      "pronoun": "1s",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "*",
+        "case": "*"
+      },
+      "slot": {
+        "A": 1,
+        "B": 1
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": false,
+      "say": "watashi"
+    },
+    {
+      "id": "JA-P2",
+      "lang": "JA",
+      "group": "pronoun",
+      "word": "かれ",
+      "gloss": "he",
+      "value": 1,
+      "pronoun": "3s",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "*",
+        "case": "*"
+      },
+      "slot": {
+        "A": 1,
+        "B": 1
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": false,
+      "say": "kare"
+    },
+    {
+      "id": "JA-P3",
+      "lang": "JA",
+      "group": "pronoun",
+      "word": "わたしたち",
+      "gloss": "we",
+      "value": 1,
+      "pronoun": "1p",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "pl",
+        "case": "*"
+      },
+      "slot": {
+        "A": 1,
+        "B": 1
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": false,
+      "say": "watashitachi"
+    },
+    {
+      "id": "JA-N1",
+      "lang": "JA",
+      "group": "noun",
+      "word": "ほん",
+      "gloss": "book",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "*",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "R9"
+      ],
+      "finite": false,
+      "say": "hon"
+    },
+    {
+      "id": "JA-N2",
+      "lang": "JA",
+      "group": "noun",
+      "word": "いえ",
+      "gloss": "house",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "*",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "R9"
+      ],
+      "finite": false,
+      "say": "ie"
+    },
+    {
+      "id": "JA-N3",
+      "lang": "JA",
+      "group": "noun",
+      "word": "くるま",
+      "gloss": "car",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "*",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "R9"
+      ],
+      "finite": false,
+      "say": "kuruma"
+    },
+    {
+      "id": "JA-N4",
+      "lang": "JA",
+      "group": "noun",
+      "word": "はな",
+      "gloss": "flower",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "*",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "R9"
+      ],
+      "finite": false,
+      "say": "hana"
+    },
+    {
+      "id": "JA-D1",
+      "lang": "JA",
+      "group": "detadj",
+      "word": "この",
+      "gloss": "this",
+      "value": 2,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "*",
+        "case": "*"
+      },
+      "slot": {
+        "A": 3,
+        "B": 2
+      },
+      "context": "neutral",
+      "rule": [
+        "R9"
+      ],
+      "finite": false,
+      "detType": "determiner",
+      "say": "kono"
+    },
+    {
+      "id": "JA-D2",
+      "lang": "JA",
+      "group": "detadj",
+      "word": "大きな",
+      "gloss": "big",
+      "value": 2,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "*",
+        "case": "*"
+      },
+      "slot": {
+        "A": 4,
+        "B": 3
+      },
+      "context": "neutral",
+      "rule": [
+        "R9"
+      ],
+      "finite": false,
+      "detType": "adjective",
+      "say": "ōkina"
+    },
+    {
+      "id": "JA-C1",
+      "lang": "JA",
+      "group": "connector",
+      "word": "は",
+      "gloss": "topic marker",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "R5"
+      ],
+      "finite": false,
+      "connectorType": "particle",
+      "say": "wa"
+    },
+    {
+      "id": "JA-C2",
+      "lang": "JA",
+      "group": "connector",
+      "word": "を",
+      "gloss": "object marker",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "R5"
+      ],
+      "finite": false,
+      "connectorType": "particle",
+      "say": "o"
+    },
+    {
+      "id": "ES-F1",
+      "lang": "ES",
+      "group": "phrase",
+      "word": "me gusta",
+      "gloss": "I like it",
+      "value": 3,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "gustar (1s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "selfSubject": true,
+      "say": "meh GOOS-tah"
+    },
+    {
+      "id": "ES-F2",
+      "lang": "ES",
+      "group": "phrase",
+      "word": "he leído",
+      "gloss": "I have read",
+      "value": 3,
+      "pronoun": "1s",
+      "tense": "PAST",
+      "conj": "haber + pp (1s)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "selfSubject": true,
+      "say": "eh leh-EE-doh"
+    },
+    {
+      "id": "FR-F1",
+      "lang": "FR",
+      "group": "phrase",
+      "word": "il y a",
+      "gloss": "there is",
+      "value": 3,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "il y a (fixed)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R1"
+      ],
+      "finite": true,
+      "selfSubject": true,
+      "say": "eel-ee-AH"
+    },
+    {
+      "id": "FR-F2",
+      "lang": "FR",
+      "group": "phrase",
+      "word": "j'ai lu",
+      "gloss": "I have read",
+      "value": 3,
+      "pronoun": "1s",
+      "tense": "PAST",
+      "conj": "avoir + pp (1s)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R1"
+      ],
+      "finite": true,
+      "selfSubject": true,
+      "say": "zhay LOO"
+    },
+    {
+      "id": "IT-F1",
+      "lang": "IT",
+      "group": "phrase",
+      "word": "mi piace",
+      "gloss": "I like it",
+      "value": 3,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "piacere (1s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "selfSubject": true,
+      "say": "mee PYAH-cheh"
+    },
+    {
+      "id": "IT-F2",
+      "lang": "IT",
+      "group": "phrase",
+      "word": "ho letto",
+      "gloss": "I have read",
+      "value": 3,
+      "pronoun": "1s",
+      "tense": "PAST",
+      "conj": "avere + pp (1s)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "selfSubject": true,
+      "say": "oh LEHT-toh"
+    },
+    {
+      "id": "DE-F1",
+      "lang": "DE",
+      "group": "phrase",
+      "word": "es gibt",
+      "gloss": "there is",
+      "value": 3,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "geben (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R1",
+        "R7"
+      ],
+      "finite": true,
+      "selfSubject": true,
+      "say": "ess geept"
+    },
+    {
+      "id": "DE-F2",
+      "lang": "DE",
+      "group": "phrase",
+      "word": "ich möchte",
+      "gloss": "I would like",
+      "value": 3,
+      "pronoun": "1s",
+      "tense": "COND",
+      "conj": "irregular (mögen)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "polite",
+      "rule": [
+        "R1",
+        "R7"
+      ],
+      "finite": true,
+      "selfSubject": true,
+      "say": "ikh MURKH-tuh"
+    },
+    {
+      "id": "EN-F1",
+      "lang": "EN",
+      "group": "phrase",
+      "word": "I would like",
+      "gloss": "I would like",
+      "value": 3,
+      "pronoun": "1s",
+      "tense": "COND",
+      "conj": "would + base",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "polite",
+      "rule": [
+        "R1"
+      ],
+      "finite": true,
+      "selfSubject": true,
+      "say": "eye wood lighk"
+    },
+    {
+      "id": "JA-F1",
+      "lang": "JA",
+      "group": "phrase",
+      "word": "おねがいします",
+      "gloss": "please",
+      "value": 3,
+      "pronoun": "*",
+      "tense": "PRES",
+      "conj": "polite fixed",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": 5
+      },
+      "context": "polite",
+      "rule": [
+        "R3",
+        "R8"
+      ],
+      "finite": true,
+      "selfSubject": true,
+      "say": "onegaishimasu"
+    },
+    {
+      "id": "ES-V5",
+      "lang": "ES",
+      "group": "verb",
+      "word": "hablo",
+      "gloss": "I speak",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "-o (1s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "AH-bloh"
+    },
+    {
+      "id": "ES-V6",
+      "lang": "ES",
+      "group": "verb",
+      "word": "habla",
+      "gloss": "he speaks",
+      "value": 2,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-a (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "AH-blah"
+    },
+    {
+      "id": "ES-V7",
+      "lang": "ES",
+      "group": "verb",
+      "word": "como",
+      "gloss": "I eat",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "-o (1s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "KOH-moh"
+    },
+    {
+      "id": "ES-V8",
+      "lang": "ES",
+      "group": "verb",
+      "word": "come",
+      "gloss": "he eats",
+      "value": 2,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-e (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "KOH-meh"
+    },
+    {
+      "id": "ES-V9",
+      "lang": "ES",
+      "group": "verb",
+      "word": "vivo",
+      "gloss": "I live",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "-o (1s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "VEE-voh"
+    },
+    {
+      "id": "ES-V10",
+      "lang": "ES",
+      "group": "verb",
+      "word": "vive",
+      "gloss": "he lives",
+      "value": 2,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-e (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "VEE-veh"
+    },
+    {
+      "id": "ES-V11",
+      "lang": "ES",
+      "group": "verb",
+      "word": "veo",
+      "gloss": "I see",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "-o (1s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "VEH-oh"
+    },
+    {
+      "id": "ES-V12",
+      "lang": "ES",
+      "group": "verb",
+      "word": "ve",
+      "gloss": "he sees",
+      "value": 2,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-e (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "veh"
+    },
+    {
+      "id": "FR-V5",
+      "lang": "FR",
+      "group": "verb",
+      "word": "parle",
+      "gloss": "I speak",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "-e (1s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "parl"
+    },
+    {
+      "id": "FR-V6",
+      "lang": "FR",
+      "group": "verb",
+      "word": "parle",
+      "gloss": "he speaks",
+      "value": 2,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-e (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "parl"
+    },
+    {
+      "id": "FR-V7",
+      "lang": "FR",
+      "group": "verb",
+      "word": "mange",
+      "gloss": "I eat",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "-e (1s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "mahnzh"
+    },
+    {
+      "id": "FR-V8",
+      "lang": "FR",
+      "group": "verb",
+      "word": "mange",
+      "gloss": "he eats",
+      "value": 2,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-e (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "mahnzh"
+    },
+    {
+      "id": "FR-V9",
+      "lang": "FR",
+      "group": "verb",
+      "word": "vis",
+      "gloss": "I live",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "-s (1s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "vee"
+    },
+    {
+      "id": "FR-V10",
+      "lang": "FR",
+      "group": "verb",
+      "word": "vit",
+      "gloss": "he lives",
+      "value": 2,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-t (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "vee"
+    },
+    {
+      "id": "FR-V11",
+      "lang": "FR",
+      "group": "verb",
+      "word": "vois",
+      "gloss": "I see",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "-s (1s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "vwah"
+    },
+    {
+      "id": "FR-V12",
+      "lang": "FR",
+      "group": "verb",
+      "word": "voit",
+      "gloss": "he sees",
+      "value": 2,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-t (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "vwah"
+    },
+    {
+      "id": "IT-V5",
+      "lang": "IT",
+      "group": "verb",
+      "word": "parlo",
+      "gloss": "I speak",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "-o (1s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "PAR-loh"
+    },
+    {
+      "id": "IT-V6",
+      "lang": "IT",
+      "group": "verb",
+      "word": "parla",
+      "gloss": "he speaks",
+      "value": 2,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-a (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "PAR-lah"
+    },
+    {
+      "id": "IT-V7",
+      "lang": "IT",
+      "group": "verb",
+      "word": "mangio",
+      "gloss": "I eat",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "-o (1s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "MAHN-joh"
+    },
+    {
+      "id": "IT-V8",
+      "lang": "IT",
+      "group": "verb",
+      "word": "mangia",
+      "gloss": "he eats",
+      "value": 2,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-a (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "MAHN-jah"
+    },
+    {
+      "id": "IT-V9",
+      "lang": "IT",
+      "group": "verb",
+      "word": "vivo",
+      "gloss": "I live",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "-o (1s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "VEE-voh"
+    },
+    {
+      "id": "IT-V10",
+      "lang": "IT",
+      "group": "verb",
+      "word": "vive",
+      "gloss": "he lives",
+      "value": 2,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-e (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "VEE-veh"
+    },
+    {
+      "id": "IT-V11",
+      "lang": "IT",
+      "group": "verb",
+      "word": "vedo",
+      "gloss": "I see",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "-o (1s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "VEH-doh"
+    },
+    {
+      "id": "IT-V12",
+      "lang": "IT",
+      "group": "verb",
+      "word": "vede",
+      "gloss": "he sees",
+      "value": 2,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-e (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "VEH-deh"
+    },
+    {
+      "id": "DE-V5",
+      "lang": "DE",
+      "group": "verb",
+      "word": "spreche",
+      "gloss": "I speak",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "-e (1s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "SHPREH-khuh"
+    },
+    {
+      "id": "DE-V6",
+      "lang": "DE",
+      "group": "verb",
+      "word": "spricht",
+      "gloss": "he speaks",
+      "value": 2,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-t (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "shprikht"
+    },
+    {
+      "id": "DE-V7",
+      "lang": "DE",
+      "group": "verb",
+      "word": "esse",
+      "gloss": "I eat",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "-e (1s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "ESS-uh"
+    },
+    {
+      "id": "DE-V8",
+      "lang": "DE",
+      "group": "verb",
+      "word": "isst",
+      "gloss": "he eats",
+      "value": 2,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-t (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "ist"
+    },
+    {
+      "id": "DE-V9",
+      "lang": "DE",
+      "group": "verb",
+      "word": "lebe",
+      "gloss": "I live",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "-e (1s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "LEH-buh"
+    },
+    {
+      "id": "DE-V10",
+      "lang": "DE",
+      "group": "verb",
+      "word": "lebt",
+      "gloss": "he lives",
+      "value": 2,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-t (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "laypt"
+    },
+    {
+      "id": "DE-V11",
+      "lang": "DE",
+      "group": "verb",
+      "word": "sehe",
+      "gloss": "I see",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "-e (1s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "ZEH-uh"
+    },
+    {
+      "id": "DE-V12",
+      "lang": "DE",
+      "group": "verb",
+      "word": "sieht",
+      "gloss": "he sees",
+      "value": 2,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-t (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "zeeht"
+    },
+    {
+      "id": "EN-V5",
+      "lang": "EN",
+      "group": "verb",
+      "word": "speak",
+      "gloss": "speak",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "-",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": true,
+      "say": "speek"
+    },
+    {
+      "id": "EN-V6",
+      "lang": "EN",
+      "group": "verb",
+      "word": "speaks",
+      "gloss": "speaks",
+      "value": 2,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-s (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": true,
+      "say": "speeks"
+    },
+    {
+      "id": "EN-V7",
+      "lang": "EN",
+      "group": "verb",
+      "word": "eat",
+      "gloss": "eat",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "-",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": true,
+      "say": "eet"
+    },
+    {
+      "id": "EN-V8",
+      "lang": "EN",
+      "group": "verb",
+      "word": "eats",
+      "gloss": "eats",
+      "value": 2,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-s (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": true,
+      "say": "eets"
+    },
+    {
+      "id": "EN-V9",
+      "lang": "EN",
+      "group": "verb",
+      "word": "live",
+      "gloss": "live",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "-",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": true,
+      "say": "liv"
+    },
+    {
+      "id": "EN-V10",
+      "lang": "EN",
+      "group": "verb",
+      "word": "lives",
+      "gloss": "lives",
+      "value": 2,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-s (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": true,
+      "say": "livz"
+    },
+    {
+      "id": "EN-V11",
+      "lang": "EN",
+      "group": "verb",
+      "word": "see",
+      "gloss": "see",
+      "value": 2,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "-",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": true,
+      "say": "see"
+    },
+    {
+      "id": "EN-V12",
+      "lang": "EN",
+      "group": "verb",
+      "word": "sees",
+      "gloss": "sees",
+      "value": 2,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-s (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": true,
+      "say": "seez"
+    },
+    {
+      "id": "JA-V5",
+      "lang": "JA",
+      "group": "verb",
+      "word": "はなします",
+      "gloss": "speak (polite)",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "PRES",
+      "conj": "polite -ます",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": 5
+      },
+      "context": "polite",
+      "rule": [
+        "R3",
+        "R8"
+      ],
+      "finite": true,
+      "say": "hanashimasu"
+    },
+    {
+      "id": "JA-V6",
+      "lang": "JA",
+      "group": "verb",
+      "word": "たべます",
+      "gloss": "eat (polite)",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "PRES",
+      "conj": "polite -ます",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": 5
+      },
+      "context": "polite",
+      "rule": [
+        "R3",
+        "R8"
+      ],
+      "finite": true,
+      "say": "tabemasu"
+    },
+    {
+      "id": "JA-V7",
+      "lang": "JA",
+      "group": "verb",
+      "word": "すみます",
+      "gloss": "live (polite)",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "PRES",
+      "conj": "polite -ます",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": 5
+      },
+      "context": "polite",
+      "rule": [
+        "R3",
+        "R8"
+      ],
+      "finite": true,
+      "say": "sumimasu"
+    },
+    {
+      "id": "JA-V8",
+      "lang": "JA",
+      "group": "verb",
+      "word": "みます",
+      "gloss": "see (polite)",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "PRES",
+      "conj": "polite -ます",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": 5
+      },
+      "context": "polite",
+      "rule": [
+        "R3",
+        "R8"
+      ],
+      "finite": true,
+      "say": "mimasu"
+    },
+    {
+      "id": "ZH-V1",
+      "lang": "ZH",
+      "group": "verb",
+      "word": "说",
+      "gloss": "speak",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "PRES",
+      "conj": "— (no inflection)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "shuō"
+    },
+    {
+      "id": "ZH-V2",
+      "lang": "ZH",
+      "group": "verb",
+      "word": "吃",
+      "gloss": "eat",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "PRES",
+      "conj": "— (no inflection)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "chī"
+    },
+    {
+      "id": "ZH-V3",
+      "lang": "ZH",
+      "group": "verb",
+      "word": "住",
+      "gloss": "live",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "PRES",
+      "conj": "— (no inflection)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "zhù"
+    },
+    {
+      "id": "ZH-V4",
+      "lang": "ZH",
+      "group": "verb",
+      "word": "看",
+      "gloss": "see",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "PRES",
+      "conj": "— (no inflection)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "kàn"
+    },
+    {
+      "id": "ZH-P1",
+      "lang": "ZH",
+      "group": "pronoun",
+      "word": "我",
+      "gloss": "I",
+      "value": 1,
+      "pronoun": "1s",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": 1,
+        "B": 1
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "wǒ"
+    },
+    {
+      "id": "ZH-P2",
+      "lang": "ZH",
+      "group": "pronoun",
+      "word": "你",
+      "gloss": "you",
+      "value": 1,
+      "pronoun": "2s",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": 1,
+        "B": 1
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "nǐ"
+    },
+    {
+      "id": "ZH-P3",
+      "lang": "ZH",
+      "group": "pronoun",
+      "word": "他",
+      "gloss": "he",
+      "value": 1,
+      "pronoun": "3s",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": 1,
+        "B": 1
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "tā"
+    },
+    {
+      "id": "ZH-N1",
+      "lang": "ZH",
+      "group": "noun",
+      "word": "书",
+      "gloss": "book",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "shū"
+    },
+    {
+      "id": "ZH-N2",
+      "lang": "ZH",
+      "group": "noun",
+      "word": "茶",
+      "gloss": "tea",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "chá"
+    },
+    {
+      "id": "ZH-N3",
+      "lang": "ZH",
+      "group": "noun",
+      "word": "电影",
+      "gloss": "movie",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "diànyǐng"
+    },
+    {
+      "id": "ZH-N4",
+      "lang": "ZH",
+      "group": "noun",
+      "word": "花",
+      "gloss": "flowers",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "pl",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "huā"
+    },
+    {
+      "id": "ZH-D1",
+      "lang": "ZH",
+      "group": "detadj",
+      "word": "这个",
+      "gloss": "this",
+      "value": 2,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 3,
+        "B": 2
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "zhège",
+      "detType": "determiner"
+    },
+    {
+      "id": "ZH-D2",
+      "lang": "ZH",
+      "group": "detadj",
+      "word": "大",
+      "gloss": "big",
+      "value": 2,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 4,
+        "B": 3
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "dà",
+      "detType": "adjective"
+    },
+    {
+      "id": "ZH-C1",
+      "lang": "ZH",
+      "group": "connector",
+      "word": "和",
+      "gloss": "and",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "hé",
+      "connectorType": "clause"
+    },
+    {
+      "id": "ZH-C2",
+      "lang": "ZH",
+      "group": "connector",
+      "word": "昨天",
+      "gloss": "yesterday",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "PAST",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "zuótiān",
+      "connectorType": "time"
+    },
+    {
+      "id": "ZH-F1",
+      "lang": "ZH",
+      "group": "phrase",
+      "word": "我喜欢",
+      "gloss": "I like it",
+      "value": 3,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "fixed",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "wǒ xǐhuan",
+      "selfSubject": true
+    },
+    {
+      "id": "ZH-F2",
+      "lang": "ZH",
+      "group": "phrase",
+      "word": "请",
+      "gloss": "please",
+      "value": 3,
+      "pronoun": "*",
+      "tense": "PRES",
+      "conj": "fixed",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": 5
+      },
+      "context": "polite",
+      "rule": [
+        "R3",
+        "R8"
+      ],
+      "finite": true,
+      "say": "qǐng",
+      "selfSubject": true
+    },
+    {
+      "id": "ES-N5",
+      "lang": "ES",
+      "group": "noun",
+      "word": "agua",
+      "gloss": "water",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "f",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "AH-gwah"
+    },
+    {
+      "id": "ES-N6",
+      "lang": "ES",
+      "group": "noun",
+      "word": "música",
+      "gloss": "music",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "f",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "MOO-see-kah"
+    },
+    {
+      "id": "ES-C3",
+      "lang": "ES",
+      "group": "connector",
+      "word": "pero",
+      "gloss": "but",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "PEH-roh",
+      "connectorType": "clause"
+    },
+    {
+      "id": "FR-N5",
+      "lang": "FR",
+      "group": "noun",
+      "word": "eau",
+      "gloss": "water",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "f",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "oh"
+    },
+    {
+      "id": "FR-N6",
+      "lang": "FR",
+      "group": "noun",
+      "word": "musique",
+      "gloss": "music",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "f",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "moo-ZEEK"
+    },
+    {
+      "id": "FR-C3",
+      "lang": "FR",
+      "group": "connector",
+      "word": "mais",
+      "gloss": "but",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "meh",
+      "connectorType": "clause"
+    },
+    {
+      "id": "IT-N5",
+      "lang": "IT",
+      "group": "noun",
+      "word": "acqua",
+      "gloss": "water",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "f",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "AH-kwah"
+    },
+    {
+      "id": "IT-N6",
+      "lang": "IT",
+      "group": "noun",
+      "word": "musica",
+      "gloss": "music",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "f",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "MOO-zee-kah"
+    },
+    {
+      "id": "IT-C3",
+      "lang": "IT",
+      "group": "connector",
+      "word": "ma",
+      "gloss": "but",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "mah",
+      "connectorType": "clause"
+    },
+    {
+      "id": "DE-N5",
+      "lang": "DE",
+      "group": "noun",
+      "word": "Wasser",
+      "gloss": "water",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "n",
+        "number": "sg",
+        "case": "ACC"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "VAH-ser"
+    },
+    {
+      "id": "DE-N6",
+      "lang": "DE",
+      "group": "noun",
+      "word": "Musik",
+      "gloss": "music",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "f",
+        "number": "sg",
+        "case": "ACC"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "moo-ZEEK"
+    },
+    {
+      "id": "DE-C3",
+      "lang": "DE",
+      "group": "connector",
+      "word": "aber",
+      "gloss": "but",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "AH-ber",
+      "connectorType": "clause"
+    },
+    {
+      "id": "EN-N5",
+      "lang": "EN",
+      "group": "noun",
+      "word": "water",
+      "gloss": "water",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "WAW-ter"
+    },
+    {
+      "id": "EN-N6",
+      "lang": "EN",
+      "group": "noun",
+      "word": "music",
+      "gloss": "music",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "MYOO-zik"
+    },
+    {
+      "id": "EN-C3",
+      "lang": "EN",
+      "group": "connector",
+      "word": "but",
+      "gloss": "but",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "but",
+      "connectorType": "clause"
+    },
+    {
+      "id": "JA-N5",
+      "lang": "JA",
+      "group": "noun",
+      "word": "みず",
+      "gloss": "water",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "mizu"
+    },
+    {
+      "id": "JA-N6",
+      "lang": "JA",
+      "group": "noun",
+      "word": "おんがく",
+      "gloss": "music",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "ongaku"
+    },
+    {
+      "id": "JA-C3",
+      "lang": "JA",
+      "group": "connector",
+      "word": "でも",
+      "gloss": "but",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "demo",
+      "connectorType": "clause"
+    },
+    {
+      "id": "ZH-N5",
+      "lang": "ZH",
+      "group": "noun",
+      "word": "水",
+      "gloss": "water",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "shuǐ"
+    },
+    {
+      "id": "ZH-N6",
+      "lang": "ZH",
+      "group": "noun",
+      "word": "音乐",
+      "gloss": "music",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "yīnyuè"
+    },
+    {
+      "id": "ZH-C3",
+      "lang": "ZH",
+      "group": "connector",
+      "word": "但是",
+      "gloss": "but",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "say": "dànshì",
+      "connectorType": "clause"
+    },
+    {
+      "id": "ES-E1",
+      "lang": "ES",
+      "group": "expression",
+      "word": "tengo hambre",
+      "gloss": "I am hungry",
+      "value": 3,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "tener (1s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "selfSubject": true,
+      "say": "TEN-goh AHM-breh",
+      "exprType": "predicate"
+    },
+    {
+      "id": "ES-E2",
+      "lang": "ES",
+      "group": "expression",
+      "word": "hace frío",
+      "gloss": "it is cold",
+      "value": 3,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "hacer (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "selfSubject": true,
+      "say": "AH-seh FREE-oh",
+      "exprType": "predicate"
+    },
+    {
+      "id": "ES-E3",
+      "lang": "ES",
+      "group": "expression",
+      "word": "buenos días",
+      "gloss": "good morning",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "R10"
+      ],
+      "finite": false,
+      "floats": true,
+      "say": "BWEH-nos DEE-as",
+      "exprType": "formula"
+    },
+    {
+      "id": "ES-E4",
+      "lang": "ES",
+      "group": "expression",
+      "word": "por favor",
+      "gloss": "please",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "polite",
+      "rule": [
+        "R10",
+        "R8"
+      ],
+      "finite": false,
+      "floats": true,
+      "say": "por fah-BOR",
+      "exprType": "formula"
+    },
+    {
+      "id": "FR-E1",
+      "lang": "FR",
+      "group": "expression",
+      "word": "j'ai faim",
+      "gloss": "I am hungry",
+      "value": 3,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "avoir (1s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R1"
+      ],
+      "finite": true,
+      "selfSubject": true,
+      "say": "zhay FAN",
+      "exprType": "predicate"
+    },
+    {
+      "id": "FR-E2",
+      "lang": "FR",
+      "group": "expression",
+      "word": "il fait beau",
+      "gloss": "the weather is nice",
+      "value": 3,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "faire (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R1"
+      ],
+      "finite": true,
+      "selfSubject": true,
+      "say": "eel fay BOH",
+      "exprType": "predicate"
+    },
+    {
+      "id": "FR-E3",
+      "lang": "FR",
+      "group": "expression",
+      "word": "s'il vous plaît",
+      "gloss": "please",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "polite",
+      "rule": [
+        "R10",
+        "R8"
+      ],
+      "finite": false,
+      "floats": true,
+      "say": "seel voo PLEH",
+      "exprType": "formula"
+    },
+    {
+      "id": "FR-E4",
+      "lang": "FR",
+      "group": "expression",
+      "word": "merci beaucoup",
+      "gloss": "thank you very much",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "polite",
+      "rule": [
+        "R10",
+        "R8"
+      ],
+      "finite": false,
+      "floats": true,
+      "say": "mair-SEE boh-KOO",
+      "exprType": "formula"
+    },
+    {
+      "id": "IT-E1",
+      "lang": "IT",
+      "group": "expression",
+      "word": "ho fame",
+      "gloss": "I am hungry",
+      "value": 3,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "avere (1s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "selfSubject": true,
+      "say": "oh FAH-meh",
+      "exprType": "predicate"
+    },
+    {
+      "id": "IT-E2",
+      "lang": "IT",
+      "group": "expression",
+      "word": "fa caldo",
+      "gloss": "it is hot",
+      "value": 3,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "fare (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "selfSubject": true,
+      "say": "fah KAHL-doh",
+      "exprType": "predicate"
+    },
+    {
+      "id": "IT-E3",
+      "lang": "IT",
+      "group": "expression",
+      "word": "buona giornata",
+      "gloss": "have a good day",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "R10"
+      ],
+      "finite": false,
+      "floats": true,
+      "say": "BWOH-nah jor-NAH-tah",
+      "exprType": "formula"
+    },
+    {
+      "id": "IT-E4",
+      "lang": "IT",
+      "group": "expression",
+      "word": "grazie mille",
+      "gloss": "thanks a lot",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "polite",
+      "rule": [
+        "R10",
+        "R8"
+      ],
+      "finite": false,
+      "floats": true,
+      "say": "GRAH-tsee-eh MEEL-leh",
+      "exprType": "formula"
+    },
+    {
+      "id": "DE-E1",
+      "lang": "DE",
+      "group": "expression",
+      "word": "ich habe Hunger",
+      "gloss": "I am hungry",
+      "value": 3,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "haben (1s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R1",
+        "R7"
+      ],
+      "finite": true,
+      "selfSubject": true,
+      "say": "ikh HAH-buh HOONG-er",
+      "exprType": "predicate"
+    },
+    {
+      "id": "DE-E2",
+      "lang": "DE",
+      "group": "expression",
+      "word": "es ist kalt",
+      "gloss": "it is cold",
+      "value": 3,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "sein (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R1",
+        "R7"
+      ],
+      "finite": true,
+      "selfSubject": true,
+      "say": "ess ist KALT",
+      "exprType": "predicate"
+    },
+    {
+      "id": "DE-E3",
+      "lang": "DE",
+      "group": "expression",
+      "word": "guten Morgen",
+      "gloss": "good morning",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "R10"
+      ],
+      "finite": false,
+      "floats": true,
+      "say": "GOO-ten MOR-gen",
+      "exprType": "formula"
+    },
+    {
+      "id": "DE-E4",
+      "lang": "DE",
+      "group": "expression",
+      "word": "vielen Dank",
+      "gloss": "many thanks",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "polite",
+      "rule": [
+        "R10",
+        "R8"
+      ],
+      "finite": false,
+      "floats": true,
+      "say": "FEE-len DAHNK",
+      "exprType": "formula"
+    },
+    {
+      "id": "EN-E1",
+      "lang": "EN",
+      "group": "expression",
+      "word": "I'm hungry",
+      "gloss": "I am hungry",
+      "value": 3,
+      "pronoun": "1s",
+      "tense": "PRES",
+      "conj": "be (1s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R1"
+      ],
+      "finite": true,
+      "selfSubject": true,
+      "say": "eyem HUNG-gree",
+      "exprType": "predicate"
+    },
+    {
+      "id": "EN-E2",
+      "lang": "EN",
+      "group": "expression",
+      "word": "it's raining",
+      "gloss": "it is raining",
+      "value": 3,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "be + -ing",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R9"
+      ],
+      "finite": true,
+      "selfSubject": true,
+      "say": "its RAY-ning",
+      "exprType": "predicate"
+    },
+    {
+      "id": "EN-E3",
+      "lang": "EN",
+      "group": "expression",
+      "word": "good morning",
+      "gloss": "good morning",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "R10"
+      ],
+      "finite": false,
+      "floats": true,
+      "say": "good MOR-ning",
+      "exprType": "formula"
+    },
+    {
+      "id": "EN-E4",
+      "lang": "EN",
+      "group": "expression",
+      "word": "thank you",
+      "gloss": "thank you",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "polite",
+      "rule": [
+        "R10",
+        "R8"
+      ],
+      "finite": false,
+      "floats": true,
+      "say": "THANK yoo",
+      "exprType": "formula"
+    },
+    {
+      "id": "JA-E1",
+      "lang": "JA",
+      "group": "expression",
+      "word": "おなかがすいた",
+      "gloss": "I am hungry",
+      "value": 3,
+      "pronoun": "*",
+      "tense": "PAST",
+      "conj": "suku (plain past)",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "selfSubject": true,
+      "say": "onaka ga suita",
+      "exprType": "predicate"
+    },
+    {
+      "id": "JA-E2",
+      "lang": "JA",
+      "group": "expression",
+      "word": "さむいです",
+      "gloss": "it is cold (polite)",
+      "value": 3,
+      "pronoun": "*",
+      "tense": "PRES",
+      "conj": "polite です",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": 5
+      },
+      "context": "polite",
+      "rule": [
+        "R3",
+        "R8"
+      ],
+      "finite": true,
+      "selfSubject": true,
+      "say": "samui desu",
+      "exprType": "predicate"
+    },
+    {
+      "id": "JA-E3",
+      "lang": "JA",
+      "group": "expression",
+      "word": "おはようございます",
+      "gloss": "good morning",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "polite",
+      "rule": [
+        "R10",
+        "R8"
+      ],
+      "finite": false,
+      "floats": true,
+      "say": "ohayō gozaimasu",
+      "exprType": "formula"
+    },
+    {
+      "id": "JA-E4",
+      "lang": "JA",
+      "group": "expression",
+      "word": "ありがとうございます",
+      "gloss": "thank you very much",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "polite",
+      "rule": [
+        "R10",
+        "R8"
+      ],
+      "finite": false,
+      "floats": true,
+      "say": "arigatō gozaimasu",
+      "exprType": "formula"
+    },
+    {
+      "id": "ZH-E1",
+      "lang": "ZH",
+      "group": "expression",
+      "word": "我饿了",
+      "gloss": "I am hungry",
+      "value": 3,
+      "pronoun": "1s",
+      "tense": "PAST",
+      "conj": "fixed + 了",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "selfSubject": true,
+      "say": "wǒ è le",
+      "exprType": "predicate"
+    },
+    {
+      "id": "ZH-E2",
+      "lang": "ZH",
+      "group": "expression",
+      "word": "今天很冷",
+      "gloss": "it is cold today",
+      "value": 3,
+      "pronoun": "*",
+      "tense": "PRES",
+      "conj": "fixed (no inflection)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "selfSubject": true,
+      "say": "jīntiān hěn lěng",
+      "exprType": "predicate"
+    },
+    {
+      "id": "ZH-E3",
+      "lang": "ZH",
+      "group": "expression",
+      "word": "早上好",
+      "gloss": "good morning",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "R10"
+      ],
+      "finite": false,
+      "floats": true,
+      "say": "zǎoshang hǎo",
+      "exprType": "formula"
+    },
+    {
+      "id": "ZH-E4",
+      "lang": "ZH",
+      "group": "expression",
+      "word": "非常感谢",
+      "gloss": "thank you very much",
+      "value": 2,
+      "pronoun": "*",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "polite",
+      "rule": [
+        "R10",
+        "R8"
+      ],
+      "finite": false,
+      "floats": true,
+      "say": "fēicháng gǎnxiè",
+      "exprType": "formula"
+    },
+    {
+      "id": "EN-I1",
+      "lang": "EN",
+      "group": "image",
+      "word": "eats",
+      "gloss": "eats",
+      "value": 3,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-s (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R9"
+      ],
+      "finite": true,
+      "say": "eets",
+      "img": "assets/cards/eating-man.png",
+      "cardType": "verb"
+    },
+    {
+      "id": "EN-I2",
+      "lang": "EN",
+      "group": "image",
+      "word": "house",
+      "gloss": "house",
+      "value": 3,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "howss",
+      "img": "assets/cards/house.png",
+      "cardType": "noun"
+    },
+    {
+      "id": "ES-I1",
+      "lang": "ES",
+      "group": "image",
+      "word": "café",
+      "gloss": "coffee",
+      "value": 3,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "kah-FEH",
+      "img": "assets/cards/coffee.png",
+      "cardType": "noun"
+    },
+    {
+      "id": "FR-I1",
+      "lang": "FR",
+      "group": "image",
+      "word": "chat",
+      "gloss": "cat",
+      "value": 3,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "shah",
+      "img": "assets/cards/cat.png",
+      "cardType": "noun"
+    },
+    {
+      "id": "FR-I2",
+      "lang": "FR",
+      "group": "image",
+      "word": "lit",
+      "gloss": "reads",
+      "value": 3,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-t (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R1"
+      ],
+      "finite": true,
+      "say": "lee",
+      "img": "assets/cards/reading-woman.png",
+      "cardType": "verb"
+    },
+    {
+      "id": "IT-I1",
+      "lang": "IT",
+      "group": "image",
+      "word": "cane",
+      "gloss": "dog",
+      "value": 3,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "m",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "KAH-neh",
+      "img": "assets/cards/dog.png",
+      "cardType": "noun"
+    },
+    {
+      "id": "IT-I2",
+      "lang": "IT",
+      "group": "image",
+      "word": "dorme",
+      "gloss": "sleeps",
+      "value": 3,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-e (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "DOR-meh",
+      "img": "assets/cards/sleeping.png",
+      "cardType": "verb"
+    },
+    {
+      "id": "DE-I1",
+      "lang": "DE",
+      "group": "image",
+      "word": "Auto",
+      "gloss": "car",
+      "value": 3,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "n",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "OW-toh",
+      "img": "assets/cards/car.png",
+      "cardType": "noun"
+    },
+    {
+      "id": "DE-I2",
+      "lang": "DE",
+      "group": "image",
+      "word": "regnet",
+      "gloss": "it rains",
+      "value": 3,
+      "pronoun": "3s",
+      "tense": "PRES",
+      "conj": "-et (3s pres)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R1",
+        "R7"
+      ],
+      "finite": true,
+      "say": "RAYG-net",
+      "img": "assets/cards/rain-cloud.png",
+      "cardType": "verb"
+    },
+    {
+      "id": "JA-I1",
+      "lang": "JA",
+      "group": "image",
+      "word": "たべます",
+      "gloss": "eats (polite)",
+      "value": 3,
+      "pronoun": "*",
+      "tense": "PRES",
+      "conj": "polite -ます",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": 5
+      },
+      "context": "polite",
+      "rule": [
+        "R3",
+        "R8"
+      ],
+      "finite": true,
+      "say": "tabemasu",
+      "img": "assets/cards/eating-chopsticks.png",
+      "cardType": "verb"
+    },
+    {
+      "id": "ZH-I1",
+      "lang": "ZH",
+      "group": "image",
+      "word": "茶",
+      "gloss": "tea",
+      "value": 3,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": {
+        "gender": "*",
+        "number": "sg",
+        "case": "*"
+      },
+      "slot": {
+        "A": 5,
+        "B": 4
+      },
+      "context": "neutral",
+      "rule": [],
+      "finite": false,
+      "say": "chá",
+      "img": "assets/cards/tea.png",
+      "cardType": "noun"
+    },
+    {
+      "id": "ZH-I2",
+      "lang": "ZH",
+      "group": "image",
+      "word": "下雨",
+      "gloss": "it rains",
+      "value": 3,
+      "pronoun": "*",
+      "tense": "PRES",
+      "conj": "fixed (no inflection)",
+      "agreement": null,
+      "slot": {
+        "A": 2,
+        "B": 5
+      },
+      "context": "neutral",
+      "rule": [
+        "R3"
+      ],
+      "finite": true,
+      "say": "xiàyǔ",
+      "img": "assets/cards/umbrella-rain.png",
+      "cardType": "verb"
+    }
+  ]
+}
