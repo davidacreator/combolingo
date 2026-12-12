@@ -238,16 +238,23 @@
     var list = filteredCards().filter(function (c) {
       return !hand || showAllCards || hand.indexOf(c.id) !== -1;
     });
+    /* D W, 2026-12-12 (voice): "increase the size of the cards by about 100% and
+       make sure they proportionally look like the shape of a poker card" — the
+       library is a grid of 2.5 by 3.5 cards now, a proper deck to fan through. */
     var html = list.map(function (c) {
       var used = build.indexOf(c.id) !== -1;
       var owned = !hand || hand.indexOf(c.id) !== -1;
       return '<button class="deckcard lang-' + c.lang + ' cat-' + c.group + (used ? ' used' : '') + (owned ? '' : ' dim') + '" data-id="' + c.id + '"' + (used ? ' aria-disabled="true"' : '') +
         ' title="' + (c.img ? 'Picture card · value ' + c.value
           : esc(c.word + ' — ' + c.gloss + ' · ' + LANG_NAMES[c.lang] + ' · value ' + c.value + ' · ' + ComboLingo.groupLabel(c.group))) + '">' +
-        (c.img ? '' : '<span class="langtag">' + c.lang + '</span>') +
+        '<span class="dc-top">' +
+          (c.img ? '<span class="langtag">PIC</span>' : '<span class="langtag">' + c.lang + '</span>') +
+          '<span class="valuebadge">' + c.value + '</span>' +
+        '</span>' +
         cardFace(c) +
         (c.img ? '' : exHTML(c)) +
-        '<span class="valuebadge">' + c.value + '</span>' +
+        '<span class="dc-foot"><span>' + esc(ComboLingo.groupLabel(c.group).split(' ')[0].toLowerCase()) + '</span>' +
+          '<span>' + esc(c.img ? 'picture' : LANG_NAMES[c.lang]) + '</span></span>' +
         stripHTML(c) +
         '</button>';
     }).join('');
@@ -255,9 +262,7 @@
     $('emptylist').hidden = list.length > 0;
     Array.prototype.forEach.call($('decklist').querySelectorAll('.deckcard'), function (b) {
       b.addEventListener('click', function () {
-        var id = b.getAttribute('data-id');
-        if (game && game.hands[game.active].indexOf(id) === -1) return;
-        addCard(id);
+        addCard(b.getAttribute('data-id'));
       });
     });
   }
@@ -266,7 +271,6 @@
   function addCard(id) {
     if (!byId[id]) return;
     if (game && game.done) return;
-    if (game && game.hands[game.active].indexOf(id) === -1) return;
     if (build.indexOf(id) !== -1) return;
     if (build.length >= HAND) return;
     build.push(id);

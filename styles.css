@@ -756,3 +756,125 @@ h1 em { font-weight: 500; }
 .handcard em { max-width: 100%; font: 400 7.5px/1.1 var(--body); font-style: normal; opacity: .55; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .handcard img { width: 100%; height: 100%; max-width: none; object-fit: contain; border-radius: 7px; }
 .seat-w .handcard, .seat-e .handcard { width: 54px; height: 54px; }
+
+/* ============================================================
+   2026-12-12 — poker-card sizing
+   D W: "increase the size of the cards by about 100% and make sure they
+   proportionally look like the shape of a poker card" — both the deck library
+   and the hands on the mats.
+   ============================================================ */
+.deckcard, .bc, .handcard {
+  --cardbg: linear-gradient(180deg,
+    var(--lt, var(--tint, var(--card))) 0 75%,
+    var(--bt, var(--tint, var(--card))) 75% 100%);
+  background: var(--cardbg);
+}
+.deckcard.lang-PIC, .bc.lang-PIC, .handcard.lang-PIC { --cardbg: var(--tint, var(--card)); }
+.deckcard:hover { background: var(--cardbg); }
+
+/* ---------- the library: a fan of 2.5 x 3.5 cards ---------- */
+.decklist {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 8px;
+  padding: 9px 2px;
+}
+.deckcard {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: auto;
+  aspect-ratio: 5 / 7;
+  padding: 7px 7px 6px;
+  border-radius: 9px;
+  border: 1px solid rgba(0, 0, 0, .12);
+  overflow: hidden;
+  margin: 0;
+}
+.deckcard .dc-top { display: flex; align-items: center; justify-content: space-between; gap: 4px; }
+.deckcard .langtag {
+  font: 600 8.5px/1 var(--mono); padding: 2px 4px; border-radius: 3px;
+  background: rgba(255, 255, 255, .55); border: 1px solid rgba(0, 0, 0, .12); color: var(--ink);
+}
+.deckcard .valuebadge { min-width: 15px; padding: 2px 3px; font-size: 9px; border-radius: 3px; }
+.deckcard .wordline { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; margin-top: 5px; min-width: 0; }
+.deckcard .wordline b { font-size: 15px; line-height: 1.12; max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.deckcard .say { font: 500 8.5px/1.15 var(--mono); opacity: .7; max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.deckcard .gloss { font-size: 10px; line-height: 1.2; color: var(--muted); max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.deckcard .exline { font-size: 9px; line-height: 1.2; opacity: .68; margin-top: 2px; display: block; max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.deckcard .strip { margin-top: auto; }
+.deckcard .cell { padding: 1px 1px 2px; }
+.deckcard .cell .k { font-size: 5.6px; }
+.deckcard .cell .v { font-size: 6.6px; }
+.deckcard .wordline.pic { display: block; flex: 1; min-height: 0; margin: 4px 0; }
+.deckcard .cardimg { width: 100%; height: 100%; max-height: none; object-fit: contain; }
+
+/* ---------- the middle of the board: the same shape, twice the size ---------- */
+.bc {
+  width: 200px;
+  min-height: 280px;
+  border-radius: 10px;
+  padding: 10px 10px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.bc .bcword { font-size: 22px; line-height: 1.1; }
+.bc .bclang { font-size: 10px; }
+.bc .bcsay { font: 500 10px/1.2 var(--mono); opacity: .7; }
+.bc .bcgloss { font-size: 12px; margin: 0; }
+.bc .bcmeta { margin-top: auto; }
+.bc .bcimg { max-height: none; height: 100%; min-height: 120px; }
+.bc .cell { padding: 3px 1px; }
+.bc .cell .k { font-size: 7.5px; }
+.bc .cell .v { font-size: 8.5px; }
+
+/* ---------- the hands on the mats: small poker cards ---------- */
+.handcard {
+  width: 60px; height: 84px;
+  border-radius: 9px;
+  padding: 4px 3px;
+  gap: 1px;
+}
+.handcard b { font-size: 10px; line-height: 1.1; }
+.handcard .say { font-size: 7px; line-height: 1.1; }
+.handcard em { font-size: 7px; line-height: 1.1; }
+.handcard img { height: 100%; }
+.seat-w .handcard, .seat-e .handcard {
+  width: 74px; height: 104px;
+  justify-content: flex-start;
+  padding-top: 5px;
+}
+/* a fanned hand down the side seats: only the top of each card shows */
+.seat-w .seatfan, .seat-e .seatfan { gap: 0; }
+.seat-w .handcard + .handcard, .seat-e .handcard + .handcard { margin-top: -79px; }
+.seat-w .handcard b, .seat-e .handcard b { font-size: 11px; }
+
+/* ---------- the word-order sheet: the example, its sound, its English ---------- */
+.wordorder dd .wo-say { display: block; font: 500 10.5px/1.35 var(--mono); color: var(--ink); opacity: .62; margin-top: 1px; }
+.wordorder dd .wo-en { display: block; font-size: 10.5px; color: var(--muted); }
+
+/* the library card carries its group and language at the foot, so the card
+   reads full at a poker card's proportions */
+.deckcard .dc-foot {
+  margin-top: auto; display: flex; justify-content: space-between; gap: 4px;
+  padding-top: 4px; font: 500 8px/1 var(--mono); letter-spacing: .03em;
+  color: var(--muted); text-transform: uppercase;
+}
+.deckcard .wordline b { font-size: 17px; }
+.deckcard .say { font-size: 9.5px; }
+.deckcard .gloss { font-size: 11px; }
+.deckcard .exline { font-size: 10px; white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.deckcard .wordline.pic { display: flex; align-items: center; justify-content: center; flex: 1; min-height: 0; }
+.deckcard .cardimg { width: 100%; height: 100%; max-height: none; object-fit: contain; }
+
+/* the side seats fan a little wider, so a card shows its word and its sound */
+.seat-w .handcard + .handcard, .seat-e .handcard + .handcard { margin-top: -64px; }
+@media (max-width: 900px) {
+  .seat-w .seatfan, .seat-e .seatfan { gap: 4px; }
+  .seat-w .handcard + .handcard, .seat-e .handcard + .handcard { margin-top: 0; margin-left: -18px; }
+  .seat-w .handcard, .seat-e .handcard { width: 64px; height: 90px; }
+}
+/* the word block sits centred in the free space, as a playing card's face does */
+.deckcard .wordline { margin-top: auto; }
+.deckcard .exline { margin-bottom: auto; }
