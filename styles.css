@@ -971,10 +971,10 @@ h1 em { font-weight: 500; }
 .cardart {
   width: 34px; height: 34px; flex: 0 0 34px;
   object-fit: contain; border-radius: 8px;
-  background: rgba(255, 255, 255, .5);
-  padding: 1px;
+  background: transparent;
+  padding: 0;
 }
-[data-theme="dark"] .cardart { background: rgba(0, 0, 0, .25); }
+[data-theme="dark"] .cardart { background: transparent; }
 .wordline { align-items: center; }
 
 /* ---------- the drawing that shows what a card means ---------- */
@@ -1076,6 +1076,14 @@ h1 em { font-weight: 500; }
 .slot { position: relative; border-radius: 8px; overflow: hidden; min-height: 84px;
   display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 1px; padding: 4px 3px;
   border: 1px solid var(--line); background: var(--card); }
+/* D W, 2026-12-17: a card in a hand is the same size as a card in the library */
+.slot { flex: 0 0 186px; width: 186px; aspect-ratio: 5 / 7; min-height: 0; padding: 8px 8px 6px; }
+.slot .slotart, .slot .slotimg { max-height: 62%; width: auto; object-fit: contain; margin-top: 4px; }
+.slot .slotword { font: 600 15px/1.15 var(--display); white-space: normal; }
+.slot .slotsay { font: 500 9px/1.1 var(--mono); white-space: normal; }
+.slot .slotlang { font-size: 9px; }
+.rowslots { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px; }
+@media (max-width: 620px) { .slot { flex: 0 0 132px; width: 132px; } }
 .slot.empty { border-style: dashed; background: transparent; }
 .slot.filled { cursor: grab; }
 .slot.filled:active { cursor: grabbing; }
@@ -1095,3 +1103,28 @@ h1 em { font-weight: 500; }
 .deckcard[draggable="true"]:active { cursor: grabbing; }
 .slot.empty { transition: background .12s ease; }
 .rowslots.dragover .slot.empty, .slot.empty:hover { background: var(--accent-soft); }
+
+/* D W, 2026-12-17: a language colour along the top of every card, the word type's colour along the foot */
+.band { display: block; width: 100%; height: 5px; border-radius: 2px; }
+.band.l { background: var(--langc, #b9b2a6); margin: 0 0 5px; }
+.band.c { background: var(--cat, #b9b2a6); margin: 5px 0 0; }
+.deckcard .band { margin-left: 0; margin-right: 0; }
+.slot .band.l { height: 4px; margin-bottom: 3px; }
+.slot .band.c { height: 4px; margin-top: 3px; }
+.bc .band.l { height: 4px; margin-bottom: 4px; }
+.bc .band.c { height: 4px; margin-top: 5px; }
+
+/* D W, 2026-12-17: the word on a card is set in black, whatever its language colour */
+.deckcard .wordline b, .deckcard .wordline .gloss, .bc .bcword, .slot .slotword { color: #111; }
+.cardart, .slotart, .slotimg, .bcimg { background: transparent; }
+
+/* D W, 2026-12-17: pinyin sits under its own character; the example carries a reading and an English line */
+ruby { ruby-position: under; }
+ruby rt { font: 500 8px/1.1 var(--mono); color: var(--muted); letter-spacing: 0; text-transform: none; }
+.deckcard ruby rt { font-size: 7px; }
+.slot ruby rt { font-size: 6px; }
+.bc ruby rt { font-size: 8px; }
+.exsay, .exen { display: block; font-size: 9.5px; color: var(--muted); line-height: 1.25; }
+.exen { font-style: italic; }
+.exline { display: block; }
+.dc-foot { justify-content: flex-end; }

@@ -89,13 +89,20 @@
   function stripHTML() { return ''; }
 
   /* One full sentence in the card's own language, the card's own word marked. */
+  function rubyHTML(word, map) {
+    if (!map) return esc(word);
+    return map.map(function (p) { return '<ruby>' + esc(p[0]) + '<rt>' + esc(p[1]) + '</rt></ruby>'; }).join('');
+  }
+
   function exHTML(c) {
     var ex = c && c.example;
     if (!ex || !ex.text) return '';
     var t = ex.text, w = ex.word || '', k = t.toLowerCase().indexOf(String(w).toLowerCase());
     var body = k < 0 ? esc(t)
       : esc(t.slice(0, k)) + '<mark class="exword">' + esc(t.substr(k, w.length)) + '</mark>' + esc(t.slice(k + w.length));
-    return '<span class="exline">' + body + '</span>';
+    var say = ex.say ? '<span class="exsay">“' + esc(ex.say) + '”</span>' : '';
+    var enx = ex.en ? '<span class="exen">“' + esc(ex.en) + '”</span>' : '';
+    return '<span class="exline">“' + body + '”</span>' + say + enx;
   }
 
   function cssLang(l) { return 'lang-' + l; }
@@ -202,8 +209,8 @@
     if (c.img) {
       return '<span class="wordline pic"><img class="cardimg" src="' + esc(c.img) + '" alt="" aria-hidden="true" loading="lazy"></span>';
     }
-    return '<span class="wordline"><b class="' + (c.lang === 'JA' ? 'jp' : c.lang === 'ZH' ? 'cn' : '') + '">' + esc(c.word) + '</b>' +
-      (c.say ? '<span class="say">' + esc(c.say) + '</span>' : '') +
+    return '<span class="wordline"><b class="' + (c.lang === 'JA' ? 'jp' : c.lang === 'ZH' ? 'cn' : '') + '">' + rubyHTML(c.word, c.sayMap) + '</b>' +
+      (c.say ? '<span class="say">“' + esc(c.say) + '”</span>' : '') +
       '<span class="gloss">(' + esc(c.gloss) + ')</span></span>';
   }
 
@@ -255,6 +262,7 @@
       return '<button class="deckcard lang-' + c.lang + ' cat-' + c.group + (used ? ' used' : '') + (owned ? '' : ' dim') + '" draggable="true" data-id="' + c.id + '"' + (used ? ' aria-disabled="true"' : '') +
         ' title="' + (c.img ? 'Picture card · value ' + c.value
           : esc(c.word + ' — ' + c.gloss + ' · ' + LANG_NAMES[c.lang] + ' · value ' + c.value + ' · ' + ComboLingo.groupLabel(c.group))) + '">' +
+        '<span class="band l"></span>' +
         '<span class="dc-top">' +
           (c.img ? '' : '<span class="langtag">' + flagHTML(c.lang) + c.lang + '</span>') +
           '<span class="valuebadge">' + c.value + '</span>' +
@@ -262,9 +270,9 @@
         (c.img || !c.art ? '' : '<span class="artwrap"><img class="cardart" src="' + esc(c.art) + '" alt="" loading="lazy"></span>') +
         cardFace(c) +
         (c.img ? '' : exHTML(c)) +
-        '<span class="dc-foot"><span>' + esc(ComboLingo.groupLabel(c.group).split(' ')[0].toLowerCase()) + '</span>' +
-          '<span>' + esc(c.img ? 'picture' : LANG_NAMES[c.lang]) + '</span></span>' +
+        '<span class="dc-foot"><span>' + esc(ComboLingo.groupLabel(c.group).split(' ')[0].toLowerCase()) + '</span></span>' +
         stripHTML(c) +
+        '<span class="band c"></span>' +
         '</button>';
     }).join('');
     $('decklist').innerHTML = html;
@@ -350,11 +358,13 @@
         if (!c) { slots += '<div class="slot empty"></div>'; continue; }
         slots += '<div class="slot filled lang-' + c.lang + ' cat-' + c.group + '"' +
           ' draggable="' + (active ? 'true' : 'false') + '" data-id="' + c.id + '" data-row="' + i + '" data-slot="' + k + '">' +
+          '<span class="band l"></span>' +
           (c.img ? '<img class="slotimg" src="' + esc(c.img) + '" alt="">'
             : (c.art ? '<img class="slotart" src="' + esc(c.art) + '" alt="" loading="lazy">' : '')) +
           '<span class="slotlang">' + flagHTML(c.lang) + c.lang + '</span>' +
-          '<span class="slotword">' + esc(c.word) + '</span>' +
-          (c.say ? '<span class="slotsay">' + esc(c.say) + '</span>' : '') +
+          '<span class="slotword">' + rubyHTML(c.word, c.sayMap) + '</span>' +
+          (c.say ? '<span class="slotsay">“' + esc(c.say) + '”</span>' : '') +
+          '<span class="band c"></span>' +
           '</div>';
       }
       return '<div class="row' + (active ? ' active' : '') + (game && game.done ? ' done' : '') + '" data-row="' + i + '">' +
@@ -417,18 +427,20 @@
       var c = byId[id];
       return '<div class="bc lang-' + c.lang + ' cat-' + c.group + '" draggable="true" data-index="' + i + '" data-id="' + id + '" tabindex="0">' +
         '<button class="remove" type="button" title="Remove" aria-label="Remove ' + esc(c.word) + '">×</button>' +
+        '<span class="band l"></span>' +
         '<div class="bctop">' +
         (c.img ? '<img class="bcimg" src="' + esc(c.img) + '" alt="" aria-hidden="true">'
-          : '<span class="bcword' + (c.lang === 'JA' ? ' jp' : c.lang === 'ZH' ? ' cn' : '') + '">' + esc(c.word) + '</span>') +
+          : '<span class="bcword' + (c.lang === 'JA' ? ' jp' : c.lang === 'ZH' ? ' cn' : '') + '">' + rubyHTML(c.word, c.sayMap) + '</span>') +
         (c.img ? '' : '<span class="bclang">' + flagHTML(c.lang) + c.lang + '</span>') + '</div>' +
         (c.img || !c.art ? '' : '<span class="artwrap"><img class="cardart" src="' + esc(c.art) + '" alt="" loading="lazy"></span>') +
-        (c.say && !c.img ? '<div class="bcsay">' + esc(c.say) + '</div>' : '') +
+        (c.say && !c.img ? '<div class="bcsay">“' + esc(c.say) + '”</div>' : '') +
         (c.img ? '' : '<div class="bcgloss">(' + esc(c.gloss) + ')</div>') +
         (c.img ? '' : exHTML(c)) +
         '<div class="bcmeta">' + (c.img ? '' : '<span class="slotbadge">' + esc(slotShort(c)) + '</span>') +
         '<span class="bcvalue">face ' + c.value + '</span>' +
         '<span class="arrows"><button class="arrow" type="button" data-dir="-1" aria-label="Move left" title="Move left">‹</button>' +
         '<button class="arrow" type="button" data-dir="1" aria-label="Move right" title="Move right">›</button></span></div>' +
+        '<span class="band c"></span>' +
         '</div>';
     }).join('');
 
@@ -623,7 +635,7 @@
     html += '<p class="lessonnote">' + esc(note) + '</p>';
     var verb = cards.filter(function (c) { return c.finite; })[0];
     if (verb) {
-      html += '<p class="lessongram"><b>' + esc(verb.word) + '</b> ' + esc(verb.say ? '/' + verb.say + '/' : '') + ' = ' + esc(verb.gloss) +
+      html += '<p class="lessongram"><b>' + esc(verb.word) + '</b> ' + esc(verb.say ? '“' + verb.say + '”' : '') + ' = ' + esc(verb.gloss) +
         ' · ' + esc(verb.pronoun === '*' ? 'any person' : verb.pronoun) + ' · ' + esc(verb.tense) +
         (verb.conj && verb.conj !== '—' ? ' · ' + esc(verb.conj) : '') + '</p>';
     }
