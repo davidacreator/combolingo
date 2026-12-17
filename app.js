@@ -10,6 +10,11 @@
     { key: 'n', cls: 'seat-n', name: 'Player 3', dir: 'north' },
     { key: 'e', cls: 'seat-e', name: 'Player 4', dir: 'east' }
   ];
+  var FLAGS = { ES: 'es', FR: 'fr', IT: 'it', DE: 'de', EN: 'gb', JA: 'jp', ZH: 'cn', DA: 'dk' };
+  function flagHTML(l) {
+    var f = FLAGS[l];
+    return f ? '<img class="flag" src="assets/flags/' + f + '.png" alt="" width="18" height="12"> ' : '';
+  }
   var LANG_NAMES = { ES: 'Spanish', FR: 'French', IT: 'Italian', DE: 'German', EN: 'English', JA: 'Japanese', ZH: 'Chinese', PIC: 'Picture', DA: 'Danish' };
   var CTX_ABBR = { neutral: 'neu', informal: 'inf', formal: 'fml', polite: 'pol', written: 'wrt' };
   var TENSE_ABBR = { PRES: 'PRE', PAST: 'PST', FUT: 'FUT', COND: 'CND', SUBJ: 'SBJ', IMP: 'IMP', '—': '—', '*': 'any' };
@@ -23,6 +28,7 @@
   var showAllCards = true;   /* the left panel always shows the whole deck */
   var byId = {};
   var build = [];
+  var dragId = null, dragFrom = null;
   var turnStart = [];   /* the sentence as it stood when this turn began */
   var attempts = [];
   var roundTotal = 0;
@@ -250,7 +256,7 @@
         ' title="' + (c.img ? 'Picture card · value ' + c.value
           : esc(c.word + ' — ' + c.gloss + ' · ' + LANG_NAMES[c.lang] + ' · value ' + c.value + ' · ' + ComboLingo.groupLabel(c.group))) + '">' +
         '<span class="dc-top">' +
-          (c.img ? '<span class="langtag">PIC</span>' : '<span class="langtag">' + c.lang + '</span>') +
+          (c.img ? '' : '<span class="langtag">' + flagHTML(c.lang) + c.lang + '</span>') +
           '<span class="valuebadge">' + c.value + '</span>' +
         '</span>' +
         (c.img || !c.art ? '' : '<span class="artwrap"><img class="cardart" src="' + esc(c.art) + '" alt="" loading="lazy"></span>') +
@@ -325,34 +331,68 @@
     $('endturnBtn').disabled = !build.length || !game || game.done;
   }
 
+  /* Four rows of seven slots, one row per player — D W's board (2026-12-17).
+     A card the player has placed in the sentence shows as a free slot; the
+     rest of the row is their hand, in the order they dragged it into. */
   function renderSeats() {
-    SEATS.forEach(function (s, i) {
-      var el = document.getElementById('seat' + i);
-      if (!el) return;
+    var host = $('rows');
+    if (!host) return;
+    host.innerHTML = SEATS.map(function (s, i) {
       var hand = game ? game.hands[i] : [];
       var active = !!game && !game.done && game.active === i;
-      /* the seat shows the actual hand: every card that player is holding,
-         tinted by its category, a picture card showing its picture */
-      var fan = '';
-      for (var k = 0; k < hand.length; k++) {
-        var hc = byId[hand[k]];
-        if (!hc) continue;
-        fan += '<span class="handcard lang-' + hc.lang + ' cat-' + hc.group + '" title="' + esc(hc.img ? 'picture card · ' + hc.word
-            : hc.word + (hc.say ? ' [' + hc.say + ']' : '') + (hc.gloss ? ' — ' + hc.gloss : '')) + '">' +
-          (hc.img ? '<img src="' + esc(hc.img) + '" alt="">'
-            : (hc.art ? '<span class="artwrap"><img class="cardart" src="' + esc(hc.art) + '" alt="" loading="lazy"></span>' : '') +
-              '<b>' + esc(hc.word) + '</b>' +
-            (hc.say ? '<span class="say">' + esc(hc.say) + '</span>' : '') +
-            (hc.gloss && hc.gloss !== hc.word ? '<em>(' + esc(hc.gloss) + ')</em>' : '')) +
-          '</span>';
+      var slots = '';
+      for (var k = 0; k < HAND; k++) {
+        var id = hand[k];
+        var c = id ? byId[id] : null;
+        if (c && build.indexOf(c.id) !== -1) { c = null; }   /* it is on the table now */
+        if (!c) { slots += '<div class="slot empty"></div>'; continue; }
+        slots += '<div class="slot filled lang-' + c.lang + ' cat-' + c.group + '"' +
+          ' draggable="' + (active ? 'true' : 'false') + '" data-id="' + c.id + '" data-row="' + i + '" data-slot="' + k + '">' +
+          (c.img ? '<img class="slotimg" src="' + esc(c.img) + '" alt="">'
+            : (c.art ? '<img class="slotart" src="' + esc(c.art) + '" alt="" loading="lazy">' : '')) +
+          '<span class="slotlang">' + flagHTML(c.lang) + c.lang + '</span>' +
+          '<span class="slotword">' + esc(c.word) + '</span>' +
+          (c.say ? '<span class="slotsay">' + esc(c.say) + '</span>' : '') +
+          '</div>';
       }
-      el.className = 'seat ' + s.cls + (active ? ' active' : '') + (game && game.done ? ' done' : '');
-      el.innerHTML = '<div class="seattop"><span class="seatname">' + s.name + '</span>' +
-        (active ? '<span class="seatbadge">to play</span>' : '') + '</div>' +
-        '<div class="seatdir">' + s.dir + ' seat</div>' +
-        '<div class="seatscore">' + (game ? game.scores[i] : 0) + '</div>' +
-        '<div class="seatfan">' + fan + '</div>' +
-        '<div class="seatcards">' + hand.length + (hand.length === 1 ? ' card' : ' cards') + '</div>';
+      return '<div class="row' + (active ? ' active' : '') + (game && game.done ? ' done' : '') + '" data-row="' + i + '">' +
+        '<div class="rowlab"><span class="rowname">' + s.name + '</span>' +
+        '<span class="rowscore">' + (game ? game.scores[i] : 0) + '</span>' +
+        (active ? '<span class="rowbadge">to play</span>' : '') + '</div>' +
+        '<div class="rowslots" data-row="' + i + '">' + slots + '</div></div>';
+    }).join('');
+    bindRowEvents();
+  }
+
+  function bindRowEvents() {
+    var host = $('rows');
+    if (!host) return;
+    Array.prototype.forEach.call(host.querySelectorAll('.slot.filled'), function (el) {
+      el.addEventListener('click', function () {
+        addCard(el.getAttribute('data-id'));
+      });
+      el.addEventListener('dragstart', function (e) {
+        dragId = el.getAttribute('data-id');
+        dragFrom = parseInt(el.getAttribute('data-slot'), 10);
+        if (e.dataTransfer) { e.dataTransfer.effectAllowed = 'move'; try { e.dataTransfer.setData('text/plain', dragId); } catch (err) {} }
+      });
+    });
+    Array.prototype.forEach.call(host.querySelectorAll('.rowslots'), function (rowEl) {
+      var row = parseInt(rowEl.getAttribute('data-row'), 10);
+      rowEl.addEventListener('dragover', function (e) { e.preventDefault(); });
+      rowEl.addEventListener('drop', function (e) {
+        e.preventDefault();
+        if (!game || row !== game.active || dragFrom == null) return;
+        var to = parseInt(e.target.getAttribute('data-slot'), 10);
+        if (isNaN(to)) to = game.hands[row].length;
+        var hand = game.hands[row];
+        var from = hand.indexOf(dragId);
+        if (from === -1 || from === to) { dragFrom = null; return; }
+        hand.splice(from, 1);
+        hand.splice(Math.min(to, hand.length), 0, dragId);
+        dragFrom = null;
+        render();
+      });
     });
   }
 
@@ -370,7 +410,7 @@
         '<div class="bctop">' +
         (c.img ? '<img class="bcimg" src="' + esc(c.img) + '" alt="" aria-hidden="true">'
           : '<span class="bcword' + (c.lang === 'JA' ? ' jp' : c.lang === 'ZH' ? ' cn' : '') + '">' + esc(c.word) + '</span>') +
-        (c.img ? '' : '<span class="bclang">' + c.lang + '</span>') + '</div>' +
+        (c.img ? '' : '<span class="bclang">' + flagHTML(c.lang) + c.lang + '</span>') + '</div>' +
         (c.img || !c.art ? '' : '<span class="artwrap"><img class="cardart" src="' + esc(c.art) + '" alt="" loading="lazy"></span>') +
         (c.say && !c.img ? '<div class="bcsay">' + esc(c.say) + '</div>' : '') +
         (c.img ? '' : '<div class="bcgloss">(' + esc(c.gloss) + ')</div>') +
@@ -763,6 +803,13 @@
     build = []; render();
   });
   $('endturnBtn').addEventListener('click', endTurn);
+  var dealBtn = $('dealBtn');
+  if (dealBtn) dealBtn.addEventListener('click', function () {
+    /* fill every row back up to seven from the pack */
+    if (!game) return;
+    SEATS.forEach(function (s2, i) { topUpHand(i); });
+    render();
+  });
   $('newroundBtn').addEventListener('click', newRound);
   var browseBtn = $('browseBtn');
   if (browseBtn) browseBtn.addEventListener('click', function () {

@@ -63,28 +63,24 @@
     <!-- ============ BOARD ============ -->
     <section class="panel table-panel" aria-label="The board">
       <div class="panel-head">
-        <h2>The board</h2>
+        <h2>The sentence</h2>
         <span class="hint" id="tablehint">Player 1 to play · 0 of 7 placed</span>
       </div>
 
-      <div class="mat">
-        <div class="seat seat-n" id="seat2"></div>
-        <div class="seat seat-w" id="seat1"></div>
-        <div class="board">
-          <div class="buildstrip" id="buildstrip">
-            <div class="buildempty" id="buildempty">
-              <p>Place cards here in the order they are spoken.</p>
-              <p class="sub">Three or more cards from your hand, in one of the two sentence frames.</p>
-            </div>
+      <div class="sentence">
+        <div class="buildstrip" id="buildstrip">
+          <div class="buildempty" id="buildempty">
+            <p>Click a card in your row to place it here — three or more, in one sentence frame.</p>
           </div>
         </div>
-        <div class="seat seat-e" id="seat3"></div>
-        <div class="seat seat-s" id="seat0"></div>
       </div>
+
+      <div class="rows" id="rows"></div>
 
       <div class="table-actions">
         <button class="btn" id="undoBtn" type="button" disabled>Undo last</button>
         <button class="btn" id="clearBtn" type="button" disabled>Clear table</button>
+        <button class="btn" id="dealBtn" type="button">Deal missing cards</button>
         <button class="btn primary" id="endturnBtn" type="button" disabled>End turn</button>
       </div>
 
