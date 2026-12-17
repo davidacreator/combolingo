@@ -77,7 +77,8 @@
       "example": {
         "text": "Yo leo un libro.",
         "word": "leo"
-      }
+      },
+      "art": "assets/art/read.png"
     },
     {
       "id": "ES-V2",
@@ -103,7 +104,8 @@
       "example": {
         "text": "Él lee un libro.",
         "word": "lee"
-      }
+      },
+      "art": "assets/art/read.png"
     },
     {
       "id": "ES-V3",
@@ -129,7 +131,8 @@
       "example": {
         "text": "Yo leí un libro.",
         "word": "leí"
-      }
+      },
+      "art": "assets/art/read.png"
     },
     {
       "id": "ES-V4",
@@ -155,7 +158,8 @@
       "example": {
         "text": "Yo tendría un café.",
         "word": "tendría"
-      }
+      },
+      "art": "assets/art/want.png"
     },
     {
       "id": "ES-P1",
@@ -185,7 +189,8 @@
       "example": {
         "text": "Yo leo un libro.",
         "word": "yo"
-      }
+      },
+      "art": "assets/art/i.png"
     },
     {
       "id": "ES-P2",
@@ -215,7 +220,8 @@
       "example": {
         "text": "Él lee un libro.",
         "word": "él"
-      }
+      },
+      "art": "assets/art/he.png"
     },
     {
       "id": "ES-P3",
@@ -245,7 +251,8 @@
       "example": {
         "text": "Nosotros leemos un libro.",
         "word": "nosotros"
-      }
+      },
+      "art": "assets/art/we.png"
     },
     {
       "id": "ES-N1",
@@ -275,7 +282,8 @@
       "example": {
         "text": "El libro está aquí.",
         "word": "libro"
-      }
+      },
+      "art": "assets/art/book.png"
     },
     {
       "id": "ES-N2",
@@ -305,7 +313,8 @@
       "example": {
         "text": "La casa está aquí.",
         "word": "casa"
-      }
+      },
+      "art": "assets/art/house.png"
     },
     {
       "id": "ES-N3",
@@ -335,7 +344,8 @@
       "example": {
         "text": "El problema está aquí.",
         "word": "problema"
-      }
+      },
+      "art": "assets/art/problem.png"
     },
     {
       "id": "ES-N4",
@@ -365,7 +375,8 @@
       "example": {
         "text": "Las flores están aquí.",
         "word": "flores"
-      }
+      },
+      "art": "assets/art/flowers.png"
     },
     {
       "id": "ES-D1",
@@ -396,7 +407,8 @@
       "example": {
         "text": "El libro está aquí.",
         "word": "el"
-      }
+      },
+      "art": "assets/art/the.png"
     },
     {
       "id": "ES-D2",
@@ -427,7 +439,8 @@
       "example": {
         "text": "Es muy gran.",
         "word": "gran"
-      }
+      },
+      "art": "assets/art/beautiful.png"
     },
     {
       "id": "ES-C1",
@@ -454,7 +467,8 @@
       "example": {
         "text": "Yo leo y ella lee.",
         "word": "y"
-      }
+      },
+      "art": "assets/art/and.png"
     },
     {
       "id": "ES-C2",
@@ -481,7 +495,8 @@
       "example": {
         "text": "Ayer leí un libro.",
         "word": "ayer"
-      }
+      },
+      "art": "assets/art/yesterday.png"
     },
     {
       "id": "FR-V1",
@@ -507,7 +522,8 @@
       "example": {
         "text": "Je lis un livre.",
         "word": "lis"
-      }
+      },
+      "art": "assets/art/read.png"
     },
     {
       "id": "FR-V2",
@@ -533,7 +549,8 @@
       "example": {
         "text": "Nous lisons un livre.",
         "word": "lisons"
-      }
+      },
+      "art": "assets/art/read.png"
     },
     {
       "id": "FR-V3",
@@ -559,7 +576,8 @@
       "example": {
         "text": "Je lisais un livre.",
         "word": "lisais"
-      }
+      },
+      "art": "assets/art/read.png"
     },
     {
       "id": "FR-V4",
@@ -585,7 +603,8 @@
       "example": {
         "text": "Je voudrais un café.",
         "word": "voudrais"
-      }
+      },
+      "art": "assets/art/want.png"
     },
     {
       "id": "FR-P1",
@@ -615,7 +634,8 @@
       "example": {
         "text": "Je lis un livre.",
         "word": "je"
-      }
+      },
+      "art": "assets/art/i.png"
     },
     {
       "id": "FR-P2",
@@ -645,7 +665,8 @@
       "example": {
         "text": "Il lit un livre.",
         "word": "il"
-      }
+      },
+      "art": "assets/art/he.png"
     },
     {
       "id": "FR-P3",
@@ -675,7 +696,8 @@
       "example": {
         "text": "Nous lisons un livre.",
         "word": "nous"
-      }
+      },
+      "art": "assets/art/we.png"
     },
     {
       "id": "FR-N1",
@@ -705,7 +727,8 @@
       "example": {
         "text": "Le livre est ici.",
         "word": "livre"
-      }
+      },
+      "art": "assets/art/book.png"
     },
     {
       "id": "FR-N2",
@@ -735,7 +758,8 @@
       "example": {
         "text": "La maison est ici.",
         "word": "maison"
-      }
+      },
+      "art": "assets/art/house.png"
     },
     {
       "id": "FR-N3",
@@ -765,7 +789,8 @@
       "example": {
         "text": "Le chat est ici.",
         "word": "chat"
-      }
+      },
+      "art": "assets/art/cat.png"
     },
     {
       "id": "FR-N4",
@@ -795,7 +820,8 @@
       "example": {
         "text": "Les fleurs sont ici.",
         "word": "fleurs"
-      }
+      },
+      "art": "assets/art/flowers.png"
     },
     {
       "id": "FR-D1",
@@ -826,7 +852,8 @@
       "example": {
         "text": "Le livre est ici.",
         "word": "le"
-      }
+      },
+      "art": "assets/art/the.png"
     },
     {
       "id": "FR-D2",
@@ -857,7 +884,8 @@
       "example": {
         "text": "C'est très petit.",
         "word": "petit"
-      }
+      },
+      "art": "assets/art/small.png"
     },
     {
       "id": "FR-C1",
@@ -884,7 +912,8 @@
       "example": {
         "text": "Je lis et elle lit.",
         "word": "et"
-      }
+      },
+      "art": "assets/art/and.png"
     },
     {
       "id": "FR-C2",
@@ -911,7 +940,8 @@
       "example": {
         "text": "Hier, j'ai lu un livre.",
         "word": "hier"
-      }
+      },
+      "art": "assets/art/yesterday.png"
     },
     {
       "id": "IT-V1",
@@ -937,7 +967,8 @@
       "example": {
         "text": "Io leggo un libro.",
         "word": "leggo"
-      }
+      },
+      "art": "assets/art/read.png"
     },
     {
       "id": "IT-V2",
@@ -963,7 +994,8 @@
       "example": {
         "text": "Lui legge un libro.",
         "word": "legge"
-      }
+      },
+      "art": "assets/art/read.png"
     },
     {
       "id": "IT-V3",
@@ -989,7 +1021,8 @@
       "example": {
         "text": "Io leggevo un libro.",
         "word": "leggevo"
-      }
+      },
+      "art": "assets/art/read.png"
     },
     {
       "id": "IT-V4",
@@ -1015,7 +1048,8 @@
       "example": {
         "text": "Io leggerei un libro.",
         "word": "leggerei"
-      }
+      },
+      "art": "assets/art/read.png"
     },
     {
       "id": "IT-P1",
@@ -1045,7 +1079,8 @@
       "example": {
         "text": "Io leggo un libro.",
         "word": "io"
-      }
+      },
+      "art": "assets/art/i.png"
     },
     {
       "id": "IT-P2",
@@ -1075,7 +1110,8 @@
       "example": {
         "text": "Lui legge un libro.",
         "word": "lui"
-      }
+      },
+      "art": "assets/art/he.png"
     },
     {
       "id": "IT-P3",
@@ -1105,7 +1141,8 @@
       "example": {
         "text": "Noi leggiamo un libro.",
         "word": "noi"
-      }
+      },
+      "art": "assets/art/we.png"
     },
     {
       "id": "IT-N1",
@@ -1135,7 +1172,8 @@
       "example": {
         "text": "Il libro è qui.",
         "word": "libro"
-      }
+      },
+      "art": "assets/art/book.png"
     },
     {
       "id": "IT-N2",
@@ -1165,7 +1203,8 @@
       "example": {
         "text": "La casa è qui.",
         "word": "casa"
-      }
+      },
+      "art": "assets/art/house.png"
     },
     {
       "id": "IT-N3",
@@ -1195,7 +1234,8 @@
       "example": {
         "text": "Il problema è qui.",
         "word": "problema"
-      }
+      },
+      "art": "assets/art/problem.png"
     },
     {
       "id": "IT-N4",
@@ -1225,7 +1265,8 @@
       "example": {
         "text": "I fiori sono qui.",
         "word": "fiori"
-      }
+      },
+      "art": "assets/art/flowers.png"
     },
     {
       "id": "IT-D1",
@@ -1256,7 +1297,8 @@
       "example": {
         "text": "Il libro è qui.",
         "word": "il"
-      }
+      },
+      "art": "assets/art/the.png"
     },
     {
       "id": "IT-D2",
@@ -1287,7 +1329,8 @@
       "example": {
         "text": "È molto bel.",
         "word": "bel"
-      }
+      },
+      "art": "assets/art/beautiful.png"
     },
     {
       "id": "IT-C1",
@@ -1314,7 +1357,8 @@
       "example": {
         "text": "Io leggo e lei legge.",
         "word": "e"
-      }
+      },
+      "art": "assets/art/and.png"
     },
     {
       "id": "IT-C2",
@@ -1341,7 +1385,8 @@
       "example": {
         "text": "Ieri ho letto un libro.",
         "word": "ieri"
-      }
+      },
+      "art": "assets/art/yesterday.png"
     },
     {
       "id": "DE-V1",
@@ -1368,7 +1413,8 @@
       "example": {
         "text": "Ich lese ein Buch.",
         "word": "lese"
-      }
+      },
+      "art": "assets/art/read.png"
     },
     {
       "id": "DE-V2",
@@ -1395,7 +1441,8 @@
       "example": {
         "text": "Er liest ein Buch.",
         "word": "liest"
-      }
+      },
+      "art": "assets/art/read.png"
     },
     {
       "id": "DE-V3",
@@ -1422,7 +1469,8 @@
       "example": {
         "text": "Ich las ein Buch.",
         "word": "las"
-      }
+      },
+      "art": "assets/art/read.png"
     },
     {
       "id": "DE-V4",
@@ -1449,7 +1497,8 @@
       "example": {
         "text": "Ich läse ein Buch.",
         "word": "läse"
-      }
+      },
+      "art": "assets/art/read.png"
     },
     {
       "id": "DE-P1",
@@ -1479,7 +1528,8 @@
       "example": {
         "text": "Ich lese ein Buch.",
         "word": "ich"
-      }
+      },
+      "art": "assets/art/i.png"
     },
     {
       "id": "DE-P2",
@@ -1509,7 +1559,8 @@
       "example": {
         "text": "Er liest ein Buch.",
         "word": "er"
-      }
+      },
+      "art": "assets/art/he.png"
     },
     {
       "id": "DE-P3",
@@ -1539,7 +1590,8 @@
       "example": {
         "text": "Wir lesen ein Buch.",
         "word": "wir"
-      }
+      },
+      "art": "assets/art/we.png"
     },
     {
       "id": "DE-N1",
@@ -1569,7 +1621,8 @@
       "example": {
         "text": "Das Buch ist hier.",
         "word": "Buch"
-      }
+      },
+      "art": "assets/art/book.png"
     },
     {
       "id": "DE-N2",
@@ -1599,7 +1652,8 @@
       "example": {
         "text": "Das Haus ist hier.",
         "word": "Haus"
-      }
+      },
+      "art": "assets/art/house.png"
     },
     {
       "id": "DE-N3",
@@ -1629,7 +1683,8 @@
       "example": {
         "text": "Der Tisch ist hier.",
         "word": "Tisch"
-      }
+      },
+      "art": "assets/art/table.png"
     },
     {
       "id": "DE-N4",
@@ -1659,7 +1714,8 @@
       "example": {
         "text": "Die Blumen sind hier.",
         "word": "Blumen"
-      }
+      },
+      "art": "assets/art/flowers.png"
     },
     {
       "id": "DE-D1",
@@ -1690,7 +1746,8 @@
       "example": {
         "text": "Das Buch ist hier.",
         "word": "das"
-      }
+      },
+      "art": "assets/art/the.png"
     },
     {
       "id": "DE-D2",
@@ -1721,7 +1778,8 @@
       "example": {
         "text": "Das ist sehr rote.",
         "word": "rote"
-      }
+      },
+      "art": "assets/art/red.png"
     },
     {
       "id": "DE-C1",
@@ -1748,7 +1806,8 @@
       "example": {
         "text": "Ich lese und sie liest.",
         "word": "und"
-      }
+      },
+      "art": "assets/art/and.png"
     },
     {
       "id": "DE-C2",
@@ -1775,7 +1834,8 @@
       "example": {
         "text": "Gestern las ich ein Buch.",
         "word": "gestern"
-      }
+      },
+      "art": "assets/art/yesterday.png"
     },
     {
       "id": "EN-V1",
@@ -1801,7 +1861,8 @@
       "example": {
         "text": "I read a book.",
         "word": "read"
-      }
+      },
+      "art": "assets/art/read.png"
     },
     {
       "id": "EN-V2",
@@ -1827,7 +1888,8 @@
       "example": {
         "text": "I read a book.",
         "word": "read"
-      }
+      },
+      "art": "assets/art/read.png"
     },
     {
       "id": "EN-V3",
@@ -1853,7 +1915,8 @@
       "example": {
         "text": "He reads a book.",
         "word": "reads"
-      }
+      },
+      "art": "assets/art/read.png"
     },
     {
       "id": "EN-V4",
@@ -1879,7 +1942,8 @@
       "example": {
         "text": "I will read a book.",
         "word": "will read"
-      }
+      },
+      "art": "assets/art/read.png"
     },
     {
       "id": "EN-P1",
@@ -1909,7 +1973,8 @@
       "example": {
         "text": "I read a book.",
         "word": "I"
-      }
+      },
+      "art": "assets/art/i.png"
     },
     {
       "id": "EN-P2",
@@ -1939,7 +2004,8 @@
       "example": {
         "text": "He reads a book.",
         "word": "he"
-      }
+      },
+      "art": "assets/art/he.png"
     },
     {
       "id": "EN-P3",
@@ -1969,7 +2035,8 @@
       "example": {
         "text": "We read a book.",
         "word": "we"
-      }
+      },
+      "art": "assets/art/we.png"
     },
     {
       "id": "EN-N1",
@@ -1999,7 +2066,8 @@
       "example": {
         "text": "The book is here.",
         "word": "book"
-      }
+      },
+      "art": "assets/art/book.png"
     },
     {
       "id": "EN-N2",
@@ -2029,7 +2097,8 @@
       "example": {
         "text": "The house is here.",
         "word": "house"
-      }
+      },
+      "art": "assets/art/house.png"
     },
     {
       "id": "EN-N3",
@@ -2059,7 +2128,8 @@
       "example": {
         "text": "The car is here.",
         "word": "car"
-      }
+      },
+      "art": "assets/art/car.png"
     },
     {
       "id": "EN-N4",
@@ -2089,7 +2159,8 @@
       "example": {
         "text": "The flowers are here.",
         "word": "flowers"
-      }
+      },
+      "art": "assets/art/flowers.png"
     },
     {
       "id": "EN-D1",
@@ -2120,7 +2191,8 @@
       "example": {
         "text": "The book is here.",
         "word": "the"
-      }
+      },
+      "art": "assets/art/the.png"
     },
     {
       "id": "EN-D2",
@@ -2151,7 +2223,8 @@
       "example": {
         "text": "It is very red.",
         "word": "red"
-      }
+      },
+      "art": "assets/art/red.png"
     },
     {
       "id": "EN-C1",
@@ -2178,7 +2251,8 @@
       "example": {
         "text": "I read and she reads.",
         "word": "and"
-      }
+      },
+      "art": "assets/art/and.png"
     },
     {
       "id": "EN-C2",
@@ -2205,7 +2279,8 @@
       "example": {
         "text": "Yesterday I read a book.",
         "word": "yesterday"
-      }
+      },
+      "art": "assets/art/yesterday.png"
     },
     {
       "id": "JA-V1",
@@ -2232,7 +2307,8 @@
       "example": {
         "text": "わたしは ほんをよみます。",
         "word": "よみます"
-      }
+      },
+      "art": "assets/art/read.png"
     },
     {
       "id": "JA-V2",
@@ -2258,7 +2334,8 @@
       "example": {
         "text": "わたしは ほんをよんだ。",
         "word": "よんだ"
-      }
+      },
+      "art": "assets/art/read.png"
     },
     {
       "id": "JA-V3",
@@ -2284,7 +2361,8 @@
       "example": {
         "text": "わたしは ほんをよむ。",
         "word": "よむ"
-      }
+      },
+      "art": "assets/art/read.png"
     },
     {
       "id": "JA-V4",
@@ -2311,7 +2389,8 @@
       "example": {
         "text": "わたしは がっこうにいきます。",
         "word": "いきます"
-      }
+      },
+      "art": "assets/art/go.png"
     },
     {
       "id": "JA-P1",
@@ -2341,7 +2420,8 @@
       "example": {
         "text": "わたし ほんを よみます。",
         "word": "わたし"
-      }
+      },
+      "art": "assets/art/i.png"
     },
     {
       "id": "JA-P2",
@@ -2371,7 +2451,8 @@
       "example": {
         "text": "かれ ほんを よみます。",
         "word": "かれ"
-      }
+      },
+      "art": "assets/art/he.png"
     },
     {
       "id": "JA-P3",
@@ -2401,7 +2482,8 @@
       "example": {
         "text": "わたしたち ほんを よみます。",
         "word": "わたしたち"
-      }
+      },
+      "art": "assets/art/we.png"
     },
     {
       "id": "JA-N1",
@@ -2431,7 +2513,8 @@
       "example": {
         "text": "これは ほん です。",
         "word": "ほん"
-      }
+      },
+      "art": "assets/art/book.png"
     },
     {
       "id": "JA-N2",
@@ -2461,7 +2544,8 @@
       "example": {
         "text": "これは いえ です。",
         "word": "いえ"
-      }
+      },
+      "art": "assets/art/house.png"
     },
     {
       "id": "JA-N3",
@@ -2491,7 +2575,8 @@
       "example": {
         "text": "これは くるま です。",
         "word": "くるま"
-      }
+      },
+      "art": "assets/art/car.png"
     },
     {
       "id": "JA-N4",
@@ -2521,7 +2606,8 @@
       "example": {
         "text": "これは はな です。",
         "word": "はな"
-      }
+      },
+      "art": "assets/art/flower.png"
     },
     {
       "id": "JA-D1",
@@ -2552,7 +2638,8 @@
       "example": {
         "text": "この ほん は おもしろい です。",
         "word": "この"
-      }
+      },
+      "art": "assets/art/this.png"
     },
     {
       "id": "JA-D2",
@@ -2583,7 +2670,8 @@
       "example": {
         "text": "とても 大きな です。",
         "word": "大きな"
-      }
+      },
+      "art": "assets/art/big.png"
     },
     {
       "id": "JA-C1",
@@ -2610,7 +2698,8 @@
       "example": {
         "text": "は ほんを よみます。",
         "word": "は"
-      }
+      },
+      "art": "assets/art/topic.png"
     },
     {
       "id": "JA-C2",
@@ -2637,7 +2726,8 @@
       "example": {
         "text": "を ほんを よみます。",
         "word": "を"
-      }
+      },
+      "art": "assets/art/object.png"
     },
     {
       "id": "ES-F1",
@@ -2664,7 +2754,8 @@
       "example": {
         "text": "«me gusta», dijo él.",
         "word": "me gusta"
-      }
+      },
+      "art": "assets/art/want.png"
     },
     {
       "id": "ES-F2",
@@ -2691,7 +2782,8 @@
       "example": {
         "text": "«he leído», dijo él.",
         "word": "he leído"
-      }
+      },
+      "art": "assets/art/have-read.png"
     },
     {
       "id": "FR-F1",
@@ -2718,7 +2810,8 @@
       "example": {
         "text": "«il y a», dit-il.",
         "word": "il y a"
-      }
+      },
+      "art": "assets/art/there-is.png"
     },
     {
       "id": "FR-F2",
@@ -2745,7 +2838,8 @@
       "example": {
         "text": "«j'ai lu», dit-il.",
         "word": "j'ai lu"
-      }
+      },
+      "art": "assets/art/have-read.png"
     },
     {
       "id": "IT-F1",
@@ -2772,7 +2866,8 @@
       "example": {
         "text": "«mi piace», disse lui.",
         "word": "mi piace"
-      }
+      },
+      "art": "assets/art/want.png"
     },
     {
       "id": "IT-F2",
@@ -2799,7 +2894,8 @@
       "example": {
         "text": "«ho letto», disse lui.",
         "word": "ho letto"
-      }
+      },
+      "art": "assets/art/have-read.png"
     },
     {
       "id": "DE-F1",
@@ -2827,7 +2923,8 @@
       "example": {
         "text": "«es gibt», sagte er.",
         "word": "es gibt"
-      }
+      },
+      "art": "assets/art/there-is.png"
     },
     {
       "id": "DE-F2",
@@ -2855,7 +2952,8 @@
       "example": {
         "text": "«ich möchte», sagte er.",
         "word": "ich möchte"
-      }
+      },
+      "art": "assets/art/want.png"
     },
     {
       "id": "EN-F1",
@@ -2882,7 +2980,8 @@
       "example": {
         "text": "«I would like», he said.",
         "word": "I would like"
-      }
+      },
+      "art": "assets/art/want.png"
     },
     {
       "id": "JA-F1",
@@ -2910,7 +3009,8 @@
       "example": {
         "text": "「おねがいします」と いいました。",
         "word": "おねがいします"
-      }
+      },
+      "art": "assets/art/please.png"
     },
     {
       "id": "ES-V5",
@@ -2936,7 +3036,8 @@
       "example": {
         "text": "Yo hablo español.",
         "word": "hablo"
-      }
+      },
+      "art": "assets/art/speak.png"
     },
     {
       "id": "ES-V6",
@@ -2962,7 +3063,8 @@
       "example": {
         "text": "Él habla español.",
         "word": "habla"
-      }
+      },
+      "art": "assets/art/speak.png"
     },
     {
       "id": "ES-V7",
@@ -2988,7 +3090,8 @@
       "example": {
         "text": "Yo como algo.",
         "word": "como"
-      }
+      },
+      "art": "assets/art/eat.png"
     },
     {
       "id": "ES-V8",
@@ -3014,7 +3117,8 @@
       "example": {
         "text": "Él come algo.",
         "word": "come"
-      }
+      },
+      "art": "assets/art/eat.png"
     },
     {
       "id": "ES-V9",
@@ -3040,7 +3144,8 @@
       "example": {
         "text": "Yo vivo aquí.",
         "word": "vivo"
-      }
+      },
+      "art": "assets/art/live.png"
     },
     {
       "id": "ES-V10",
@@ -3066,7 +3171,8 @@
       "example": {
         "text": "Él vive aquí.",
         "word": "vive"
-      }
+      },
+      "art": "assets/art/live.png"
     },
     {
       "id": "ES-V11",
@@ -3092,7 +3198,8 @@
       "example": {
         "text": "Yo veo el mar.",
         "word": "veo"
-      }
+      },
+      "art": "assets/art/see.png"
     },
     {
       "id": "ES-V12",
@@ -3118,7 +3225,8 @@
       "example": {
         "text": "Él ve el mar.",
         "word": "ve"
-      }
+      },
+      "art": "assets/art/see.png"
     },
     {
       "id": "FR-V5",
@@ -3144,7 +3252,8 @@
       "example": {
         "text": "Je parle français.",
         "word": "parle"
-      }
+      },
+      "art": "assets/art/speak.png"
     },
     {
       "id": "FR-V6",
@@ -3170,7 +3279,8 @@
       "example": {
         "text": "Il parle français.",
         "word": "parle"
-      }
+      },
+      "art": "assets/art/speak.png"
     },
     {
       "id": "FR-V7",
@@ -3196,7 +3306,8 @@
       "example": {
         "text": "Je mange quelque chose.",
         "word": "mange"
-      }
+      },
+      "art": "assets/art/eat.png"
     },
     {
       "id": "FR-V8",
@@ -3222,7 +3333,8 @@
       "example": {
         "text": "Il mange quelque chose.",
         "word": "mange"
-      }
+      },
+      "art": "assets/art/eat.png"
     },
     {
       "id": "FR-V9",
@@ -3248,7 +3360,8 @@
       "example": {
         "text": "Je vis ici.",
         "word": "vis"
-      }
+      },
+      "art": "assets/art/live.png"
     },
     {
       "id": "FR-V10",
@@ -3274,7 +3387,8 @@
       "example": {
         "text": "Il vit ici.",
         "word": "vit"
-      }
+      },
+      "art": "assets/art/live.png"
     },
     {
       "id": "FR-V11",
@@ -3300,7 +3414,8 @@
       "example": {
         "text": "Je vois la mer.",
         "word": "vois"
-      }
+      },
+      "art": "assets/art/see.png"
     },
     {
       "id": "FR-V12",
@@ -3326,7 +3441,8 @@
       "example": {
         "text": "Il voit la mer.",
         "word": "voit"
-      }
+      },
+      "art": "assets/art/see.png"
     },
     {
       "id": "IT-V5",
@@ -3352,7 +3468,8 @@
       "example": {
         "text": "Io parlo italiano.",
         "word": "parlo"
-      }
+      },
+      "art": "assets/art/speak.png"
     },
     {
       "id": "IT-V6",
@@ -3378,7 +3495,8 @@
       "example": {
         "text": "Lui parla italiano.",
         "word": "parla"
-      }
+      },
+      "art": "assets/art/speak.png"
     },
     {
       "id": "IT-V7",
@@ -3404,7 +3522,8 @@
       "example": {
         "text": "Io mangio qualcosa.",
         "word": "mangio"
-      }
+      },
+      "art": "assets/art/eat.png"
     },
     {
       "id": "IT-V8",
@@ -3430,7 +3549,8 @@
       "example": {
         "text": "Lui mangia qualcosa.",
         "word": "mangia"
-      }
+      },
+      "art": "assets/art/eat.png"
     },
     {
       "id": "IT-V9",
@@ -3456,7 +3576,8 @@
       "example": {
         "text": "Io vivo qui.",
         "word": "vivo"
-      }
+      },
+      "art": "assets/art/live.png"
     },
     {
       "id": "IT-V10",
@@ -3482,7 +3603,8 @@
       "example": {
         "text": "Lui vive qui.",
         "word": "vive"
-      }
+      },
+      "art": "assets/art/live.png"
     },
     {
       "id": "IT-V11",
@@ -3508,7 +3630,8 @@
       "example": {
         "text": "Io vedo il mare.",
         "word": "vedo"
-      }
+      },
+      "art": "assets/art/see.png"
     },
     {
       "id": "IT-V12",
@@ -3534,7 +3657,8 @@
       "example": {
         "text": "Lui vede il mare.",
         "word": "vede"
-      }
+      },
+      "art": "assets/art/see.png"
     },
     {
       "id": "DE-V5",
@@ -3560,7 +3684,8 @@
       "example": {
         "text": "Ich spreche Deutsch.",
         "word": "spreche"
-      }
+      },
+      "art": "assets/art/speak.png"
     },
     {
       "id": "DE-V6",
@@ -3586,7 +3711,8 @@
       "example": {
         "text": "Er spricht Deutsch.",
         "word": "spricht"
-      }
+      },
+      "art": "assets/art/speak.png"
     },
     {
       "id": "DE-V7",
@@ -3612,7 +3738,8 @@
       "example": {
         "text": "Ich esse etwas.",
         "word": "esse"
-      }
+      },
+      "art": "assets/art/eat.png"
     },
     {
       "id": "DE-V8",
@@ -3638,7 +3765,8 @@
       "example": {
         "text": "Er isst etwas.",
         "word": "isst"
-      }
+      },
+      "art": "assets/art/eat.png"
     },
     {
       "id": "DE-V9",
@@ -3664,7 +3792,8 @@
       "example": {
         "text": "Ich lebe hier.",
         "word": "lebe"
-      }
+      },
+      "art": "assets/art/live.png"
     },
     {
       "id": "DE-V10",
@@ -3690,7 +3819,8 @@
       "example": {
         "text": "Er lebt hier.",
         "word": "lebt"
-      }
+      },
+      "art": "assets/art/live.png"
     },
     {
       "id": "DE-V11",
@@ -3716,7 +3846,8 @@
       "example": {
         "text": "Ich sehe das Meer.",
         "word": "sehe"
-      }
+      },
+      "art": "assets/art/see.png"
     },
     {
       "id": "DE-V12",
@@ -3742,7 +3873,8 @@
       "example": {
         "text": "Er sieht das Meer.",
         "word": "sieht"
-      }
+      },
+      "art": "assets/art/see.png"
     },
     {
       "id": "EN-V5",
@@ -3768,7 +3900,8 @@
       "example": {
         "text": "I speak English.",
         "word": "speak"
-      }
+      },
+      "art": "assets/art/speak.png"
     },
     {
       "id": "EN-V6",
@@ -3794,7 +3927,8 @@
       "example": {
         "text": "He speaks English.",
         "word": "speaks"
-      }
+      },
+      "art": "assets/art/speak.png"
     },
     {
       "id": "EN-V7",
@@ -3820,7 +3954,8 @@
       "example": {
         "text": "I eat something.",
         "word": "eat"
-      }
+      },
+      "art": "assets/art/eat.png"
     },
     {
       "id": "EN-V8",
@@ -3846,7 +3981,8 @@
       "example": {
         "text": "He eats something.",
         "word": "eats"
-      }
+      },
+      "art": "assets/art/eat.png"
     },
     {
       "id": "EN-V9",
@@ -3872,7 +4008,8 @@
       "example": {
         "text": "I live here.",
         "word": "live"
-      }
+      },
+      "art": "assets/art/live.png"
     },
     {
       "id": "EN-V10",
@@ -3898,7 +4035,8 @@
       "example": {
         "text": "He lives here.",
         "word": "lives"
-      }
+      },
+      "art": "assets/art/live.png"
     },
     {
       "id": "EN-V11",
@@ -3924,7 +4062,8 @@
       "example": {
         "text": "I see the sea.",
         "word": "see"
-      }
+      },
+      "art": "assets/art/see.png"
     },
     {
       "id": "EN-V12",
@@ -3950,7 +4089,8 @@
       "example": {
         "text": "He sees the sea.",
         "word": "sees"
-      }
+      },
+      "art": "assets/art/see.png"
     },
     {
       "id": "JA-V5",
@@ -3977,7 +4117,8 @@
       "example": {
         "text": "わたしは にほんごをはなします。",
         "word": "はなします"
-      }
+      },
+      "art": "assets/art/speak.png"
     },
     {
       "id": "JA-V6",
@@ -4004,7 +4145,8 @@
       "example": {
         "text": "わたしは なにかをたべます。",
         "word": "たべます"
-      }
+      },
+      "art": "assets/art/eat.png"
     },
     {
       "id": "JA-V7",
@@ -4031,7 +4173,8 @@
       "example": {
         "text": "わたしは ここにすみます。",
         "word": "すみます"
-      }
+      },
+      "art": "assets/art/live.png"
     },
     {
       "id": "JA-V8",
@@ -4058,7 +4201,8 @@
       "example": {
         "text": "わたしは うみをみます。",
         "word": "みます"
-      }
+      },
+      "art": "assets/art/see.png"
     },
     {
       "id": "ZH-V1",
@@ -4084,7 +4228,8 @@
       "example": {
         "text": "我说中文。",
         "word": "说"
-      }
+      },
+      "art": "assets/art/speak.png"
     },
     {
       "id": "ZH-V2",
@@ -4110,7 +4255,8 @@
       "example": {
         "text": "我吃东西。",
         "word": "吃"
-      }
+      },
+      "art": "assets/art/eat.png"
     },
     {
       "id": "ZH-V3",
@@ -4136,7 +4282,8 @@
       "example": {
         "text": "我住这里。",
         "word": "住"
-      }
+      },
+      "art": "assets/art/live.png"
     },
     {
       "id": "ZH-V4",
@@ -4162,7 +4309,8 @@
       "example": {
         "text": "我看海。",
         "word": "看"
-      }
+      },
+      "art": "assets/art/see.png"
     },
     {
       "id": "ZH-P1",
@@ -4188,7 +4336,8 @@
       "example": {
         "text": "我看书。",
         "word": "我"
-      }
+      },
+      "art": "assets/art/i.png"
     },
     {
       "id": "ZH-P2",
@@ -4214,7 +4363,8 @@
       "example": {
         "text": "你看书。",
         "word": "你"
-      }
+      },
+      "art": "assets/art/you.png"
     },
     {
       "id": "ZH-P3",
@@ -4240,7 +4390,8 @@
       "example": {
         "text": "他看书。",
         "word": "他"
-      }
+      },
+      "art": "assets/art/he.png"
     },
     {
       "id": "ZH-N1",
@@ -4270,7 +4421,8 @@
       "example": {
         "text": "这是书。",
         "word": "书"
-      }
+      },
+      "art": "assets/art/book.png"
     },
     {
       "id": "ZH-N2",
@@ -4300,7 +4452,8 @@
       "example": {
         "text": "这是茶。",
         "word": "茶"
-      }
+      },
+      "art": "assets/art/tea.png"
     },
     {
       "id": "ZH-N3",
@@ -4330,7 +4483,8 @@
       "example": {
         "text": "这是电影。",
         "word": "电影"
-      }
+      },
+      "art": "assets/art/movie.png"
     },
     {
       "id": "ZH-N4",
@@ -4360,7 +4514,8 @@
       "example": {
         "text": "这是花。",
         "word": "花"
-      }
+      },
+      "art": "assets/art/flowers.png"
     },
     {
       "id": "ZH-D1",
@@ -4391,7 +4546,8 @@
       "example": {
         "text": "这个书很好看。",
         "word": "这个"
-      }
+      },
+      "art": "assets/art/this.png"
     },
     {
       "id": "ZH-D2",
@@ -4422,7 +4578,8 @@
       "example": {
         "text": "很大。",
         "word": "大"
-      }
+      },
+      "art": "assets/art/big.png"
     },
     {
       "id": "ZH-C1",
@@ -4449,7 +4606,8 @@
       "example": {
         "text": "我看书和写字。",
         "word": "和"
-      }
+      },
+      "art": "assets/art/and.png"
     },
     {
       "id": "ZH-C2",
@@ -4476,7 +4634,8 @@
       "example": {
         "text": "昨天我看了一本书。",
         "word": "昨天"
-      }
+      },
+      "art": "assets/art/yesterday.png"
     },
     {
       "id": "ZH-F1",
@@ -4503,7 +4662,8 @@
       "example": {
         "text": "「我喜欢」，他说。",
         "word": "我喜欢"
-      }
+      },
+      "art": "assets/art/want.png"
     },
     {
       "id": "ZH-F2",
@@ -4531,7 +4691,8 @@
       "example": {
         "text": "「请」，他说。",
         "word": "请"
-      }
+      },
+      "art": "assets/art/please.png"
     },
     {
       "id": "ES-N5",
@@ -4561,7 +4722,8 @@
       "example": {
         "text": "La agua está aquí.",
         "word": "agua"
-      }
+      },
+      "art": "assets/art/water.png"
     },
     {
       "id": "ES-N6",
@@ -4591,7 +4753,8 @@
       "example": {
         "text": "La música está aquí.",
         "word": "música"
-      }
+      },
+      "art": "assets/art/music.png"
     },
     {
       "id": "ES-C3",
@@ -4618,7 +4781,8 @@
       "example": {
         "text": "Quiero ir, pero no puedo.",
         "word": "pero"
-      }
+      },
+      "art": "assets/art/but.png"
     },
     {
       "id": "FR-N5",
@@ -4648,7 +4812,8 @@
       "example": {
         "text": "La eau est ici.",
         "word": "eau"
-      }
+      },
+      "art": "assets/art/water.png"
     },
     {
       "id": "FR-N6",
@@ -4678,7 +4843,8 @@
       "example": {
         "text": "La musique est ici.",
         "word": "musique"
-      }
+      },
+      "art": "assets/art/music.png"
     },
     {
       "id": "FR-C3",
@@ -4705,7 +4871,8 @@
       "example": {
         "text": "Je veux y aller, mais je ne peux pas.",
         "word": "mais"
-      }
+      },
+      "art": "assets/art/but.png"
     },
     {
       "id": "IT-N5",
@@ -4735,7 +4902,8 @@
       "example": {
         "text": "La acqua è qui.",
         "word": "acqua"
-      }
+      },
+      "art": "assets/art/water.png"
     },
     {
       "id": "IT-N6",
@@ -4765,7 +4933,8 @@
       "example": {
         "text": "La musica è qui.",
         "word": "musica"
-      }
+      },
+      "art": "assets/art/music.png"
     },
     {
       "id": "IT-C3",
@@ -4792,7 +4961,8 @@
       "example": {
         "text": "Voglio andare, ma non posso.",
         "word": "ma"
-      }
+      },
+      "art": "assets/art/but.png"
     },
     {
       "id": "DE-N5",
@@ -4822,7 +4992,8 @@
       "example": {
         "text": "Das Wasser ist hier.",
         "word": "Wasser"
-      }
+      },
+      "art": "assets/art/water.png"
     },
     {
       "id": "DE-N6",
@@ -4852,7 +5023,8 @@
       "example": {
         "text": "Die Musik ist hier.",
         "word": "Musik"
-      }
+      },
+      "art": "assets/art/music.png"
     },
     {
       "id": "DE-C3",
@@ -4879,7 +5051,8 @@
       "example": {
         "text": "Ich will gehen, aber ich kann nicht.",
         "word": "aber"
-      }
+      },
+      "art": "assets/art/but.png"
     },
     {
       "id": "EN-N5",
@@ -4909,7 +5082,8 @@
       "example": {
         "text": "The water is here.",
         "word": "water"
-      }
+      },
+      "art": "assets/art/water.png"
     },
     {
       "id": "EN-N6",
@@ -4939,7 +5113,8 @@
       "example": {
         "text": "The music is here.",
         "word": "music"
-      }
+      },
+      "art": "assets/art/music.png"
     },
     {
       "id": "EN-C3",
@@ -4966,7 +5141,8 @@
       "example": {
         "text": "I want to go, but I cannot.",
         "word": "but"
-      }
+      },
+      "art": "assets/art/but.png"
     },
     {
       "id": "JA-N5",
@@ -4992,7 +5168,8 @@
       "example": {
         "text": "これは みず です。",
         "word": "みず"
-      }
+      },
+      "art": "assets/art/water.png"
     },
     {
       "id": "JA-N6",
@@ -5018,7 +5195,8 @@
       "example": {
         "text": "これは おんがく です。",
         "word": "おんがく"
-      }
+      },
+      "art": "assets/art/music.png"
     },
     {
       "id": "JA-C3",
@@ -5045,7 +5223,8 @@
       "example": {
         "text": "いきます。でも いそがしいです。",
         "word": "でも"
-      }
+      },
+      "art": "assets/art/but.png"
     },
     {
       "id": "ZH-N5",
@@ -5071,7 +5250,8 @@
       "example": {
         "text": "这是水。",
         "word": "水"
-      }
+      },
+      "art": "assets/art/water.png"
     },
     {
       "id": "ZH-N6",
@@ -5097,7 +5277,8 @@
       "example": {
         "text": "这是音乐。",
         "word": "音乐"
-      }
+      },
+      "art": "assets/art/music.png"
     },
     {
       "id": "ZH-C3",
@@ -5124,7 +5305,8 @@
       "example": {
         "text": "我想去，但是不能去。",
         "word": "但是"
-      }
+      },
+      "art": "assets/art/but.png"
     },
     {
       "id": "ES-E1",
@@ -5152,7 +5334,8 @@
       "example": {
         "text": "«tengo hambre», dijo él.",
         "word": "tengo hambre"
-      }
+      },
+      "art": "assets/art/hungry.png"
     },
     {
       "id": "ES-E2",
@@ -5180,7 +5363,8 @@
       "example": {
         "text": "«hace frío», dijo él.",
         "word": "hace frío"
-      }
+      },
+      "art": "assets/art/cold.png"
     },
     {
       "id": "ES-E3",
@@ -5208,7 +5392,8 @@
       "example": {
         "text": "«buenos días», dijo él.",
         "word": "buenos días"
-      }
+      },
+      "art": "assets/art/morning.png"
     },
     {
       "id": "ES-E4",
@@ -5237,7 +5422,8 @@
       "example": {
         "text": "«por favor», dijo él.",
         "word": "por favor"
-      }
+      },
+      "art": "assets/art/please.png"
     },
     {
       "id": "FR-E1",
@@ -5265,7 +5451,8 @@
       "example": {
         "text": "«j'ai faim», dit-il.",
         "word": "j'ai faim"
-      }
+      },
+      "art": "assets/art/hungry.png"
     },
     {
       "id": "FR-E2",
@@ -5293,7 +5480,8 @@
       "example": {
         "text": "«il fait beau», dit-il.",
         "word": "il fait beau"
-      }
+      },
+      "art": "assets/art/weather.png"
     },
     {
       "id": "FR-E3",
@@ -5322,7 +5510,8 @@
       "example": {
         "text": "«s'il vous plaît», dit-il.",
         "word": "s'il vous plaît"
-      }
+      },
+      "art": "assets/art/please.png"
     },
     {
       "id": "FR-E4",
@@ -5351,7 +5540,8 @@
       "example": {
         "text": "«merci beaucoup», dit-il.",
         "word": "merci beaucoup"
-      }
+      },
+      "art": "assets/art/thanks.png"
     },
     {
       "id": "IT-E1",
@@ -5379,7 +5569,8 @@
       "example": {
         "text": "«ho fame», disse lui.",
         "word": "ho fame"
-      }
+      },
+      "art": "assets/art/hungry.png"
     },
     {
       "id": "IT-E2",
@@ -5407,7 +5598,8 @@
       "example": {
         "text": "«fa caldo», disse lui.",
         "word": "fa caldo"
-      }
+      },
+      "art": "assets/art/hot.png"
     },
     {
       "id": "IT-E3",
@@ -5435,7 +5627,8 @@
       "example": {
         "text": "«buona giornata», disse lui.",
         "word": "buona giornata"
-      }
+      },
+      "art": "assets/art/goodday.png"
     },
     {
       "id": "IT-E4",
@@ -5464,7 +5657,8 @@
       "example": {
         "text": "«grazie mille», disse lui.",
         "word": "grazie mille"
-      }
+      },
+      "art": "assets/art/thanks.png"
     },
     {
       "id": "DE-E1",
@@ -5493,7 +5687,8 @@
       "example": {
         "text": "«ich habe Hunger», sagte er.",
         "word": "ich habe Hunger"
-      }
+      },
+      "art": "assets/art/hungry.png"
     },
     {
       "id": "DE-E2",
@@ -5522,7 +5717,8 @@
       "example": {
         "text": "«es ist kalt», sagte er.",
         "word": "es ist kalt"
-      }
+      },
+      "art": "assets/art/cold.png"
     },
     {
       "id": "DE-E3",
@@ -5550,7 +5746,8 @@
       "example": {
         "text": "«guten Morgen», sagte er.",
         "word": "guten Morgen"
-      }
+      },
+      "art": "assets/art/morning.png"
     },
     {
       "id": "DE-E4",
@@ -5579,7 +5776,8 @@
       "example": {
         "text": "«vielen Dank», sagte er.",
         "word": "vielen Dank"
-      }
+      },
+      "art": "assets/art/thanks.png"
     },
     {
       "id": "EN-E1",
@@ -5607,7 +5805,8 @@
       "example": {
         "text": "«I'm hungry», he said.",
         "word": "I'm hungry"
-      }
+      },
+      "art": "assets/art/hungry.png"
     },
     {
       "id": "EN-E2",
@@ -5635,7 +5834,8 @@
       "example": {
         "text": "«it's raining», he said.",
         "word": "it's raining"
-      }
+      },
+      "art": "assets/art/rain.png"
     },
     {
       "id": "EN-E3",
@@ -5663,7 +5863,8 @@
       "example": {
         "text": "«good morning», he said.",
         "word": "good morning"
-      }
+      },
+      "art": "assets/art/morning.png"
     },
     {
       "id": "EN-E4",
@@ -5692,7 +5893,8 @@
       "example": {
         "text": "«thank you», he said.",
         "word": "thank you"
-      }
+      },
+      "art": "assets/art/thanks.png"
     },
     {
       "id": "JA-E1",
@@ -5720,7 +5922,8 @@
       "example": {
         "text": "「おなかがすいた」と いいました。",
         "word": "おなかがすいた"
-      }
+      },
+      "art": "assets/art/hungry.png"
     },
     {
       "id": "JA-E2",
@@ -5749,7 +5952,8 @@
       "example": {
         "text": "「さむいです」と いいました。",
         "word": "さむいです"
-      }
+      },
+      "art": "assets/art/cold.png"
     },
     {
       "id": "JA-E3",
@@ -5778,7 +5982,8 @@
       "example": {
         "text": "「おはようございます」と いいました。",
         "word": "おはようございます"
-      }
+      },
+      "art": "assets/art/morning.png"
     },
     {
       "id": "JA-E4",
@@ -5807,7 +6012,8 @@
       "example": {
         "text": "「ありがとうございます」と いいました。",
         "word": "ありがとうございます"
-      }
+      },
+      "art": "assets/art/thanks.png"
     },
     {
       "id": "ZH-E1",
@@ -5835,7 +6041,8 @@
       "example": {
         "text": "「我饿了」，他说。",
         "word": "我饿了"
-      }
+      },
+      "art": "assets/art/hungry.png"
     },
     {
       "id": "ZH-E2",
@@ -5863,7 +6070,8 @@
       "example": {
         "text": "「今天很冷」，他说。",
         "word": "今天很冷"
-      }
+      },
+      "art": "assets/art/cold.png"
     },
     {
       "id": "ZH-E3",
@@ -5891,7 +6099,8 @@
       "example": {
         "text": "「早上好」，他说。",
         "word": "早上好"
-      }
+      },
+      "art": "assets/art/morning.png"
     },
     {
       "id": "ZH-E4",
@@ -5920,7 +6129,8 @@
       "example": {
         "text": "「非常感谢」，他说。",
         "word": "非常感谢"
-      }
+      },
+      "art": "assets/art/thanks.png"
     },
     {
       "id": "EN-I1",
@@ -6502,7 +6712,8 @@
       "example": {
         "text": "Jeg læser en bog.",
         "word": "læser"
-      }
+      },
+      "art": "assets/art/read.png"
     },
     {
       "id": "DA-V2",
@@ -6528,7 +6739,8 @@
       "example": {
         "text": "Jeg skriver et brev.",
         "word": "skriver"
-      }
+      },
+      "art": "assets/art/write.png"
     },
     {
       "id": "DA-V3",
@@ -6554,7 +6766,8 @@
       "example": {
         "text": "Jeg taler dansk.",
         "word": "taler"
-      }
+      },
+      "art": "assets/art/speak.png"
     },
     {
       "id": "DA-V4",
@@ -6580,7 +6793,8 @@
       "example": {
         "text": "Jeg spiser noget.",
         "word": "spiser"
-      }
+      },
+      "art": "assets/art/eat.png"
     },
     {
       "id": "DA-V5",
@@ -6606,7 +6820,8 @@
       "example": {
         "text": "Jeg bor her.",
         "word": "bor"
-      }
+      },
+      "art": "assets/art/live.png"
     },
     {
       "id": "DA-V6",
@@ -6632,7 +6847,8 @@
       "example": {
         "text": "Jeg går hjem.",
         "word": "går"
-      }
+      },
+      "art": "assets/art/go.png"
     },
     {
       "id": "DA-V7",
@@ -6658,7 +6874,8 @@
       "example": {
         "text": "Jeg ser havet.",
         "word": "ser"
-      }
+      },
+      "art": "assets/art/see.png"
     },
     {
       "id": "DA-V8",
@@ -6684,7 +6901,8 @@
       "example": {
         "text": "Jeg køber en bog.",
         "word": "køber"
-      }
+      },
+      "art": "assets/art/buy.png"
     },
     {
       "id": "DA-N1",
@@ -6712,7 +6930,8 @@
       "example": {
         "text": "Den bog er her.",
         "word": "bog"
-      }
+      },
+      "art": "assets/art/book.png"
     },
     {
       "id": "DA-N2",
@@ -6740,7 +6959,8 @@
       "example": {
         "text": "Det hus er her.",
         "word": "hus"
-      }
+      },
+      "art": "assets/art/house.png"
     },
     {
       "id": "DA-N3",
@@ -6768,7 +6988,8 @@
       "example": {
         "text": "Den kat er her.",
         "word": "kat"
-      }
+      },
+      "art": "assets/art/cat.png"
     },
     {
       "id": "DA-N4",
@@ -6796,7 +7017,8 @@
       "example": {
         "text": "Den blomst er her.",
         "word": "blomst"
-      }
+      },
+      "art": "assets/art/flower.png"
     },
     {
       "id": "DA-N5",
@@ -6824,7 +7046,8 @@
       "example": {
         "text": "Det bord er her.",
         "word": "bord"
-      }
+      },
+      "art": "assets/art/table.png"
     },
     {
       "id": "DA-N6",
@@ -6852,7 +7075,8 @@
       "example": {
         "text": "Det vand er her.",
         "word": "vand"
-      }
+      },
+      "art": "assets/art/water.png"
     },
     {
       "id": "DA-N7",
@@ -6880,7 +7104,8 @@
       "example": {
         "text": "Den te er her.",
         "word": "te"
-      }
+      },
+      "art": "assets/art/tea.png"
     },
     {
       "id": "DA-N8",
@@ -6908,7 +7133,8 @@
       "example": {
         "text": "Den bil er her.",
         "word": "bil"
-      }
+      },
+      "art": "assets/art/car.png"
     },
     {
       "id": "DA-N9",
@@ -6936,7 +7162,8 @@
       "example": {
         "text": "Den hund er her.",
         "word": "hund"
-      }
+      },
+      "art": "assets/art/dog.png"
     },
     {
       "id": "DA-N10",
@@ -6964,7 +7191,8 @@
       "example": {
         "text": "Den kaffe er her.",
         "word": "kaffe"
-      }
+      },
+      "art": "assets/art/coffee.png"
     },
     {
       "id": "DA-P1",
@@ -6992,7 +7220,8 @@
       "example": {
         "text": "Jeg læser en bog.",
         "word": "jeg"
-      }
+      },
+      "art": "assets/art/i.png"
     },
     {
       "id": "DA-P2",
@@ -7020,7 +7249,8 @@
       "example": {
         "text": "Du læser en bog.",
         "word": "du"
-      }
+      },
+      "art": "assets/art/you.png"
     },
     {
       "id": "DA-P3",
@@ -7048,7 +7278,8 @@
       "example": {
         "text": "Han læser en bog.",
         "word": "han"
-      }
+      },
+      "art": "assets/art/he.png"
     },
     {
       "id": "DA-P4",
@@ -7076,7 +7307,8 @@
       "example": {
         "text": "Vi læser en bog.",
         "word": "vi"
-      }
+      },
+      "art": "assets/art/we.png"
     },
     {
       "id": "DA-P5",
@@ -7104,7 +7336,8 @@
       "example": {
         "text": "De læser en bog.",
         "word": "de"
-      }
+      },
+      "art": "assets/art/they.png"
     },
     {
       "id": "DA-D1",
@@ -7132,7 +7365,8 @@
       "example": {
         "text": "Den bog er god.",
         "word": "den"
-      }
+      },
+      "art": "assets/art/the.png"
     },
     {
       "id": "DA-D2",
@@ -7160,7 +7394,8 @@
       "example": {
         "text": "Det bog er god.",
         "word": "det"
-      }
+      },
+      "art": "assets/art/the.png"
     },
     {
       "id": "DA-D3",
@@ -7188,7 +7423,8 @@
       "example": {
         "text": "Han er meget stor.",
         "word": "stor"
-      }
+      },
+      "art": "assets/art/big.png"
     },
     {
       "id": "DA-D4",
@@ -7216,7 +7452,8 @@
       "example": {
         "text": "Han er meget lille.",
         "word": "lille"
-      }
+      },
+      "art": "assets/art/small.png"
     },
     {
       "id": "DA-D5",
@@ -7244,7 +7481,8 @@
       "example": {
         "text": "Han er meget smuk.",
         "word": "smuk"
-      }
+      },
+      "art": "assets/art/beautiful.png"
     },
     {
       "id": "DA-D6",
@@ -7272,7 +7510,8 @@
       "example": {
         "text": "Han er meget rød.",
         "word": "rød"
-      }
+      },
+      "art": "assets/art/red.png"
     },
     {
       "id": "DA-C1",
@@ -7297,7 +7536,8 @@
       "example": {
         "text": "Jeg læser og hun læser.",
         "word": "og"
-      }
+      },
+      "art": "assets/art/and.png"
     },
     {
       "id": "DA-C2",
@@ -7322,7 +7562,8 @@
       "example": {
         "text": "Jeg vil gå, men jeg kan ikke.",
         "word": "men"
-      }
+      },
+      "art": "assets/art/but.png"
     },
     {
       "id": "DA-C3",
@@ -7347,7 +7588,8 @@
       "example": {
         "text": "I går læste jeg en bog.",
         "word": "i går"
-      }
+      },
+      "art": "assets/art/yesterday.png"
     },
     {
       "id": "DA-E1",
@@ -7374,7 +7616,8 @@
       "example": {
         "text": "«jeg er sulten», sagde han.",
         "word": "jeg er sulten"
-      }
+      },
+      "art": "assets/art/hungry.png"
     },
     {
       "id": "DA-E2",
@@ -7401,7 +7644,8 @@
       "example": {
         "text": "«det er koldt», sagde han.",
         "word": "det er koldt"
-      }
+      },
+      "art": "assets/art/cold.png"
     },
     {
       "id": "DA-E3",
@@ -7428,7 +7672,8 @@
       "example": {
         "text": "«vejret er godt», sagde han.",
         "word": "vejret er godt"
-      }
+      },
+      "art": "assets/art/weather.png"
     },
     {
       "id": "DA-E4",
@@ -7454,7 +7699,8 @@
         "text": "«god morgen», sagde han.",
         "word": "god morgen"
       },
-      "floats": true
+      "floats": true,
+      "art": "assets/art/morning.png"
     },
     {
       "id": "DA-E5",
@@ -7480,7 +7726,8 @@
         "text": "«tak», sagde han.",
         "word": "tak"
       },
-      "floats": true
+      "floats": true,
+      "art": "assets/art/thanks.png"
     },
     {
       "id": "DA-E6",
@@ -7506,7 +7753,8 @@
         "text": "«mange tak», sagde han.",
         "word": "mange tak"
       },
-      "floats": true
+      "floats": true,
+      "art": "assets/art/thanks.png"
     },
     {
       "id": "DA-X1",
@@ -7531,7 +7779,8 @@
       "example": {
         "text": "«jeg kan lide det», sagde han.",
         "word": "jeg kan lide det"
-      }
+      },
+      "art": "assets/art/want.png"
     },
     {
       "id": "DA-X2",
@@ -7558,7 +7807,8 @@
       "example": {
         "text": "«der er», sagde han.",
         "word": "der er"
-      }
+      },
+      "art": "assets/art/there-is.png"
     },
     {
       "id": "DA-X3",
@@ -7585,7 +7835,8 @@
       "example": {
         "text": "«jeg vil gerne», sagde han.",
         "word": "jeg vil gerne"
-      }
+      },
+      "art": "assets/art/want.png"
     },
     {
       "id": "EN-PN1",
@@ -7609,7 +7860,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "full stop"
+      "say": "full stop",
+      "art": "assets/art/fullstop.png"
     },
     {
       "id": "EN-PN2",
@@ -7633,7 +7885,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "comma"
+      "say": "comma",
+      "art": "assets/art/comma.png"
     },
     {
       "id": "EN-PN3",
@@ -7657,7 +7910,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "kwi-stion mark"
+      "say": "kwi-stion mark",
+      "art": "assets/art/qmark.png"
     },
     {
       "id": "EN-PN4",
@@ -7681,7 +7935,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "ex-cla-MAY-shun mark"
+      "say": "ex-cla-MAY-shun mark",
+      "art": "assets/art/emark.png"
     },
     {
       "id": "ES-PN1",
@@ -7705,7 +7960,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "PUN-toh"
+      "say": "PUN-toh",
+      "art": "assets/art/fullstop.png"
     },
     {
       "id": "ES-PN2",
@@ -7729,7 +7985,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "KOH-mah"
+      "say": "KOH-mah",
+      "art": "assets/art/comma.png"
     },
     {
       "id": "ES-PN3",
@@ -7753,7 +8010,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "eel a-breh eel teh-roh-GAH-syon"
+      "say": "eel a-breh eel teh-roh-GAH-syon",
+      "art": "assets/art/qmark.png"
     },
     {
       "id": "ES-PN4",
@@ -7777,7 +8035,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "teh-roh-GAH-syon"
+      "say": "teh-roh-GAH-syon",
+      "art": "assets/art/qmark.png"
     },
     {
       "id": "ES-PN5",
@@ -7801,7 +8060,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "eel a-breh ah-dah-mah-syon"
+      "say": "eel a-breh ah-dah-mah-syon",
+      "art": "assets/art/emark.png"
     },
     {
       "id": "ES-PN6",
@@ -7825,7 +8085,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "ah-dah-mah-syon"
+      "say": "ah-dah-mah-syon",
+      "art": "assets/art/emark.png"
     },
     {
       "id": "FR-PN1",
@@ -7849,7 +8110,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "pwan"
+      "say": "pwan",
+      "art": "assets/art/fullstop.png"
     },
     {
       "id": "FR-PN2",
@@ -7873,7 +8135,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "koh-MAH"
+      "say": "koh-MAH",
+      "art": "assets/art/comma.png"
     },
     {
       "id": "FR-PN3",
@@ -7897,7 +8160,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "pwan d(euh) in-ter-oh-ga-SYON"
+      "say": "pwan d(euh) in-ter-oh-ga-SYON",
+      "art": "assets/art/qmark.png"
     },
     {
       "id": "FR-PN4",
@@ -7921,7 +8185,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "pwan d(euh) ex-kla-ma-SYON"
+      "say": "pwan d(euh) ex-kla-ma-SYON",
+      "art": "assets/art/emark.png"
     },
     {
       "id": "FR-PN5",
@@ -7945,7 +8210,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "gwee-met (oh-VRAN)"
+      "say": "gwee-met (oh-VRAN)",
+      "art": "assets/art/quotes.png"
     },
     {
       "id": "FR-PN6",
@@ -7969,7 +8235,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "gwee-met (fehr-MAN)"
+      "say": "gwee-met (fehr-MAN)",
+      "art": "assets/art/quotes.png"
     },
     {
       "id": "IT-PN1",
@@ -7993,7 +8260,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "POON-toh"
+      "say": "POON-toh",
+      "art": "assets/art/fullstop.png"
     },
     {
       "id": "IT-PN2",
@@ -8017,7 +8285,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "VíRR-go-la"
+      "say": "VíRR-go-la",
+      "art": "assets/art/comma.png"
     },
     {
       "id": "IT-PN3",
@@ -8041,7 +8310,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "POON-toh in-tair-roh-ga-TEE-voh"
+      "say": "POON-toh in-tair-roh-ga-TEE-voh",
+      "art": "assets/art/qmark.png"
     },
     {
       "id": "IT-PN4",
@@ -8065,7 +8335,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "POON-toh es-cla-ma-TEE-voh"
+      "say": "POON-toh es-cla-ma-TEE-voh",
+      "art": "assets/art/emark.png"
     },
     {
       "id": "DE-PN1",
@@ -8089,7 +8360,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "Punkt"
+      "say": "Punkt",
+      "art": "assets/art/fullstop.png"
     },
     {
       "id": "DE-PN2",
@@ -8113,7 +8385,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "KOH-mah"
+      "say": "KOH-mah",
+      "art": "assets/art/comma.png"
     },
     {
       "id": "DE-PN3",
@@ -8137,7 +8410,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "FRÁH-geh-tsee-khen"
+      "say": "FRÁH-geh-tsee-khen",
+      "art": "assets/art/qmark.png"
     },
     {
       "id": "DE-PN4",
@@ -8161,7 +8435,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "ows-ROO-fungs-tsee-khen"
+      "say": "ows-ROO-fungs-tsee-khen",
+      "art": "assets/art/emark.png"
     },
     {
       "id": "DA-PN1",
@@ -8185,7 +8460,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "PUNKT"
+      "say": "PUNKT",
+      "art": "assets/art/fullstop.png"
     },
     {
       "id": "DA-PN2",
@@ -8209,7 +8485,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "KOM-mah"
+      "say": "KOM-mah",
+      "art": "assets/art/comma.png"
     },
     {
       "id": "DA-PN3",
@@ -8233,7 +8510,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "SPØRGS-måls-tegn"
+      "say": "SPØRGS-måls-tegn",
+      "art": "assets/art/qmark.png"
     },
     {
       "id": "DA-PN4",
@@ -8257,7 +8535,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "oo-ROBS-tegn"
+      "say": "oo-ROBS-tegn",
+      "art": "assets/art/emark.png"
     },
     {
       "id": "ZH-PN1",
@@ -8281,7 +8560,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "jü-hao"
+      "say": "jü-hao",
+      "art": "assets/art/fullstop.png"
     },
     {
       "id": "ZH-PN2",
@@ -8305,7 +8585,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "dou-hao"
+      "say": "dou-hao",
+      "art": "assets/art/comma.png"
     },
     {
       "id": "ZH-PN3",
@@ -8329,7 +8610,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "wen-hao"
+      "say": "wen-hao",
+      "art": "assets/art/qmark.png"
     },
     {
       "id": "ZH-PN4",
@@ -8353,7 +8635,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "tan-hao"
+      "say": "tan-hao",
+      "art": "assets/art/emark.png"
     },
     {
       "id": "JA-PN1",
@@ -8377,7 +8660,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "maru"
+      "say": "maru",
+      "art": "assets/art/fullstop.png"
     },
     {
       "id": "JA-PN2",
@@ -8401,7 +8685,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "ten"
+      "say": "ten",
+      "art": "assets/art/comma.png"
     },
     {
       "id": "JA-PN3",
@@ -8425,7 +8710,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "kwee-mon-koo"
+      "say": "kwee-mon-koo",
+      "art": "assets/art/qmark.png"
     },
     {
       "id": "JA-PN4",
@@ -8449,7 +8735,8 @@
       "finite": false,
       "connectorType": "punct",
       "punctuation": true,
-      "say": "bi-ta-ree"
+      "say": "bi-ta-ree",
+      "art": "assets/art/emark.png"
     }
   ]
 }

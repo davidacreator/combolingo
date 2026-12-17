@@ -966,3 +966,21 @@ h1 em { font-weight: 500; }
 .library { order: 0; }
 .table-panel { order: 0; }
 .logpanel { order: 0; }
+
+/* ---------- the drawing that shows what a card means ---------- */
+.cardart {
+  width: 34px; height: 34px; flex: 0 0 34px;
+  object-fit: contain; border-radius: 8px;
+  background: rgba(255, 255, 255, .5);
+  padding: 1px;
+}
+[data-theme="dark"] .cardart { background: rgba(0, 0, 0, .25); }
+.wordline { align-items: center; }
+
+/* ---------- the drawing that shows what a card means ---------- */
+.artwrap { flex: 0 0 38%; min-height: 0; display: flex; align-items: center; justify-content: center; margin: 3px 0 1px; }
+.cardart { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
+.deckcard .artwrap { flex: 0 0 40%; }
+.bc .artwrap { flex: 0 0 40%; }
+.handcard .artwrap { flex: 0 0 34%; margin: 1px 0 0; }
+.handcard .artwrap { flex: 0 0 34%; margin: 1px 0 0; }

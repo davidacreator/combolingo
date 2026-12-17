@@ -251,6 +251,7 @@
           (c.img ? '<span class="langtag">PIC</span>' : '<span class="langtag">' + c.lang + '</span>') +
           '<span class="valuebadge">' + c.value + '</span>' +
         '</span>' +
+        (c.img || !c.art ? '' : '<span class="artwrap"><img class="cardart" src="' + esc(c.art) + '" alt="" loading="lazy"></span>') +
         cardFace(c) +
         (c.img ? '' : exHTML(c)) +
         '<span class="dc-foot"><span>' + esc(ComboLingo.groupLabel(c.group).split(' ')[0].toLowerCase()) + '</span>' +
@@ -336,7 +337,9 @@
         if (!hc) continue;
         fan += '<span class="handcard lang-' + hc.lang + ' cat-' + hc.group + '" title="' + esc(hc.img ? 'picture card · ' + hc.word
             : hc.word + (hc.say ? ' [' + hc.say + ']' : '') + (hc.gloss ? ' — ' + hc.gloss : '')) + '">' +
-          (hc.img ? '<img src="' + esc(hc.img) + '" alt="">' : '<b>' + esc(hc.word) + '</b>' +
+          (hc.img ? '<img src="' + esc(hc.img) + '" alt="">'
+            : (hc.art ? '<span class="artwrap"><img class="cardart" src="' + esc(hc.art) + '" alt="" loading="lazy"></span>' : '') +
+              '<b>' + esc(hc.word) + '</b>' +
             (hc.say ? '<span class="say">' + esc(hc.say) + '</span>' : '') +
             (hc.gloss && hc.gloss !== hc.word ? '<em>(' + esc(hc.gloss) + ')</em>' : '')) +
           '</span>';
@@ -366,6 +369,7 @@
         (c.img ? '<img class="bcimg" src="' + esc(c.img) + '" alt="" aria-hidden="true">'
           : '<span class="bcword' + (c.lang === 'JA' ? ' jp' : c.lang === 'ZH' ? ' cn' : '') + '">' + esc(c.word) + '</span>') +
         (c.img ? '' : '<span class="bclang">' + c.lang + '</span>') + '</div>' +
+        (c.img || !c.art ? '' : '<span class="artwrap"><img class="cardart" src="' + esc(c.art) + '" alt="" loading="lazy"></span>') +
         (c.say && !c.img ? '<div class="bcsay">' + esc(c.say) + '</div>' : '') +
         (c.img ? '' : '<div class="bcgloss">(' + esc(c.gloss) + ')</div>') +
         (c.img ? '' : exHTML(c)) +
