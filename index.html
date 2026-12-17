@@ -18,6 +18,11 @@
       <div>
         <h1>ComboLingo</h1>
       </div>
+      <!-- D W, 2026-12-17 (voice): "add this picture to the top row next to combo
+           lingo as a minimized image that can be opened up and seen on the page." -->
+      <button class="brief-thumb" id="briefThumb" type="button" title="Open the rules sheet" aria-label="Open the rules sheet">
+        <img src="assets/brief-thumb.jpg" alt="The ComboLingo rules sheet">
+      </button>
     </div>
     <div class="headtools">
       <a class="btn" href="scan/" title="Read a card with the camera and hear it">Companion</a>
@@ -29,6 +34,13 @@
       <div><strong id="factHand">7</strong><span>card hand</span></div>
     </div>
   </header>
+
+  <div class="brief-wrap" id="briefWrap" hidden role="dialog" aria-modal="true" aria-label="The ComboLingo rules sheet">
+    <div class="brief-card">
+      <header><b>The rules sheet</b><button class="brief-x" id="briefClose" type="button" aria-label="Close">×</button></header>
+      <img id="briefImg" src="assets/brief-sheet.jpg" alt="Handwritten notes: the Happy Star phrase, memory rounds and phrase rounds">
+    </div>
+  </div>
 
   <main class="workbench">
 

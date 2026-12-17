@@ -1089,3 +1089,17 @@
       $('decklist').innerHTML = '<p class="emptylist">The deck could not be loaded (' + esc(err.message) + '). Use “Load a deck” to open a JSON file.</p>';
     });
 })();
+
+/* D W, 2026-12-17 (voice): the rules sheet in the top row opens on the page. */
+(function () {
+  var thumb = document.getElementById('briefThumb');
+  var wrap = document.getElementById('briefWrap');
+  var shut = document.getElementById('briefClose');
+  if (!thumb || !wrap) return;
+  function open() { wrap.hidden = false; }
+  function close() { wrap.hidden = true; }
+  thumb.addEventListener('click', open);
+  if (shut) shut.addEventListener('click', close);
+  wrap.addEventListener('click', function (e) { if (e.target === wrap) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !wrap.hidden) close(); });
+})();

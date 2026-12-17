@@ -1304,3 +1304,22 @@ body.colourview .slot.filled .exen,
 body.colourview .deckcard .dc-foot { color: #14181b; opacity: .9; }
 /* a touch of leading so no glyph is clipped at the bottom of a line */
 .deckcard .cardtext .exline, .slot.filled .cardtext .exline { line-height: 1.4; }
+
+/* D W, 2026-12-17 (voice): the rules sheet, small in the top row beside the name
+   and openable at full size on the page */
+.brand { display: flex; align-items: center; gap: 10px; }
+.brief-thumb { padding: 0; border: 1px solid var(--line); background: var(--card); border-radius: 8px;
+  width: 58px; height: 44px; overflow: hidden; cursor: zoom-in; flex: none; }
+.brief-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; display: block; }
+.brief-thumb:hover { border-color: var(--accent); }
+.brief-wrap { position: fixed; inset: 0; z-index: 70; display: grid; place-items: center; padding: 16px;
+  background: rgba(10, 12, 14, .74); }
+.brief-wrap[hidden] { display: none; }
+.brief-card { background: var(--panel, #fff); border: 1px solid var(--line); border-radius: 12px; padding: 8px 10px 10px;
+  max-width: min(720px, 94vw); max-height: 92vh; display: flex; flex-direction: column; gap: 6px; }
+.brief-card header { display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.brief-card img { max-width: 100%; max-height: calc(92vh - 70px); object-fit: contain; border-radius: 6px; }
+.brief-x { border: 1px solid var(--line); background: transparent; color: var(--ink); border-radius: 7px;
+  width: 24px; height: 24px; font-size: 14px; line-height: 1; cursor: pointer; }
+.brief-x:hover { border-color: var(--accent); color: var(--accent); }
