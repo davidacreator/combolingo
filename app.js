@@ -287,6 +287,19 @@
      (D W, 2026-12-17: "the cards in the rows are the same design as the library") */
   var deckMode = 'cards';
   try { if (localStorage.getItem('combolingo.deckmode') === '52') deckMode = '52'; } catch (e) {}
+  /* D W, 2026-12-17 (voice): "add a view next to 52 deck called colour, and when
+     you click this colour view it shows the version of all the cards we just had
+     in the previous update" — the colour face: three quarters of the card in the
+     language's colour, the last quarter in the card's group colour. */
+  var colourMode = false;
+  try { if (localStorage.getItem('combolingo.colourmode') === 'on') colourMode = true; } catch (e) {}
+  function paintColourMode() {
+    document.body.classList.toggle('colourview', colourMode);
+    var b = $('colourModeBtn');
+    if (!b) return;
+    b.setAttribute('aria-pressed', colourMode ? 'true' : 'false');
+    b.textContent = colourMode ? 'Colour · on' : 'Colour';
+  }
   var SUITS = [['♠', 'spades'], ['♦', 'diamonds'], ['♥', 'hearts'], ['♣', 'clubs']];
   var RANKS = ['A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K'];
   function deckMark(c, flip) {
@@ -299,26 +312,36 @@
   }
 
   function cardInner(c) {
-    /* D W, 2026-12-17: "the word with its companion pronunciation is where the
-       image is right now, bring the image down, and have the remainder of the
-       text content there also at the bottom with the image" */
-    return '<span class="band l"></span>' +
-      '<span class="dc-top">' +
-        deckMark(c) +
-        (c.img ? '' : '<span class="langtag">' + flagHTML(c.lang) + c.lang + '</span>') +
-        '<span class="valuebadge">' + c.value + '</span>' +
-      '</span>' +
-      cardFace(c) +
-      '<span class="cardlow">' +
-        (c.img || !c.art ? '' : '<span class="artwrap"><img class="cardart" src="' + esc(c.art) + '" alt="" loading="lazy"></span>') +
-        '<span class="cardtext">' +
-          (c.img ? '' : exHTML(c)) +
-          '<span class="dc-foot"><span>' + esc(ComboLingo.groupLabel(c.group).split(' ')[0].toLowerCase()) + '</span></span>' +
+    /* D W, 2026-12-17 (voice): "make sure that the word is right in the middle
+       of the card and then you can put the English translation in brackets right
+       below it. You can put the pronunciation inverted commas word just next to
+       it on the right... the image and the example... and the bottom strip
+       colour and the word type at the very bottom of the card." */
+    var foot = '<span class="dc-foot"><span>' + esc(ComboLingo.groupLabel(c.group).split(' ')[0].toLowerCase()) + '</span></span>';
+    var top = '<span class="dc-top">' +
+      deckMark(c) +
+      (c.img ? '' : '<span class="langtag">' + flagHTML(c.lang) + c.lang + '</span>') +
+      '<span class="valuebadge">' + c.value + '</span>' +
+      '</span>';
+    if (c.img) {
+      return '<span class="band l"></span>' + top +
+        '<span class="wordline pic"><img class="cardimg" src="' + esc(c.img) + '" alt="" aria-hidden="true" loading="lazy"></span>' +
+        '<span class="wordgloss picgloss">(' + esc(c.gloss) + ')</span>' +
+        foot + stripHTML(c) + deckMark(c, true) + '<span class="band c"></span>';
+    }
+    return '<span class="band l"></span>' + top +
+      '<span class="wordblock">' +
+        '<span class="wordwrap">' +
+          '<b class="wordmain ' + (c.lang === 'JA' ? 'jp' : c.lang === 'ZH' ? 'cn' : '') + '">' + rubyHTML(c.word, c.sayMap) + '</b>' +
+          (c.say ? '<span class="wordsay">“' + esc(c.say) + '”</span>' : '') +
         '</span>' +
+        '<span class="wordgloss">(' + esc(c.gloss) + ')</span>' +
       '</span>' +
-      stripHTML(c) +
-      deckMark(c, true) +
-      '<span class="band c"></span>';
+      '<span class="cardlow">' +
+        (c.art ? '<span class="artwrap"><img class="cardart" src="' + esc(c.art) + '" alt="" loading="lazy"></span>' : '<span class="artwrap"></span>') +
+        '<span class="cardtext">' + exHTML(c) + '</span>' +
+      '</span>' +
+      foot + stripHTML(c) + deckMark(c, true) + '<span class="band c"></span>';
   }
 
   function renderRuleCodes() {
@@ -1000,6 +1023,13 @@
     render();
   });
   paintDeckModeBtn();
+  var colourModeBtn = $('colourModeBtn');
+  if (colourModeBtn) colourModeBtn.addEventListener('click', function () {
+    colourMode = !colourMode;
+    try { localStorage.setItem('combolingo.colourmode', colourMode ? 'on' : 'off'); } catch (e) {}
+    paintColourMode();
+  });
+  paintColourMode();
 
   var dealBtn = $('dealBtn');
   if (dealBtn) dealBtn.addEventListener('click', function () {

@@ -789,7 +789,8 @@ h1 em { font-weight: 500; }
   padding: 7px 7px 6px;
   border-radius: 9px;
   border: 1px solid rgba(0, 0, 0, .12);
-  overflow: hidden;
+  /* D W, 2026-12-17: a card grows rather than cutting its example off */
+  overflow: visible;
   margin: 0;
 }
 .deckcard .dc-top { display: flex; align-items: center; justify-content: space-between; gap: 4px; }
@@ -1220,3 +1221,86 @@ ruby rt { font: 500 8px/1.1 var(--mono); color: var(--muted); letter-spacing: 0;
 .cardlow .artwrap .cardart { width: auto; height: auto; max-width: 100%; max-height: 46px; object-fit: contain; border-radius: 0; padding: 0; background: transparent; }
 .slot.filled .cardlow .artwrap { height: 40px; max-height: 40px; }
 .slot.filled .cardlow .artwrap .cardart { max-height: 40px; }
+
+/* D W, 2026-12-17 (voice): "the word is right in the middle of the card, the
+   English translation in brackets right below it, the pronunciation in inverted
+   commas just next to it on the right... the image and the example underneath,
+   and the bottom strip colour and the word type at the very bottom." */
+.deckcard .wordblock { flex: 1 1 auto; display: flex; flex-direction: column; align-items: center;
+  justify-content: center; text-align: center; gap: 3px; min-height: 0; padding: 2px 0; }
+.deckcard .wordwrap { display: flex; align-items: baseline; justify-content: center;
+  gap: 7px; flex-wrap: wrap; max-width: 100%; }
+.deckcard .wordwrap .wordmain { font-family: var(--display); font-weight: 600; font-size: 23px;
+  line-height: 1.08; white-space: normal; overflow: visible; text-overflow: clip; color: var(--ink); }
+.deckcard .wordwrap .wordsay { font: 500 10px/1.2 var(--mono); opacity: .72; white-space: nowrap; }
+.deckcard .wordgloss { font-size: 11px; line-height: 1.2; color: var(--muted);
+  white-space: normal; overflow: visible; text-overflow: clip; }
+.deckcard .wordgloss.picgloss { text-align: center; margin: 3px 0 2px; }
+
+/* the example is shown whole: no clamping, no ellipsis, however long the phrase */
+.deckcard .cardlow { align-items: flex-start; }
+.deckcard .cardtext .exline,
+.deckcard .cardtext .exsay,
+.deckcard .cardtext .exen,
+.slot.filled .cardtext .exline,
+.slot.filled .cardtext .exsay,
+.slot.filled .cardtext .exen {
+  white-space: normal; overflow: visible; text-overflow: clip;
+  display: block; -webkit-line-clamp: none; -webkit-box-orient: initial;
+  max-width: 100%; word-break: normal; overflow-wrap: anywhere;
+}
+
+/* the smaller hand rows keep the same shape, a size down */
+.slot.filled .wordwrap .wordmain { font-size: 13px; }
+.slot.filled .wordwrap .wordsay { font-size: 7.5px; }
+.slot.filled .wordgloss { font-size: 8.5px; }
+.slot.filled .wordblock { gap: 1px; padding: 0; }
+
+/* D W, 2026-12-17: the Colour view — the card face as it was before the white
+   cards: three quarters the language's colour, the foot the group's. */
+body.colourview .deckcard,
+body.colourview .slot.filled,
+body.colourview .bc {
+  background: linear-gradient(180deg,
+    var(--lt, var(--tint, var(--card))) 0 75%,
+    var(--bt, var(--tint, var(--card))) 75% 100%);
+}
+body.colourview .deckcard.lang-PIC,
+body.colourview .slot.filled.lang-PIC,
+body.colourview .bc.lang-PIC { background: var(--tint, var(--card)); }
+body.colourview .deckcard .langtag,
+body.colourview .slot.filled .langtag { background: rgba(255, 255, 255, .6); border-color: rgba(0, 0, 0, .18); }
+body.colourview .deckcard .wordwrap .wordmain,
+body.colourview .slot.filled .wordwrap .wordmain,
+body.colourview .deckcard .wordgloss,
+body.colourview .slot.filled .wordgloss { color: #14181b; }
+body.colourview .deckcard .cardart { color: inherit; }
+
+/* the foot block: the drawing, then the whole example under it, both inside the
+   card's width so nothing is cut off (D W, 2026-12-17) */
+.deckcard .cardlow { flex-direction: column; align-items: center; gap: 3px; width: 100%; margin-top: 6px; }
+.deckcard .cardlow .artwrap { flex: 0 0 auto; width: auto; height: 42px; max-height: 42px; }
+.deckcard .cardlow .cardart { max-height: 42px; }
+.deckcard .cardlow .cardtext { width: 100%; flex: 0 0 auto; text-align: left; }
+.slot.filled .cardlow .artwrap { height: 34px; max-height: 34px; }
+.slot.filled .cardlow .cardart { max-height: 34px; }
+.deckcard .dc-foot { margin-top: 4px; }
+
+/* the library fan: a card takes its poker shape as a minimum and grows to hold
+   the whole example (D W, 2026-12-17: "make sure that the full phrase is there") */
+.decklist .deckcard { aspect-ratio: auto; min-height: 262px; height: auto; }
+.slot.filled.deckcard { aspect-ratio: auto; height: auto; }
+
+/* hand cards take the same shape as the library and grow with their example */
+.rowslots .slot.filled { aspect-ratio: auto; min-height: 262px; height: auto; overflow: visible; }
+@media (max-width: 620px) { .rowslots .slot.filled { min-height: 200px; } }
+/* and the text keeps its contrast on the colour face */
+body.colourview .deckcard .exline,
+body.colourview .deckcard .exsay,
+body.colourview .deckcard .exen,
+body.colourview .slot.filled .exline,
+body.colourview .slot.filled .exsay,
+body.colourview .slot.filled .exen,
+body.colourview .deckcard .dc-foot { color: #14181b; opacity: .9; }
+/* a touch of leading so no glyph is clipped at the bottom of a line */
+.deckcard .cardtext .exline, .slot.filled .cardtext .exline { line-height: 1.4; }
