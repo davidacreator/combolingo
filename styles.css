@@ -1191,3 +1191,31 @@ ruby rt { font: 500 8px/1.1 var(--mono); color: var(--muted); letter-spacing: 0;
 .excard i { font: 500 9px/1.1 var(--body); font-style: normal; color: var(--muted); }
 .exscore { font: 700 11px/1 var(--mono); color: var(--muted); margin-left: 4px; }
 .exnone { font: 500 11px/1.2 var(--body); color: var(--muted); }
+
+/* D W, 2026-12-17: the language tick list in the Library's filter row */
+.langpick { position: relative; }
+.langpick-btn { min-width: 150px; text-align: left; }
+.langmenu { position: absolute; z-index: 30; top: 100%; left: 0; margin-top: 4px; min-width: 200px; max-height: 260px; overflow: auto;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 8px 20px rgba(0, 0, 0, .14); padding: 6px; }
+.langopt { display: flex; align-items: center; gap: 8px; padding: 5px 6px; border-radius: 6px; cursor: pointer;
+  font: 500 12px/1.2 var(--body); color: var(--ink); }
+.langopt:hover { background: var(--accent-soft); }
+.langopt input { accent-color: var(--accent); }
+
+/* D W, 2026-12-17: word and sound lead the card; the drawing drops to the bottom with the rest of the text */
+.cardlow { display: flex; align-items: flex-start; gap: 6px; min-height: 0; margin-top: 4px; }
+.cardlow .artwrap { flex: 0 0 34%; max-height: 54px; margin: 0; }
+.cardlow .cardtext { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.cardlow .cardtext .exline { font-size: 9.5px; }
+.cardlow .cardtext .exsay, .cardlow .cardtext .exen { font-size: 8.5px; }
+.cardlow .dc-foot { justify-content: flex-end; }
+.deckcard .wordline, .slot.filled .wordline { margin-top: 8px; }
+.deckcard .wordline b, .slot.filled .wordline b { font-size: 21px; line-height: 1.05; }
+.deckcard .wordline .gloss, .slot.filled .wordline .gloss { font-size: 12px; }
+.deckcard .wordline .say, .slot.filled .wordline .say { font-size: 10px; }
+
+/* the drawing sits in a small fixed box at the bottom left, never over the text */
+.cardlow .artwrap { flex: 0 0 34%; height: 46px; max-height: 46px; overflow: hidden; align-items: center; justify-content: center; }
+.cardlow .artwrap .cardart { width: auto; height: auto; max-width: 100%; max-height: 46px; object-fit: contain; border-radius: 0; padding: 0; background: transparent; }
+.slot.filled .cardlow .artwrap { height: 40px; max-height: 40px; }
+.slot.filled .cardlow .artwrap .cardart { max-height: 40px; }

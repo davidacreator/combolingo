@@ -35,6 +35,7 @@
   var roundTotal = 0;
   var longest = 0;
   var langFilter = 'ALL';
+  var LANG_ON = {};          /* D W, 2026-12-17: the languages in play; the whole game uses only these */
   var groupFilter = 'all';
   var query = '';
   var lastStamp = '';
@@ -166,26 +167,83 @@
     return deck.cards.filter(function (c) { return hand.indexOf(c.id) !== -1; });
   }
 
-  /* one dropdown holds every filter D W might want; the chip row is gone */
-  function buildLangChips() {
-    var sel = $('langfilter');
-    if (!sel) return;
-    var counts = {};
-    var pool = scopeCards();
-    pool.forEach(function (c) { counts[c.lang] = (counts[c.lang] || 0) + 1; });
-    var langs = Object.keys(counts).sort();
-    var html = '<option value="ALL">All languages (' + pool.length + ')</option>';
-    langs.forEach(function (l) {
-      html += '<option value="' + l + '"' + (langFilter === l ? ' selected' : '') + '>' +
-        (LANG_NAMES[l] || l) + ' (' + counts[l] + ')</option>';
+  /* D W, 2026-12-17: "within the drop-down menu, select and deselect the
+     languages that will be included in the library for the game being played" —
+     a tick list of languages; unticking one removes its cards everywhere */
+  function langList() {
+    var seen = {};
+    deck.cards.forEach(function (c) { if (c.lang !== 'PIC') seen[c.lang] = 1; });
+    return Object.keys(seen).sort();
+  }
+  function initLangOn() {
+    var list = langList();
+    var any = false;
+    list.forEach(function (l) { if (LANG_ON[l]) any = true; });
+    if (!any) list.forEach(function (l) { LANG_ON[l] = true; });
+  }
+  function langOnCount() {
+    var n = 0, total = 0;
+    langList().forEach(function (l) { total++; if (LANG_ON[l]) n++; });
+    return { on: n, total: total };
+  }
+  function applyLangSelection() {
+    if (!game) return;
+    /* cards of a language that is now off leave the hands, the table and the pack */
+    game.parked = game.parked || [];
+    SEATS.forEach(function (s2, i) {
+      var h = game.hands[i];
+      for (var k = h.length - 1; k >= 0; k--) {
+        var c = byId[h[k]];
+        if (c && c.lang !== 'PIC' && !LANG_ON[c.lang]) { game.parked.push(h[k]); h.splice(k, 1); }
+      }
     });
-    sel.innerHTML = html;
-    sel.value = langFilter;
-    sel.onchange = function () {
-      langFilter = sel.value;
-      buildLangChips();
-      renderDeck();
-    };
+    for (var b = build.length - 1; b >= 0; b--) {
+      var cb = byId[build[b]];
+      if (cb && cb.lang !== 'PIC' && !LANG_ON[cb.lang]) { game.parked.push(build[b]); build.splice(b, 1); }
+    }
+    var keep = [];
+    game.pool.forEach(function (id) { var c2 = byId[id]; if (c2 && (c2.lang === 'PIC' || LANG_ON[c2.lang])) keep.push(id); else game.parked.push(id); });
+    game.pool = keep;
+    for (var j = game.parked.length - 1; j >= 0; j--) {
+      var cp = byId[game.parked[j]];
+      if (cp && (cp.lang === 'PIC' || LANG_ON[cp.lang])) game.pool.push(game.parked.splice(j, 1)[0]);
+    }
+    game.pool = shuffle(game.pool);
+    SEATS.forEach(function (s2, i) {
+      var h = game.hands[i];
+      while (h.length < HAND && game.pool.length) h.push(game.pool.shift());
+    });
+  }
+  function buildLangChips() {
+    var host = $('langfilter');
+    if (!host) return;
+    initLangOn();
+    var list = langList();
+    var counts = {};
+    scopeCards().forEach(function (c) { counts[c.lang] = (counts[c.lang] || 0) + 1; });
+    var c = langOnCount();
+    var label = c.on === c.total ? 'All languages' : c.on === 0 ? 'No languages' : list.filter(function (l) { return LANG_ON[l]; }).map(function (l) { return l; }).join(' · ');
+    host.innerHTML = '<button type="button" class="btn small langpick-btn" id="langpickBtn" aria-expanded="false">' + esc(label) + ' ▾</button>' +
+      '<div class="langmenu" id="langmenu" hidden>' +
+      list.map(function (l) {
+        return '<label class="langopt"><input type="checkbox" data-lang="' + l + '"' + (LANG_ON[l] ? ' checked' : '') + '>' +
+          '<span>' + (LANG_NAMES[l] || l) + ' (' + (counts[l] || 0) + ')</span></label>';
+      }).join('') + '</div>';
+    var btn = $('langpickBtn'), menu = $('langmenu');
+    if (btn && menu) {
+      btn.onclick = function () {
+        var open = menu.hidden;
+        menu.hidden = !open;
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      };
+      Array.prototype.forEach.call(menu.querySelectorAll('input[data-lang]'), function (box) {
+        box.onchange = function () {
+          LANG_ON[box.getAttribute('data-lang')] = box.checked;
+          applyLangSelection();
+          render();
+        };
+      });
+    }
   }
 
   function buildGroupFilter() {
@@ -241,16 +299,23 @@
   }
 
   function cardInner(c) {
+    /* D W, 2026-12-17: "the word with its companion pronunciation is where the
+       image is right now, bring the image down, and have the remainder of the
+       text content there also at the bottom with the image" */
     return '<span class="band l"></span>' +
       '<span class="dc-top">' +
         deckMark(c) +
         (c.img ? '' : '<span class="langtag">' + flagHTML(c.lang) + c.lang + '</span>') +
         '<span class="valuebadge">' + c.value + '</span>' +
       '</span>' +
-      (c.img || !c.art ? '' : '<span class="artwrap"><img class="cardart" src="' + esc(c.art) + '" alt="" loading="lazy"></span>') +
       cardFace(c) +
-      (c.img ? '' : exHTML(c)) +
-      '<span class="dc-foot"><span>' + esc(ComboLingo.groupLabel(c.group).split(' ')[0].toLowerCase()) + '</span></span>' +
+      '<span class="cardlow">' +
+        (c.img || !c.art ? '' : '<span class="artwrap"><img class="cardart" src="' + esc(c.art) + '" alt="" loading="lazy"></span>') +
+        '<span class="cardtext">' +
+          (c.img ? '' : exHTML(c)) +
+          '<span class="dc-foot"><span>' + esc(ComboLingo.groupLabel(c.group).split(' ')[0].toLowerCase()) + '</span></span>' +
+        '</span>' +
+      '</span>' +
       stripHTML(c) +
       deckMark(c, true) +
       '<span class="band c"></span>';
@@ -280,7 +345,7 @@
     return deck.cards.slice().sort(function (a, b) {
       return (pos[a.id] == null ? 0 : pos[a.id]) - (pos[b.id] == null ? 0 : pos[b.id]);
     }).filter(function (c) {
-      if (langFilter !== 'ALL' && c.lang !== langFilter) return false;
+      if (c.lang !== 'PIC' && !LANG_ON[c.lang]) return false;
       if (groupFilter !== 'all' && c.group !== groupFilter) return false;
       if (q) {
         var hay = (c.word + ' ' + c.gloss + ' ' + c.lang + ' ' + c.conj).toLowerCase();
@@ -310,9 +375,7 @@
     $('decklist').innerHTML = html;
     $('emptylist').hidden = list.length > 0;
     Array.prototype.forEach.call($('decklist').querySelectorAll('.deckcard'), function (b) {
-      b.addEventListener('click', function () {
-        addCard(b.getAttribute('data-id'));
-      });
+      /* a card is moved by dragging it only — a click never takes it away (D W, 2026-12-17) */
       b.addEventListener('dragstart', function (e) {
         if (!game || game.hands[game.active].indexOf(b.getAttribute('data-id')) === -1) { e.preventDefault(); return; }
         dragId = b.getAttribute('data-id');
@@ -366,7 +429,7 @@
       ? 'Round ' + roundNo + ' is complete'
       : who + ' to play · ' + build.length + ' of ' + HAND + ' placed';
     $('paneltitle').textContent = 'Library';
-    $('handhint').textContent = deck ? deck.cards.length + ' cards' : '';
+    $('handhint').textContent = deck ? deck.cards.filter(function (c) { return c.lang === 'PIC' || LANG_ON[c.lang]; }).length + ' cards in play' : '';
 
     $('undoBtn').disabled = !build.length;
     $('clearBtn').disabled = !build.length;
@@ -472,9 +535,9 @@
       render();
     });
     Array.prototype.forEach.call(host.querySelectorAll('.slot.filled'), function (el) {
-      el.addEventListener('click', function () {
-        addCard(el.getAttribute('data-id'));
-      });
+      /* D W, 2026-12-17: "when you click a card it disappears. Please remove that
+         feature... when you click and drag it over another it swaps places with
+         another card from that row specifically" */
       el.addEventListener('dragstart', function (e) {
         dragId = el.getAttribute('data-id');
         dragFrom = parseInt(el.getAttribute('data-slot'), 10);
@@ -498,10 +561,11 @@
         var to = dropEl ? parseInt(dropEl.getAttribute('data-slot'), 10) : NaN;
         if (isNaN(to)) to = game.hands[row].length;
         var hand = game.hands[row];
-        var from = hand.indexOf(dragId);
-        if (from === -1 || from === to) { dragFrom = null; return; }
-        hand.splice(from, 1);
-        hand.splice(Math.min(to, hand.length), 0, dragId);
+        var from = dragFrom;
+        if (from < 0 || from >= hand.length || isNaN(to) || to < 0 || to >= hand.length || from === to) { dragFrom = null; return; }
+        var tmp = hand[from];
+        hand[from] = hand[to];
+        hand[to] = tmp;
         dragFrom = null;
         render();
       });
@@ -874,7 +938,8 @@
   function startRound() {
     if (!deck) return;
     if (!roundNo) roundNo = 1;
-    var pool = shuffle(deck.cards.map(function (c) { return c.id; }));
+    initLangOn();
+    var pool = shuffle(deck.cards.filter(function (c) { return c.lang === 'PIC' || LANG_ON[c.lang]; }).map(function (c) { return c.id; }));
     var hands = [[], [], [], []];
     for (var i = 0; i < TURNS_PER_ROUND * HAND; i++) hands[i % TURNS_PER_ROUND].push(pool.shift());
     /* every seat needs at least one card that can carry a clause */
