@@ -1166,3 +1166,28 @@ ruby rt { font: 500 8px/1.1 var(--mono); color: var(--muted); letter-spacing: 0;
 .deckcard, .bc, .slot.filled { background: #fff; }
 .deckcard .dc-top .pcmark { margin-left: 0; margin-right: auto; }
 .pcmark.flip { transform: rotate(180deg); align-self: flex-end; margin: 4px 0 2px auto; }
+
+/* D W, 2026-12-17: the English gloss follows its word on the same line */
+.deckcard .wordline, .slot.filled .wordline { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 4px; }
+.wordline .gloss { font-size: 11px; color: var(--muted); }
+.exlead { font-style: normal; font-weight: 700; font-size: 10px; letter-spacing: .02em; color: var(--muted); }
+.exen { font-style: normal; }
+
+/* the English of an example sits right after its sentence, in brackets, on the same line */
+.exsay, .exen { display: inline; margin-left: 4px; }
+.slot.filled .exsay, .slot.filled .exen { display: inline; }
+
+/* D W, 2026-12-17: the Example row above the four hands, and the phrase it finds */
+.example-row { margin-bottom: 10px; }
+.example-row .exwrap { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 6px 8px; }
+.example-row select { font: 500 11px/1.2 var(--body); padding: 5px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); }
+.exresult { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.excard { display: inline-flex; flex-direction: column; align-items: center; gap: 2px; padding: 4px 8px 3px;
+  border: 1px solid var(--line); border-radius: 7px; background: #fff; min-width: 64px; }
+.excard .band { height: 3px; width: 100%; border-radius: 2px; }
+.excard .band.l { background: var(--langc); }
+.excard .band.c { background: var(--cat); }
+.excard b { font: 600 13px/1.1 var(--display); color: #111; }
+.excard i { font: 500 9px/1.1 var(--body); font-style: normal; color: var(--muted); }
+.exscore { font: 700 11px/1 var(--mono); color: var(--muted); margin-left: 4px; }
+.exnone { font: 500 11px/1.2 var(--body); color: var(--muted); }

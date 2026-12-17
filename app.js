@@ -10,7 +10,8 @@
     { key: 'n', cls: 'seat-n', name: 'Player 3', dir: 'north' },
     { key: 'e', cls: 'seat-e', name: 'Player 4', dir: 'east' }
   ];
-  var FLAGS = { ES: 'es', FR: 'fr', IT: 'it', DE: 'de', EN: 'gb', JA: 'jp', ZH: 'cn', DA: 'dk' };
+  /* D W, 2026-12-17: the English flag is split diagonally — the Union Jack with the Stars and Stripes */
+  var FLAGS = { ES: 'es', FR: 'fr', IT: 'it', DE: 'de', EN: 'en', JA: 'jp', ZH: 'cn', DA: 'dk' };
   function flagHTML(l) {
     var f = FLAGS[l];
     return f ? '<img class="flag" src="assets/flags/' + f + '.png" alt="" width="18" height="12"> ' : '';
@@ -101,8 +102,9 @@
     var body = k < 0 ? esc(t)
       : esc(t.slice(0, k)) + '<mark class="exword">' + esc(t.substr(k, w.length)) + '</mark>' + esc(t.slice(k + w.length));
     var say = ex.say ? '<span class="exsay">“' + esc(ex.say) + '”</span>' : '';
-    var enx = ex.en ? '<span class="exen">“' + esc(ex.en) + '”</span>' : '';
-    return '<span class="exline">“' + body + '”</span>' + say + enx;
+    /* the English of the sentence sits in brackets right after it */
+    var enx = ex.en ? '<span class="exen">(' + esc(ex.en) + ')</span>' : '';
+    return '<span class="exline"><em class="exlead">Example:</em> “' + body + '”</span>' + say + enx;
   }
 
   function cssLang(l) { return 'lang-' + l; }
@@ -215,9 +217,12 @@
     if (c.img) {
       return '<span class="wordline pic"><img class="cardimg" src="' + esc(c.img) + '" alt="" aria-hidden="true" loading="lazy"></span>';
     }
+    /* D W, 2026-12-17: "put the English bracketed translation of every word or
+       phrase immediately after it" — ford (table), then the sound of the word */
     return '<span class="wordline"><b class="' + (c.lang === 'JA' ? 'jp' : c.lang === 'ZH' ? 'cn' : '') + '">' + rubyHTML(c.word, c.sayMap) + '</b>' +
+      '<span class="gloss">(' + esc(c.gloss) + ')</span>' +
       (c.say ? '<span class="say">“' + esc(c.say) + '”</span>' : '') +
-      '<span class="gloss">(' + esc(c.gloss) + ')</span></span>';
+      '</span>';
   }
 
   /* one card, drawn once: the Library and the hand show exactly the same face
@@ -371,10 +376,64 @@
   /* Four rows of seven slots, one row per player — D W's board (2026-12-17).
      A card the player has placed in the sentence shows as a free slot; the
      rest of the row is their hand, in the order they dragged it into. */
+  var exampleOut = null;   /* { row, score, cards } from the last Generate */
+
+  /* D W, 2026-12-17: "create a fifth row... call this Example and when you
+     click Generate it generates an example of a phrase, or at least the best
+     scoring phrase, from that row... from either 1, 2, 3 or 4 you get to choose" */
+  function bestExample(row) {
+    if (!game || !byId || !deck) return null;
+    var hand = (game.hands[row] || []).map(function (id) { return byId[id]; })
+      .filter(function (c) { return c && build.indexOf(c.id) === -1; });
+    var limit = Math.min(deck.handLimit || 7, hand.length);
+    var minCards = deck.minCards || 3;
+    if (hand.length < minCards) return null;
+    var used = hand.map(function () { return false; });
+    var cur = [], best = null;
+    var opts = { minCards: minCards, handLimit: deck.handLimit || 7 };
+    function check() {
+      var r = ComboLingo.evaluate(cur.slice(), opts);
+      if (r.legal && (!best || r.score > best.score || (r.score === best.score && cur.length < best.cards.length))) {
+        best = { score: r.score, cards: cur.slice(), result: r };
+      }
+    }
+    (function rec() {
+      if (cur.length >= minCards) check();
+      if (cur.length >= limit) return;
+      for (var i = 0; i < hand.length; i++) {
+        if (used[i]) continue;
+        used[i] = true; cur.push(hand[i]);
+        rec();
+        cur.pop(); used[i] = false;
+      }
+    })();
+    return best;
+  }
+
+  function exampleHTML() {
+    var sel = '<select id="exRowSel" aria-label="Which row to draw the example from">' +
+      SEATS.map(function (s2, i) {
+        return '<option value="' + i + '"' + (exampleOut && exampleOut.row === i ? ' selected' : '') + '>' + esc(s2.name) + '</option>';
+      }).join('') + '</select>';
+    var out = '';
+    if (exampleOut && exampleOut.cards && exampleOut.cards.length) {
+      out = '<div class="exresult">' + exampleOut.cards.map(function (c) {
+        return '<span class="excard lang-' + c.lang + ' cat-' + c.group + '"><span class="band l"></span><b>' + esc(c.word) + '</b><i>(' + esc(c.gloss) + ')</i><span class="band c"></span></span>';
+      }).join('') + '<span class="exscore">' + exampleOut.score + ' points</span></div>';
+    } else if (exampleOut && exampleOut.none) {
+      out = '<div class="exresult"><span class="exnone">That row has no legal phrase yet.</span></div>';
+    }
+    return '<div class="row example-row" id="exampleRow" data-row="ex">' +
+      '<div class="rowlab"><span class="rowname">Example</span></div>' +
+      '<div class="exwrap">' + sel +
+        '<button class="btn" id="exGo" type="button">Generate</button>' + out +
+      '</div></div>';
+  }
+
   function renderSeats() {
     var host = $('rows');
     if (!host) return;
-    host.innerHTML = SEATS.map(function (s, i) {
+    host.innerHTML = exampleHTML() + SEATS.map(function (s, i) {
       var hand = game ? game.hands[i] : [];
       var active = !!game && !game.done && game.active === i;
       var slots = '';
@@ -400,6 +459,18 @@
   function bindRowEvents() {
     var host = $('rows');
     if (!host) return;
+    var exGo = $('exGo'), exSel = $('exRowSel');
+    if (exGo) exGo.addEventListener('click', function () {
+      var row = exSel ? parseInt(exSel.value, 10) : 0;
+      var best = bestExample(row);
+      exampleOut = best ? { row: row, score: best.score, cards: best.cards } : { row: row, none: true };
+      render();
+    });
+    if (exSel) exSel.addEventListener('change', function () {
+      if (!exampleOut) return;
+      exampleOut = null;
+      render();
+    });
     Array.prototype.forEach.call(host.querySelectorAll('.slot.filled'), function (el) {
       el.addEventListener('click', function () {
         addCard(el.getAttribute('data-id'));
