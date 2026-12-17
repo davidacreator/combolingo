@@ -385,6 +385,7 @@ h1 em { font-style: normal; font-weight: 400; color: var(--muted); }
 .wordline b.cn, .bcword.cn { font-family: var(--zh); }
 
 .headtools { display: flex; align-items: flex-end; }
+.headtools .btn { text-decoration: none; color: inherit; display: inline-flex; align-items: center; }
 .themebtn { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 5px 12px; font-size: 10px; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; }
 .themebtn:hover { border-color: var(--ink); }
 

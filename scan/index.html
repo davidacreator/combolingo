@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4f2ee">
+<title>ComboLingo Companion</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="topbar">
+  <a class="brand" href="../">ComboLingo</a>
+  <span class="brandsub">Companion</span>
+  <button id="menuBtn" class="ghost" aria-label="Cards">All cards</button>
+</header>
+
+<main>
+  <section id="home">
+    <h1>Hold your phone over a card</h1>
+    <p class="lede">The camera reads the card and says the word out loud in its own language and accent.</p>
+    <button id="startBtn" class="primary">Start camera</button>
+    <button id="photoBtn" class="ghost wide">Or use a photo of a card</button>
+    <label class="sr-only" for="photoInput">Photo of a card</label>
+    <input id="photoInput" type="file" accept="image/*">
+    <p id="voiceNote" class="note"></p>
+
+    <article id="homeResult" hidden>
+      <div class="meta"><span id="hFlag"></span><span id="hLang"></span></div>
+      <div class="wordline"><strong id="hWord"></strong><span id="hSay"></span></div>
+      <p id="hGloss"></p>
+      <p id="hExample"></p>
+      <button id="hAgain" class="primary small">Say it again</button>
+    </article>
+
+    <h2>Try it without a card</h2>
+    <div id="samples" class="samples"></div>
+
+    <h2>On your home screen</h2>
+    <p class="note">iPhone: Share, then Add to Home Screen. Android: menu, then Install app or Add to Home screen. It opens straight into the camera from there.</p>
+  </section>
+
+  <section id="camera" hidden>
+    <video id="video" playsinline muted autoplay></video>
+    <div id="guide" aria-hidden="true">
+      <span class="c tl"></span><span class="c tr"></span><span class="c bl"></span><span class="c br"></span>
+      <div id="hint">Point at one card</div>
+    </div>
+    <button id="stopBtn" class="ghost onvideo">Stop camera</button>
+
+    <article id="sheet" class="empty">
+      <div class="meta"><span id="flag"></span><span id="lang"></span><span id="conf"></span></div>
+      <div class="wordline">
+        <strong id="word">—</strong>
+        <span id="say"></span>
+      </div>
+      <p id="gloss"></p>
+      <p id="example"></p>
+      <div class="row">
+        <button id="againBtn" class="primary small" disabled>Say it again</button>
+        <button id="wrongBtn" class="ghost small" disabled>Another card</button>
+      </div>
+    </article>
+  </section>
+</main>
+
+<dialog id="picker">
+  <div class="pickhead">
+    <input id="pickInput" type="search" placeholder="Search a word in any language" autocomplete="off">
+    <button id="pickClose" class="ghost small">Close</button>
+  </div>
+  <ul id="pickList"></ul>
+</dialog>
+
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js"></script>
+<script src="match.js?v=6"></script>
+<script src="app.js?v=10"></script>
+</body>
+</html>
