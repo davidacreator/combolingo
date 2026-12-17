@@ -1055,3 +1055,7 @@ h1 em { font-weight: 500; }
 .langchip { border-color: var(--line); }
 .langdot { opacity: .6; }
 .catkey i { opacity: .6; }
+
+/* one dropdown for the language filter */
+#langfilter { min-width: 168px; }
+.filterrow select, .filterrow input { max-width: 100%; }

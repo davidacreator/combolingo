@@ -145,24 +145,26 @@
     return deck.cards.filter(function (c) { return hand.indexOf(c.id) !== -1; });
   }
 
+  /* one dropdown holds every filter D W might want; the chip row is gone */
   function buildLangChips() {
+    var sel = $('langfilter');
+    if (!sel) return;
     var counts = {};
     var pool = scopeCards();
     pool.forEach(function (c) { counts[c.lang] = (counts[c.lang] || 0) + 1; });
-    var langs = Object.keys(counts);
-    var html = '<button class="langchip" data-lang="ALL" aria-pressed="' + (langFilter === 'ALL') + '">All <small>' + pool.length + '</small></button>';
+    var langs = Object.keys(counts).sort();
+    var html = '<option value="ALL">All languages (' + pool.length + ')</option>';
     langs.forEach(function (l) {
-      html += '<button class="langchip lang-' + l + '" data-lang="' + l + '" aria-pressed="' + (langFilter === l) + '"><i class="langdot"></i>' + l +
-        ' <small>' + counts[l] + '</small></button>';
+      html += '<option value="' + l + '"' + (langFilter === l ? ' selected' : '') + '>' +
+        (LANG_NAMES[l] || l) + ' (' + counts[l] + ')</option>';
     });
-    $('langchips').innerHTML = html;
-    Array.prototype.forEach.call($('langchips').querySelectorAll('.langchip'), function (b) {
-      b.addEventListener('click', function () {
-        langFilter = b.getAttribute('data-lang');
-        buildLangChips();
-        renderDeck();
-      });
-    });
+    sel.innerHTML = html;
+    sel.value = langFilter;
+    sel.onchange = function () {
+      langFilter = sel.value;
+      buildLangChips();
+      renderDeck();
+    };
   }
 
   function buildGroupFilter() {
