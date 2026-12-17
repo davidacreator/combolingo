@@ -784,26 +784,9 @@
     reader.readAsText(f);
   });
 
-  /* ---------------- dark mode ---------------- */
-  (function theme() {
-    var btn = $('themeBtn');
-    var saved = null;
-    try { saved = localStorage.getItem('cl.theme'); } catch (e) {}
-    function apply(dark) {
-      document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
-      if (btn) {
-        btn.textContent = dark ? 'Light' : 'Dark';
-        btn.setAttribute('aria-pressed', String(dark));
-        btn.title = dark ? 'Switch to light mode' : 'Switch to dark mode';
-      }
-    }
-    apply(saved === 'dark');
-    if (btn) btn.addEventListener('click', function () {
-      var dark = document.documentElement.getAttribute('data-theme') !== 'dark';
-      apply(dark);
-      try { localStorage.setItem('cl.theme', dark ? 'dark' : 'light'); } catch (e) {}
-    });
-  })();
+  /* dark mode is gone by D W's call (2026-12-17); the page always reads light */
+  document.documentElement.setAttribute('data-theme', 'light');
+  try { localStorage.removeItem('cl.theme'); } catch (e) {}
 
   /* a small QA hook: read the table state without the closure */
   window.CL_STATE = function () {

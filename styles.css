@@ -984,3 +984,74 @@ h1 em { font-weight: 500; }
 .bc .artwrap { flex: 0 0 40%; }
 .handcard .artwrap { flex: 0 0 34%; margin: 1px 0 0; }
 .handcard .artwrap { flex: 0 0 34%; margin: 1px 0 0; }
+
+/* ============================================================
+   neutral skin, calmer card faces (D W, 2026-12-17: "more neutral
+   tone with less colours", "content is overlapped or cut off")
+   ============================================================ */
+:root {
+  --ground: #f4f2ee;
+  --panel: #fdfdfb;
+  --card: #ffffff;
+  --ink: #2a2724;
+  --muted: #7a746d;
+  --line: #e2ded6;
+  --line-soft: #eeeae3;
+  --accent: #8a6a4f;
+  --accent-soft: #f0e9e0;
+  --legal: #4a6d5c;
+  --legal-soft: #e6ece8;
+}
+[data-theme="dark"] {
+  --ground: #1d1b19;
+  --panel: #24211e;
+  --card: #282522;
+  --ink: #efeae3;
+  --muted: #a9a29a;
+  --line: #3b3733;
+  --line-soft: #332f2b;
+}
+
+/* A card is paper with one calm band at the foot for its group and a thin
+   language thread at the top. Nothing coloured ever sits under the text. */
+.deckcard, .bc, .handcard {
+  position: relative;
+  background: var(--card);
+  background-image: none;
+  overflow: hidden;
+  padding-bottom: 20px;
+  border-color: var(--line);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, .04);
+}
+.deckcard::before, .bc::before, .handcard::before {
+  content: ''; position: absolute; left: 0; right: 0; top: 0; height: 3px;
+  background: var(--langc, var(--line)); opacity: .55;
+}
+.deckcard::after, .bc::after, .handcard::after {
+  content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 9px;
+  background: var(--cat, var(--line)); opacity: .38;
+}
+.deckcard.lang-PIC::before, .bc.lang-PIC::before, .handcard.lang-PIC::before { opacity: .3; }
+
+/* text never runs into the band */
+.deckcard .dc-foot, .handcard .dc-foot { margin-bottom: 0; padding-bottom: 2px; }
+.deckcard .exline { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* the small hand cards carry the word, its sound and the meaning only */
+.handcard .exline { display: none; }
+.handcard { padding-bottom: 14px; }
+.handcard::after { height: 6px; }
+
+/* a touch more air inside every card, and the drawing a little smaller */
+.deckcard { padding: 8px 8px 6px; }
+.deckcard .artwrap { flex: 0 0 34%; }
+.bc { padding: 12px 12px 8px 12px; }
+.bc .artwrap { flex: 0 0 34%; }
+.bc .exline { font-size: 11px; }
+
+/* quieter chips and tags so the palette reads neutral */
+.langtag { background: #f6f4f0; border-color: var(--line); color: var(--muted); }
+[data-theme="dark"] .langtag { background: #322e2a; }
+.langchip { border-color: var(--line); }
+.langdot { opacity: .6; }
+.catkey i { opacity: .6; }
