@@ -1089,3 +1089,9 @@ h1 em { font-weight: 500; }
   box-shadow: 0 0 0 1px rgba(0,0,0,.12); display: inline-block; }
 .bclang .flag, .slotlang .flag { width: 15px; height: 10px; }
 .slotlang { display: inline-flex; align-items: center; gap: 3px; font: 500 7.5px/1 var(--mono); color: var(--muted); }
+
+/* ---------- a Library card can be dragged into a hand row ---------- */
+.deckcard[draggable="true"] { cursor: grab; }
+.deckcard[draggable="true"]:active { cursor: grabbing; }
+.slot.empty { transition: background .12s ease; }
+.rowslots.dragover .slot.empty, .slot.empty:hover { background: var(--accent-soft); }

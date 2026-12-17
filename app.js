@@ -252,7 +252,7 @@
     var html = list.map(function (c) {
       var used = build.indexOf(c.id) !== -1;
       var owned = !hand || hand.indexOf(c.id) !== -1;
-      return '<button class="deckcard lang-' + c.lang + ' cat-' + c.group + (used ? ' used' : '') + (owned ? '' : ' dim') + '" data-id="' + c.id + '"' + (used ? ' aria-disabled="true"' : '') +
+      return '<button class="deckcard lang-' + c.lang + ' cat-' + c.group + (used ? ' used' : '') + (owned ? '' : ' dim') + '" draggable="true" data-id="' + c.id + '"' + (used ? ' aria-disabled="true"' : '') +
         ' title="' + (c.img ? 'Picture card · value ' + c.value
           : esc(c.word + ' — ' + c.gloss + ' · ' + LANG_NAMES[c.lang] + ' · value ' + c.value + ' · ' + ComboLingo.groupLabel(c.group))) + '">' +
         '<span class="dc-top">' +
@@ -272,6 +272,12 @@
     Array.prototype.forEach.call($('decklist').querySelectorAll('.deckcard'), function (b) {
       b.addEventListener('click', function () {
         addCard(b.getAttribute('data-id'));
+      });
+      b.addEventListener('dragstart', function (e) {
+        if (!game || game.hands[game.active].indexOf(b.getAttribute('data-id')) === -1) { e.preventDefault(); return; }
+        dragId = b.getAttribute('data-id');
+        dragFrom = null;
+        if (e.dataTransfer) { e.dataTransfer.effectAllowed = 'move'; try { e.dataTransfer.setData('text/plain', dragId); } catch (err) {} }
       });
     });
   }
@@ -319,12 +325,8 @@
     $('tablehint').textContent = game && game.done
       ? 'Round ' + roundNo + ' is complete'
       : who + ' to play · ' + build.length + ' of ' + HAND + ' placed';
-    $('paneltitle').textContent = game && !game.done ? 'Hand — ' + who : 'Hand';
-    $('handhint').textContent = game
-      ? (game.done
-        ? 'round over · deal the next one'
-        : game.hands[game.active].length + ' of ' + HAND + ' cards')
-      : '';
+    $('paneltitle').textContent = 'Library';
+    $('handhint').textContent = deck ? deck.cards.length + ' cards' : '';
 
     $('undoBtn').disabled = !build.length;
     $('clearBtn').disabled = !build.length;
@@ -382,7 +384,14 @@
       rowEl.addEventListener('dragover', function (e) { e.preventDefault(); });
       rowEl.addEventListener('drop', function (e) {
         e.preventDefault();
-        if (!game || row !== game.active || dragFrom == null) return;
+        if (!game || row !== game.active) return;
+        if (dragFrom == null) {
+          /* a card dragged in from the Library */
+          var libId = dragId;
+          dragId = null;
+          if (libId) addCard(libId);
+          return;
+        }
         var to = parseInt(e.target.getAttribute('data-slot'), 10);
         if (isNaN(to)) to = game.hands[row].length;
         var hand = game.hands[row];
@@ -398,6 +407,7 @@
 
   function renderBuild() {
     var strip = $('buildstrip');
+    if (!strip) return;
     if (!build.length) {
       strip.innerHTML = '<div class="buildempty" id="buildempty"><p>Place cards here in the order they are spoken.</p>' +
         '<p class="sub">A sentence of three or more cards, or the same word in two languages for translation points.</p></div>';
@@ -513,7 +523,8 @@
     // highlight clashing cells
     var clashIds = {};
     if (!empty && !r.legal && r.primary) (r.primary.cardIds || []).forEach(function (id) { clashIds[id] = 1; });
-    Array.prototype.forEach.call($('buildstrip').querySelectorAll('.bc'), function (el) {
+    var bstrip = $('buildstrip');
+    if (bstrip) Array.prototype.forEach.call(bstrip.querySelectorAll('.bc'), function (el) {
       var id = el.getAttribute('data-id');
       var bad = clashIds[id];
       el.classList.toggle('clash', !!bad);
@@ -620,8 +631,10 @@
   }
 
   function renderStats() {
+    /* the round panel is gone; the guard keeps the stats call safe */
     var total = game ? game.scores.reduce(function (a, b) { return a + b; }, 0) : 0;
-    $('roundTotal').textContent = total;
+    if ($('roundTotal')) $('roundTotal').textContent = total;
+    if (!$('turnCount')) return;
     $('turnCount').textContent = Math.min(attempts.length, TURNS_PER_ROUND);
     $('longestRun').textContent = bestTurn;
     $('roundno').textContent = roundNo || 1;
@@ -649,6 +662,7 @@
 
   function renderLog() {
     var log = $('log');
+    if (!log) return;
     if (!attempts.length) {
       log.innerHTML = '<p class="empty" id="logempty">No turns yet. Each player places three or more cards from their hand and ends the turn.</p>';
       return;
@@ -810,7 +824,8 @@
     SEATS.forEach(function (s2, i) { topUpHand(i); });
     render();
   });
-  $('newroundBtn').addEventListener('click', newRound);
+  var newRoundBtn = $('newroundBtn');
+  if (newRoundBtn) newRoundBtn.addEventListener('click', newRound);
   var browseBtn = $('browseBtn');
   if (browseBtn) browseBtn.addEventListener('click', function () {
     showAllCards = !showAllCards;

@@ -36,9 +36,9 @@
   <main class="workbench">
 
     <!-- ============ HAND ============ -->
-    <section class="panel library" aria-label="The active player's hand">
+    <section class="panel library" aria-label="Library">
       <div class="panel-head">
-        <h2 id="paneltitle">Hand</h2>
+        <h2 id="paneltitle">Library</h2>
         <span class="hint" id="handhint">7 of 7 cards</span>
       </div>
 
@@ -61,27 +61,19 @@
     </section>
 
     <!-- ============ BOARD ============ -->
-    <section class="panel table-panel" aria-label="The board">
+    <section class="panel table-panel" aria-label="Hand">
       <div class="panel-head">
-        <h2>The sentence</h2>
+        <h2>Hand</h2>
         <span class="hint" id="tablehint">Player 1 to play · 0 of 7 placed</span>
-      </div>
-
-      <div class="sentence">
-        <div class="buildstrip" id="buildstrip">
-          <div class="buildempty" id="buildempty">
-            <p>Click a card in your row to place it here — three or more, in one sentence frame.</p>
-          </div>
-        </div>
       </div>
 
       <div class="rows" id="rows"></div>
 
       <div class="table-actions">
-        <button class="btn" id="undoBtn" type="button" disabled>Undo last</button>
-        <button class="btn" id="clearBtn" type="button" disabled>Clear table</button>
-        <button class="btn" id="dealBtn" type="button">Deal missing cards</button>
-        <button class="btn primary" id="endturnBtn" type="button" disabled>End turn</button>
+        <button class="btn" id="undoBtn" type="button" disabled>Undo Last</button>
+        <button class="btn" id="clearBtn" type="button" disabled>Clear Table</button>
+        <button class="btn" id="dealBtn" type="button">Deal Missing Cards</button>
+        <button class="btn primary" id="endturnBtn" type="button" disabled>End Turn</button>
       </div>
 
       <div class="verdict" id="verdict" aria-live="polite">
@@ -104,38 +96,13 @@
       </div>
     </section>
 
-    <!-- ============ ROUND ============ -->
-    <section class="panel logpanel" aria-label="Round">
+    <!-- ============ RULES ============ -->
+    <section class="panel rules-panel" aria-label="Rules">
       <div class="panel-head">
-        <h2>Round <span id="roundno">1</span></h2>
-        <button class="quiet" id="newroundBtn" type="button">Deal next round</button>
+        <h2>Rules</h2>
       </div>
-
-      <div class="roundgrid">
-        <div class="roundcol">
-        <div class="roundstats">
-          <div class="bigstat"><span id="roundTotal">0</span><small>round points</small></div>
-          <div class="sidefacts">
-            <div><span id="turnCount">0</span><small>of 4 turns</small></div>
-            <div><span id="longestRun">0</span><small>best turn</small></div>
-          </div>
-        </div>
-
-        <p class="roundnote" id="roundnote" hidden></p>
-        <div class="turnpips" id="turnpips" aria-hidden="true"></div>
-
-      
-        </div>
-        <div class="roundcol">
-  <h3 class="loghead">Attempts</h3>
-        <div class="log" id="log">
-          <p class="empty" id="logempty">No turns yet. Each player places three or more cards, or a translation pair, and ends the turn.</p>
-        </div>
-
-      
-        </div>
-        <div class="roundcol legends">
-  <details class="legend">
+      <div class="legends">
+<details class="legend">
           <summary>How the five rules are read</summary>
           <ol>
             <li><b>One finite verb per clause.</b> A clause is split at a joining connector. A verb is a verb card, a phrase or a picture that carries one.</li>
@@ -191,9 +158,9 @@
           <summary>Rule codes</summary>
           <dl id="rulecodes"></dl>
         </details>
-        </div>
       </div>
     </section>
+
   </main>
 
   <footer class="foot">
