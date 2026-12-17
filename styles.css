@@ -1161,3 +1161,8 @@ ruby rt { font: 500 8px/1.1 var(--mono); color: var(--muted); letter-spacing: 0;
 .deckcard { position: relative; }
 #dealBtn, #deckModeBtn { padding: 4px 10px; font-size: 11px; }
 #deckModeBtn[aria-pressed="true"] { background: var(--ink); color: var(--panel); border-color: var(--ink); }
+
+/* D W, 2026-12-17: every card is white, only the language and type strips carry colour */
+.deckcard, .bc, .slot.filled { background: #fff; }
+.deckcard .dc-top .pcmark { margin-left: 0; margin-right: auto; }
+.pcmark.flip { transform: rotate(180deg); align-self: flex-end; margin: 4px 0 2px auto; }

@@ -226,26 +226,28 @@
   try { if (localStorage.getItem('combolingo.deckmode') === '52') deckMode = '52'; } catch (e) {}
   var SUITS = [['♠', 'spades'], ['♦', 'diamonds'], ['♥', 'hearts'], ['♣', 'clubs']];
   var RANKS = ['A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K'];
-  function deckMark(c) {
+  function deckMark(c, flip) {
     if (deckMode !== '52') return '';
     var i = c.deckIndex || 0;
     var suit = SUITS[Math.floor(i / 13) % 4];
     var rank = RANKS[i % 13];
-    return '<span class="pcmark ' + suit[1] + '" aria-label="' + rank + ' of ' + suit[1] + '">' + rank + suit[0] + '</span>';
+    return '<span class="pcmark ' + suit[1] + (flip ? ' flip' : '') + '"' +
+      (flip ? ' aria-hidden="true"' : ' aria-label="' + rank + ' of ' + suit[1] + '"') + '>' + rank + suit[0] + '</span>';
   }
 
   function cardInner(c) {
     return '<span class="band l"></span>' +
       '<span class="dc-top">' +
+        deckMark(c) +
         (c.img ? '' : '<span class="langtag">' + flagHTML(c.lang) + c.lang + '</span>') +
         '<span class="valuebadge">' + c.value + '</span>' +
-        deckMark(c) +
       '</span>' +
       (c.img || !c.art ? '' : '<span class="artwrap"><img class="cardart" src="' + esc(c.art) + '" alt="" loading="lazy"></span>') +
       cardFace(c) +
       (c.img ? '' : exHTML(c)) +
       '<span class="dc-foot"><span>' + esc(ComboLingo.groupLabel(c.group).split(' ')[0].toLowerCase()) + '</span></span>' +
       stripHTML(c) +
+      deckMark(c, true) +
       '<span class="band c"></span>';
   }
 
