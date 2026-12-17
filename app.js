@@ -108,6 +108,11 @@
   function cssLang(l) { return 'lang-' + l; }
 
   /* ---------------- deck ---------------- */
+  function stampDeckIndexes() {
+    if (!deck || !deck.cards) return;
+    deck.cards.forEach(function (c, i) { c.deckIndex = i; });
+  }
+
   function validateDeck(data) {
     var errs = [];
     if (!data || !Array.isArray(data.cards)) errs.push('No "cards" array.');
@@ -136,6 +141,7 @@
     deck = data;
     byId = {};
     deck.cards.forEach(function (c) { byId[c.id] = c; });
+    stampDeckIndexes();
     shuffleOrder();   /* a fresh order every load; the filters still cut it */
     build = []; attempts = []; roundTotal = 0; longest = 0; bestTurn = 0;
     if (!deck.minCards) deck.minCards = 3;
@@ -214,6 +220,35 @@
       '<span class="gloss">(' + esc(c.gloss) + ')</span></span>';
   }
 
+  /* one card, drawn once: the Library and the hand show exactly the same face
+     (D W, 2026-12-17: "the cards in the rows are the same design as the library") */
+  var deckMode = 'cards';
+  try { if (localStorage.getItem('combolingo.deckmode') === '52') deckMode = '52'; } catch (e) {}
+  var SUITS = [['♠', 'spades'], ['♦', 'diamonds'], ['♥', 'hearts'], ['♣', 'clubs']];
+  var RANKS = ['A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K'];
+  function deckMark(c) {
+    if (deckMode !== '52') return '';
+    var i = c.deckIndex || 0;
+    var suit = SUITS[Math.floor(i / 13) % 4];
+    var rank = RANKS[i % 13];
+    return '<span class="pcmark ' + suit[1] + '" aria-label="' + rank + ' of ' + suit[1] + '">' + rank + suit[0] + '</span>';
+  }
+
+  function cardInner(c) {
+    return '<span class="band l"></span>' +
+      '<span class="dc-top">' +
+        (c.img ? '' : '<span class="langtag">' + flagHTML(c.lang) + c.lang + '</span>') +
+        '<span class="valuebadge">' + c.value + '</span>' +
+        deckMark(c) +
+      '</span>' +
+      (c.img || !c.art ? '' : '<span class="artwrap"><img class="cardart" src="' + esc(c.art) + '" alt="" loading="lazy"></span>') +
+      cardFace(c) +
+      (c.img ? '' : exHTML(c)) +
+      '<span class="dc-foot"><span>' + esc(ComboLingo.groupLabel(c.group).split(' ')[0].toLowerCase()) + '</span></span>' +
+      stripHTML(c) +
+      '<span class="band c"></span>';
+  }
+
   function renderRuleCodes() {
     var dl = $('rulecodes');
     var codes = deck.ruleCodes || {};
@@ -262,17 +297,7 @@
       return '<button class="deckcard lang-' + c.lang + ' cat-' + c.group + (used ? ' used' : '') + (owned ? '' : ' dim') + '" draggable="true" data-id="' + c.id + '"' + (used ? ' aria-disabled="true"' : '') +
         ' title="' + (c.img ? 'Picture card · value ' + c.value
           : esc(c.word + ' — ' + c.gloss + ' · ' + LANG_NAMES[c.lang] + ' · value ' + c.value + ' · ' + ComboLingo.groupLabel(c.group))) + '">' +
-        '<span class="band l"></span>' +
-        '<span class="dc-top">' +
-          (c.img ? '' : '<span class="langtag">' + flagHTML(c.lang) + c.lang + '</span>') +
-          '<span class="valuebadge">' + c.value + '</span>' +
-        '</span>' +
-        (c.img || !c.art ? '' : '<span class="artwrap"><img class="cardart" src="' + esc(c.art) + '" alt="" loading="lazy"></span>') +
-        cardFace(c) +
-        (c.img ? '' : exHTML(c)) +
-        '<span class="dc-foot"><span>' + esc(ComboLingo.groupLabel(c.group).split(' ')[0].toLowerCase()) + '</span></span>' +
-        stripHTML(c) +
-        '<span class="band c"></span>' +
+        cardInner(c) +
         '</button>';
     }).join('');
     $('decklist').innerHTML = html;
@@ -356,15 +381,9 @@
         var c = id ? byId[id] : null;
         if (c && build.indexOf(c.id) !== -1) { c = null; }   /* it is on the table now */
         if (!c) { slots += '<div class="slot empty"></div>'; continue; }
-        slots += '<div class="slot filled lang-' + c.lang + ' cat-' + c.group + '"' +
+        slots += '<div class="slot filled deckcard lang-' + c.lang + ' cat-' + c.group + '"' +
           ' draggable="' + (active ? 'true' : 'false') + '" data-id="' + c.id + '" data-row="' + i + '" data-slot="' + k + '">' +
-          '<span class="band l"></span>' +
-          (c.img ? '<img class="slotimg" src="' + esc(c.img) + '" alt="">'
-            : (c.art ? '<img class="slotart" src="' + esc(c.art) + '" alt="" loading="lazy">' : '')) +
-          '<span class="slotlang">' + flagHTML(c.lang) + c.lang + '</span>' +
-          '<span class="slotword">' + rubyHTML(c.word, c.sayMap) + '</span>' +
-          (c.say ? '<span class="slotsay">“' + esc(c.say) + '”</span>' : '') +
-          '<span class="band c"></span>' +
+          cardInner(c) +
           '</div>';
       }
       return '<div class="row' + (active ? ' active' : '') + (game && game.done ? ' done' : '') + '" data-row="' + i + '">' +
@@ -402,7 +421,8 @@
           if (libId) addCard(libId);
           return;
         }
-        var to = parseInt(e.target.getAttribute('data-slot'), 10);
+        var dropEl = e.target && e.target.closest ? e.target.closest('[data-slot]') : null;
+        var to = dropEl ? parseInt(dropEl.getAttribute('data-slot'), 10) : NaN;
         if (isNaN(to)) to = game.hands[row].length;
         var hand = game.hands[row];
         var from = hand.indexOf(dragId);
@@ -829,11 +849,34 @@
     build = []; render();
   });
   $('endturnBtn').addEventListener('click', endTurn);
+  var deckModeBtn = $('deckModeBtn');
+  function paintDeckModeBtn() {
+    if (!deckModeBtn) return;
+    deckModeBtn.setAttribute('aria-pressed', deckMode === '52' ? 'true' : 'false');
+    deckModeBtn.textContent = deckMode === '52' ? '52 deck · on' : '52 deck';
+  }
+  if (deckModeBtn) deckModeBtn.addEventListener('click', function () {
+    deckMode = deckMode === '52' ? 'cards' : '52';
+    try { localStorage.setItem('combolingo.deckmode', deckMode === '52' ? '52' : 'cards'); } catch (e) {}
+    paintDeckModeBtn();
+    render();
+  });
+  paintDeckModeBtn();
+
   var dealBtn = $('dealBtn');
   if (dealBtn) dealBtn.addEventListener('click', function () {
-    /* fill every row back up to seven from the pack */
+    /* D W, 2026-12-17: Deal fills the slots that are open in the four rows with
+       cards taken at random from the pack, and touches nothing already in a hand */
     if (!game) return;
-    SEATS.forEach(function (s2, i) { topUpHand(i); });
+    SEATS.forEach(function (s2, i) {
+      var hand = game.hands[i];
+      /* cards already on the table leave the hand, so their slots read as open */
+      game.hands[i] = hand.filter(function (id) { return build.indexOf(id) === -1; });
+      while (game.hands[i].length < HAND && game.pool.length) {
+        var pick = Math.floor(Math.random() * game.pool.length);
+        game.hands[i].push(game.pool.splice(pick, 1)[0]);
+      }
+    });
     render();
   });
   var newRoundBtn = $('newroundBtn');

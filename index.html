@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700&family=Nunito:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="icon" href="assets/cards/tea.png">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=20261217b">
 </head>
 <body>
 <div class="shell">
@@ -36,6 +36,8 @@
       <div class="panel-head">
         <h2 id="paneltitle">Library</h2>
         <span class="hint" id="handhint">7 of 7 cards</span>
+        <button class="btn small" id="dealBtn" type="button">Deal</button>
+        <button class="btn small" id="deckModeBtn" type="button" aria-pressed="false">52 deck</button>
       </div>
 
       <div class="filters">
@@ -68,7 +70,6 @@
       <div class="table-actions">
         <button class="btn" id="undoBtn" type="button" disabled>Undo Last</button>
         <button class="btn" id="clearBtn" type="button" disabled>Clear Table</button>
-        <button class="btn" id="dealBtn" type="button">Deal Missing Cards</button>
         <button class="btn primary" id="endturnBtn" type="button" disabled>End Turn</button>
       </div>
 
@@ -165,7 +166,7 @@
   </footer>
 </div>
 
-<script src="engine.js"></script>
-<script src="app.js"></script>
+<script src="engine.js?v=20261217b"></script>
+<script src="app.js?v=20261217b"></script>
 </body>
 </html>
