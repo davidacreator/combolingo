@@ -1,9 +1,9 @@
 {
   "name": "ComboLingo starter deck",
-  "version": 6,
+  "version": 7,
   "minCards": 3,
   "handLimit": 7,
-  "notes": "Seven languages, word + phrase + expression + picture layers. 232 cards. Text cards carry no illustration; picture-only cards carry an image instead of a word with the same strip as their word card.",
+  "notes": "Seven languages, word + phrase + expression + picture layers. 309 cards. Text cards carry no illustration; picture-only cards carry an image instead of a word with the same strip as their word card.",
   "groups": {
     "verb": {
       "label": "Verb, finite",
@@ -7586,6 +7586,870 @@
         "text": "«jeg vil gerne», sagde han.",
         "word": "jeg vil gerne"
       }
+    },
+    {
+      "id": "EN-PN1",
+      "lang": "EN",
+      "group": "connector",
+      "word": ".",
+      "gloss": "full stop",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "full stop"
+    },
+    {
+      "id": "EN-PN2",
+      "lang": "EN",
+      "group": "connector",
+      "word": ",",
+      "gloss": "comma",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "comma"
+    },
+    {
+      "id": "EN-PN3",
+      "lang": "EN",
+      "group": "connector",
+      "word": "?",
+      "gloss": "question mark",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "kwi-stion mark"
+    },
+    {
+      "id": "EN-PN4",
+      "lang": "EN",
+      "group": "connector",
+      "word": "!",
+      "gloss": "exclamation mark",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "ex-cla-MAY-shun mark"
+    },
+    {
+      "id": "ES-PN1",
+      "lang": "ES",
+      "group": "connector",
+      "word": ".",
+      "gloss": "full stop",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "PUN-toh"
+    },
+    {
+      "id": "ES-PN2",
+      "lang": "ES",
+      "group": "connector",
+      "word": ",",
+      "gloss": "comma",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "KOH-mah"
+    },
+    {
+      "id": "ES-PN3",
+      "lang": "ES",
+      "group": "connector",
+      "word": "¿",
+      "gloss": "opening question mark",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "eel a-breh eel teh-roh-GAH-syon"
+    },
+    {
+      "id": "ES-PN4",
+      "lang": "ES",
+      "group": "connector",
+      "word": "?",
+      "gloss": "question mark",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "teh-roh-GAH-syon"
+    },
+    {
+      "id": "ES-PN5",
+      "lang": "ES",
+      "group": "connector",
+      "word": "¡",
+      "gloss": "opening exclamation mark",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "eel a-breh ah-dah-mah-syon"
+    },
+    {
+      "id": "ES-PN6",
+      "lang": "ES",
+      "group": "connector",
+      "word": "!",
+      "gloss": "exclamation mark",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "ah-dah-mah-syon"
+    },
+    {
+      "id": "FR-PN1",
+      "lang": "FR",
+      "group": "connector",
+      "word": ".",
+      "gloss": "full stop",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "pwan"
+    },
+    {
+      "id": "FR-PN2",
+      "lang": "FR",
+      "group": "connector",
+      "word": ",",
+      "gloss": "comma",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "koh-MAH"
+    },
+    {
+      "id": "FR-PN3",
+      "lang": "FR",
+      "group": "connector",
+      "word": "?",
+      "gloss": "question mark",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "pwan d(euh) in-ter-oh-ga-SYON"
+    },
+    {
+      "id": "FR-PN4",
+      "lang": "FR",
+      "group": "connector",
+      "word": "!",
+      "gloss": "exclamation mark",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "pwan d(euh) ex-kla-ma-SYON"
+    },
+    {
+      "id": "FR-PN5",
+      "lang": "FR",
+      "group": "connector",
+      "word": "«",
+      "gloss": "opening quote",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "gwee-met (oh-VRAN)"
+    },
+    {
+      "id": "FR-PN6",
+      "lang": "FR",
+      "group": "connector",
+      "word": "»",
+      "gloss": "closing quote",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "gwee-met (fehr-MAN)"
+    },
+    {
+      "id": "IT-PN1",
+      "lang": "IT",
+      "group": "connector",
+      "word": ".",
+      "gloss": "full stop",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "POON-toh"
+    },
+    {
+      "id": "IT-PN2",
+      "lang": "IT",
+      "group": "connector",
+      "word": ",",
+      "gloss": "comma",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "VíRR-go-la"
+    },
+    {
+      "id": "IT-PN3",
+      "lang": "IT",
+      "group": "connector",
+      "word": "?",
+      "gloss": "question mark",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "POON-toh in-tair-roh-ga-TEE-voh"
+    },
+    {
+      "id": "IT-PN4",
+      "lang": "IT",
+      "group": "connector",
+      "word": "!",
+      "gloss": "exclamation mark",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "POON-toh es-cla-ma-TEE-voh"
+    },
+    {
+      "id": "DE-PN1",
+      "lang": "DE",
+      "group": "connector",
+      "word": ".",
+      "gloss": "full stop",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "Punkt"
+    },
+    {
+      "id": "DE-PN2",
+      "lang": "DE",
+      "group": "connector",
+      "word": ",",
+      "gloss": "comma",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "KOH-mah"
+    },
+    {
+      "id": "DE-PN3",
+      "lang": "DE",
+      "group": "connector",
+      "word": "?",
+      "gloss": "question mark",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "FRÁH-geh-tsee-khen"
+    },
+    {
+      "id": "DE-PN4",
+      "lang": "DE",
+      "group": "connector",
+      "word": "!",
+      "gloss": "exclamation mark",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "ows-ROO-fungs-tsee-khen"
+    },
+    {
+      "id": "DA-PN1",
+      "lang": "DA",
+      "group": "connector",
+      "word": ".",
+      "gloss": "full stop",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "PUNKT"
+    },
+    {
+      "id": "DA-PN2",
+      "lang": "DA",
+      "group": "connector",
+      "word": ",",
+      "gloss": "comma",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "KOM-mah"
+    },
+    {
+      "id": "DA-PN3",
+      "lang": "DA",
+      "group": "connector",
+      "word": "?",
+      "gloss": "question mark",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "SPØRGS-måls-tegn"
+    },
+    {
+      "id": "DA-PN4",
+      "lang": "DA",
+      "group": "connector",
+      "word": "!",
+      "gloss": "exclamation mark",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "oo-ROBS-tegn"
+    },
+    {
+      "id": "ZH-PN1",
+      "lang": "ZH",
+      "group": "connector",
+      "word": "。",
+      "gloss": "full stop",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "jü-hao"
+    },
+    {
+      "id": "ZH-PN2",
+      "lang": "ZH",
+      "group": "connector",
+      "word": "，",
+      "gloss": "comma",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "dou-hao"
+    },
+    {
+      "id": "ZH-PN3",
+      "lang": "ZH",
+      "group": "connector",
+      "word": "？",
+      "gloss": "question mark",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "wen-hao"
+    },
+    {
+      "id": "ZH-PN4",
+      "lang": "ZH",
+      "group": "connector",
+      "word": "！",
+      "gloss": "exclamation mark",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "tan-hao"
+    },
+    {
+      "id": "JA-PN1",
+      "lang": "JA",
+      "group": "connector",
+      "word": "。",
+      "gloss": "full stop",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "maru"
+    },
+    {
+      "id": "JA-PN2",
+      "lang": "JA",
+      "group": "connector",
+      "word": "、",
+      "gloss": "comma",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "ten"
+    },
+    {
+      "id": "JA-PN3",
+      "lang": "JA",
+      "group": "connector",
+      "word": "？",
+      "gloss": "question mark",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "kwee-mon-koo"
+    },
+    {
+      "id": "JA-PN4",
+      "lang": "JA",
+      "group": "connector",
+      "word": "！",
+      "gloss": "exclamation mark",
+      "value": 1,
+      "pronoun": "—",
+      "tense": "—",
+      "conj": "—",
+      "agreement": null,
+      "slot": {
+        "A": null,
+        "B": null
+      },
+      "context": "neutral",
+      "rule": [
+        "—"
+      ],
+      "finite": false,
+      "connectorType": "punct",
+      "punctuation": true,
+      "say": "bi-ta-ree"
     }
   ]
 }

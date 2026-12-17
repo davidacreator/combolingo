@@ -878,3 +878,91 @@ h1 em { font-weight: 500; }
 /* the word block sits centred in the free space, as a playing card's face does */
 .deckcard .wordline { margin-top: auto; }
 .deckcard .exline { margin-bottom: auto; }
+
+/* ============================================================
+   2026-12-17 — D W: "hand panel horizontal at the top, board the
+   full width of the page, round panel with all its content at the
+   bottom horizontally, the player's cards 300% bigger at poker
+   size, every card next to the other."
+   ============================================================ */
+.workbench { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+.library { position: static; }
+
+/* the hand: one horizontal shelf of poker cards straight across the top */
+.library .filters { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 10px 18px; }
+.library .langchips { flex: 0 1 auto; }
+.library .filterrow { flex: 1 1 340px; margin-top: 0; }
+.library .catlegend { flex: 1 1 100%; margin-top: 0; }
+.decklist {
+  display: flex; flex-wrap: nowrap; align-items: flex-start;
+  gap: 12px; overflow-x: auto; overflow-y: hidden;
+  max-height: none; padding: 10px 2px 12px; scrollbar-width: thin;
+}
+.deckcard { flex: 0 0 186px; width: 186px; min-height: 0; }
+.deckcard .wordline b { font-size: 23px; }
+.deckcard .say { font-size: 12px; }
+.deckcard .gloss { font-size: 14px; }
+.deckcard .exline { font-size: 12px; }
+.deckcard .dc-foot { font-size: 9px; }
+
+/* the board takes the whole width; the four hands are poker cards, all shown */
+.mat {
+  grid-template-columns: 392px minmax(0, 1fr) 392px;
+  grid-template-areas: "n n n" "w b e" "s s s";
+  gap: 12px;
+}
+.seat-n { grid-area: n; }
+.seat-s { grid-area: s; }
+.seat-w { grid-area: w; }
+.seat-e { grid-area: e; }
+.board { grid-area: b; }
+.seat { padding: 10px 12px; }
+.seatname { font-size: 14px; }
+.seatdir { font-size: 10px; }
+.seatscore { font-size: 26px; }
+.seatcards { font-size: 10px; }
+.seatfan { display: flex; flex-wrap: wrap; gap: 10px; margin: 6px 0 2px; overflow: visible; }
+.handcard { width: 180px; height: 252px; border-radius: 12px; padding: 12px 10px; gap: 3px; }
+.handcard b { font-size: 20px; line-height: 1.15; }
+.handcard .say { font-size: 12px; }
+.handcard em { font-size: 12px; }
+.handcard img { border-radius: 10px; }
+/* players 2 and 4 read down the sides in two columns of full-size cards */
+.seat-w .seatfan, .seat-e .seatfan { display: grid; grid-template-columns: repeat(2, 180px); gap: 10px; }
+.seat-w .handcard, .seat-e .handcard { width: 180px; height: 252px; justify-content: center; padding: 12px 10px; }
+.seat-w .handcard + .handcard, .seat-e .handcard + .handcard { margin-top: 0; }
+.seat-w .handcard b, .seat-e .handcard b { font-size: 20px; }
+.buildstrip { min-height: 300px; }
+.board .buildstrip { padding: 14px; }
+
+/* the round: one horizontal band under the board */
+.logpanel .roundgrid {
+  display: grid; grid-template-columns: 250px minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: 18px; align-items: start;
+}
+.roundcol { min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+.roundcol .loghead { margin: 0; }
+.roundcol .log { max-height: 300px; }
+.logpanel .legend { margin: 0; }
+
+@media (max-width: 1200px) {
+  .mat { grid-template-columns: 340px minmax(0, 1fr) 340px; }
+  .seat-w .seatfan, .seat-e .seatfan { grid-template-columns: repeat(2, 160px); }
+  .handcard, .seat-w .handcard, .seat-e .handcard { width: 160px; height: 224px; }
+  .deckcard { flex-basis: 170px; width: 170px; }
+  .logpanel .roundgrid { grid-template-columns: 220px minmax(0, 1fr) minmax(0, 1fr); }
+}
+@media (max-width: 980px) {
+  .mat { grid-template-columns: minmax(0, 1fr); grid-template-areas: "n" "w" "b" "e" "s"; }
+  .seat-w .seatfan, .seat-e .seatfan { display: flex; flex-wrap: wrap; grid-template-columns: none; }
+  .handcard, .seat-w .handcard, .seat-e .handcard { width: 126px; height: 176px; padding: 9px 7px; }
+  .handcard b, .seat-w .handcard b, .seat-e .handcard b { font-size: 15px; }
+  .handcard .say, .handcard em { font-size: 10px; }
+  .deckcard { flex: 0 0 150px; width: 150px; }
+  .deckcard .wordline b { font-size: 19px; }
+  .logpanel .roundgrid { grid-template-columns: minmax(0, 1fr); }
+}
+/* the hand stays first, the board second, the round last at every width */
+.library { order: 0; }
+.table-panel { order: 0; }
+.logpanel { order: 0; }

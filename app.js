@@ -355,7 +355,7 @@
     var strip = $('buildstrip');
     if (!build.length) {
       strip.innerHTML = '<div class="buildempty" id="buildempty"><p>Place cards here in the order they are spoken.</p>' +
-        '<p class="sub">The ledger checks the five rules the moment the table changes.</p></div>';
+        '<p class="sub">A sentence of three or more cards, or the same word in two languages for translation points.</p></div>';
       return;
     }
     strip.innerHTML = build.map(function (id, i) {
@@ -424,6 +424,7 @@
     var label = 'points this turn';
     if (!empty) {
       if (!r.legal) label = 'no legal sentence, no points';
+      else if (r.translation) label = 'translation points for ' + who;
       else if (build.length > carried && carried > 0) label = 'points for ' + who + ' — ' + carried + ' of these cards were already on the table';
       else label = 'points for ' + who;
     }
@@ -446,6 +447,10 @@
     } else if (!r.legal) {
       pills.push('<span class="pill"><b>' + bd.face + '</b> face value on the table</span>');
       pills.push('<span class="pill zero">illegal build · <b>0</b> points</span>');
+    } else if (r.translation) {
+      pills.push('<span class="pill loud"><b>' + r.score + '</b> translation point' + (r.score === 1 ? '' : 's') + '</span>');
+      pills.push('<span class="pill">“' + esc(r.translation.gloss) + '” in ' + r.translation.langs.join(', ') + '</span>');
+      pills.push('<span class="pill zero">one card per language · the cards leave the table</span>');
     } else {
       pills.push('<span class="pill"><b>' + bd.face + '</b> card points</span>');
       if (bd.bonusLangs.length) {
@@ -531,6 +536,16 @@
       return;
     }
     var cards = build.map(function (id) { return byId[id]; });
+    if (r.translation) {
+      var langsTr = r.translation.langs.map(function (l) {
+        var c = cards.filter(function (x) { return x.lang === l; })[0];
+        return (c ? esc(c.word) + ' (' + l + ')' : l);
+      });
+      el.innerHTML = '<span class="lessonhead">Translation set</span>' +
+        '<p class="one"><span class="olabel">Same meaning</span> “' + esc(r.translation.gloss) + '”</p>' +
+        '<p class="lessonnote">' + langsTr.join(' · ') + ' — a card of the same meaning in each language. A translation set scores one point for every language beyond the first, and the cards leave the table, so the next player starts a fresh sentence.</p>';
+      return;
+    }
     var one = oneLanguage(cards);
     var langs = [];
     cards.forEach(function (c) { if (langs.indexOf(c.lang) === -1) langs.push(c.lang); });
@@ -596,9 +611,11 @@
       var words = a.ids.map(function (id) { return '<b>' + esc(byId[id] ? byId[id].word : id) + '</b>'; }).join(' · ');
       var who = SEATS[a.player] ? SEATS[a.player].name : '';
       var why = a.legal
-        ? a.bd.face + ' points' + (a.bd.bonusLangs.length
-          ? ' + ' + a.bd.bonusLangs.map(function (l) { return l.lang + ' ' + l.bonus; }).join(' + ')
-          : ' · no language bonus')
+        ? (a.translation
+          ? 'translation · ' + esc(a.translation.gloss) + ' in ' + a.translation.langs.join(', ')
+          : a.bd.face + ' points' + (a.bd.bonusLangs.length
+            ? ' + ' + a.bd.bonusLangs.map(function (l) { return l.lang + ' ' + l.bonus; }).join(' + ')
+            : ' · no language bonus'))
         : a.oneLine;
       return '<div class="attempt">' +
         '<div class="attempthead"><span class="attemptno">T' + a.turn + ' · ' + esc(who) + '</span>' +
@@ -627,6 +644,7 @@
       legal: r.legal,
       score: r.legal ? r.score : 0,
       oneLine: r.oneLine || 'Legal.',
+      translation: r.translation || null,
       bd: r.breakdown
     });
     if (r.legal) {
@@ -639,6 +657,9 @@
       longest = Math.max(longest, build.length);
       pending.forEach(function (id) { game.owner[id] = player; });
       game.hands[player] = game.hands[player].filter(function (id) { return pending.indexOf(id) === -1; });
+      /* a translation set is spent when it scores: it does not stay on the
+         table for the next player to extend */
+      if (r.translation) build = [];
     } else {
       /* A broken sentence takes this player's new cards back; the table
          returns to the sentence it had before the turn. */

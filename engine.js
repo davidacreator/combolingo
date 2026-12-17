@@ -78,6 +78,30 @@
     return out;
   }
 
+
+  /* A translation set: two or more cards that carry the same meaning in
+     different languages. D W, 2026-12-17: "if they have one word in one
+     language and then the same word in another language, they can submit
+     those for the round and get a point or more." */
+  function translationSet(cards) {
+    if (!cards || cards.length < 2) return null;
+    var gloss = null;
+    var langs = [];
+    for (var i = 0; i < cards.length; i++) {
+      var c = cards[i];
+      if (!c || c.lang === 'PIC' || c.punctuation || c.img) return null;
+      var g = String(c.gloss || '').toLowerCase()
+        .replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
+      if (!g) return null;
+      if (gloss == null) gloss = g;
+      else if (g !== gloss) return null;
+      if (langs.indexOf(c.lang) !== -1) return null;   /* one card per language */
+      langs.push(c.lang);
+    }
+    if (!gloss || langs.length < 2) return null;
+    return { gloss: cards[0].gloss, langs: langs };
+  }
+
   function evaluate(cards, opts) {
     opts = opts || {};
     var minCards = opts.minCards == null ? 3 : opts.minCards;
@@ -99,6 +123,26 @@
     }
     if (cards.length < minCards) {
       v('COUNT', 'A sentence needs at least ' + minCards + ' cards; this build has ' + cards.length + '.', 0, []);
+    }
+
+    /* A set of direct translations is a legal submission on its own: one
+       point for every extra language beyond the first. */
+    var tr = translationSet(cards);
+    if (tr) {
+      var tpoints = cards.length - 1;
+      return {
+        legal: true,
+        translation: { gloss: tr.gloss, langs: tr.langs, points: tpoints },
+        score: tpoints,
+        breakdown: {
+          face: cards.reduce(function (s2, c) { return s2 + (c.value || 0); }, 0),
+          bonus: 0, bonusLangs: [], langCount: tr.langs.length, langs: tr.langs,
+          mono: false, pairCount: tpoints, translation: true
+        },
+        violations: [], clauses: [], pairs: [], primary: null,
+        oneLine: 'Translation — ' + tr.gloss + ' in ' + tr.langs.join(', '),
+        minCards: minCards, handLimit: handLimit, checks: []
+      };
     }
 
     /* Split into clauses at clause-joining connectors. Particles and time

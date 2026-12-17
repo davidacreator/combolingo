@@ -20,7 +20,7 @@
       </div>
       <div>
         <h1>ComboLingo <em>Card Ledger</em></h1>
-        <p class="tagline">Four players around one board, seven cards each. Build a sentence of three or more cards across eight languages and the ledger rules and scores it.</p>
+        <p class="tagline">Four players around one board, seven cards each. Build a sentence of three or more cards, or lay the same word in two languages for translation points — the ledger rules and scores it.</p>
       </div>
     </div>
     <div class="headtools">
@@ -114,82 +114,94 @@
         <button class="quiet" id="newroundBtn" type="button">Deal next round</button>
       </div>
 
-      <div class="roundstats">
-        <div class="bigstat"><span id="roundTotal">0</span><small>round points</small></div>
-        <div class="sidefacts">
-          <div><span id="turnCount">0</span><small>of 4 turns</small></div>
-          <div><span id="longestRun">0</span><small>best turn</small></div>
+      <div class="roundgrid">
+        <div class="roundcol">
+        <div class="roundstats">
+          <div class="bigstat"><span id="roundTotal">0</span><small>round points</small></div>
+          <div class="sidefacts">
+            <div><span id="turnCount">0</span><small>of 4 turns</small></div>
+            <div><span id="longestRun">0</span><small>best turn</small></div>
+          </div>
+        </div>
+
+        <p class="roundnote" id="roundnote" hidden></p>
+        <div class="turnpips" id="turnpips" aria-hidden="true"></div>
+
+      
+        </div>
+        <div class="roundcol">
+  <h3 class="loghead">Attempts</h3>
+        <div class="log" id="log">
+          <p class="empty" id="logempty">No turns yet. Each player places three or more cards, or a translation pair, and ends the turn.</p>
+        </div>
+
+      
+        </div>
+        <div class="roundcol legends">
+  <details class="legend">
+          <summary>How the five rules are read</summary>
+          <ol>
+            <li><b>One finite verb per clause.</b> A clause is split at a joining connector. A verb is a verb card, a phrase or a picture that carries one.</li>
+            <li><b>One frame, slots strictly increase.</b> A is subject–verb–object (English order); B is subject–object–verb (Japanese order). A word can carry a position in both frames. Connectors, particles and fixed sayings are slot-free glue.</li>
+            <li><b>Pronoun matches the conjugation.</b> A pro-drop verb may stand alone; an R1 verb may not.</li>
+            <li><b>Determiners and adjectives agree with their noun.</b> Wildcards and picture nouns satisfy anything and create no agreement.</li>
+            <li><b>One live tense per clause.</b> A time marker with another tense is a clash unless an R6 card licenses it.</li>
+          </ol>
+        </details>
+
+        <details class="legend">
+          <summary>How the points are counted</summary>
+          <ol>
+            <li><b>Card points.</b> Every card prints its value. A legal sentence scores the sum of its cards, so more cards means more points.</li>
+            <li><b>Grammar first.</b> The sentence has to pass all five rules — that is the English read of the table. Break one and it scores nothing.</li>
+            <li><b>Second-language bonus.</b> For every other language the sentence also reads in: the highest card value in that language, multiplied by the total value of that language's cards. A mixed sentence that reads in both languages collects both.</li>
+            <li><b>Picture cards.</b> No written word: the image is the card, and the strip still gives its pronoun, tense, conjugation, agreement, slot, context and rule.</li>
+          <li><b>Translations.</b> Two or more cards that say the same thing in different languages are a submission on their own: one point for every language beyond the first. They leave the table once they score; the next player starts a fresh sentence.</li>
+          <li><b>Punctuation.</b> Every language has its own punctuation cards. They float inside a clause like connectors, add their face value, and never break a frame.</li>
+          </ol>
+        </details>
+
+        <details class="legend" open>
+          <summary>Word order in each language</summary>
+          <dl class="wordorder">
+            <dt>English</dt><dd>Subject, verb, object: <i>I read a book.</i>
+              <span class="wo-en">No endings to learn; the word order carries the meaning.</span></dd>
+            <dt>Spanish</dt><dd>Subject, verb, object; adjectives after the noun: <i>Yo leo un libro pequeño.</i>
+              <span class="wo-say">YOH LEH-oh oon LEE-broh peh-KEH-nyoh</span>
+              <span class="wo-en">I read a small book.</span></dd>
+            <dt>French</dt><dd>Subject, verb, object; adjectives mostly after the noun: <i>Je lis un livre.</i>
+              <span class="wo-say">zhuh LEE uh LEEVR</span>
+              <span class="wo-en">I read a book.</span></dd>
+            <dt>Italian</dt><dd>Subject, verb, object; adjectives after the noun: <i>Io leggo un libro.</i>
+              <span class="wo-say">EE-oh LEHG-goh oon LEE-broh</span>
+              <span class="wo-en">I read a book.</span></dd>
+            <dt>German</dt><dd>The verb goes second, and last in a clause that opens with a time word: <i>Ich lese ein Buch</i> / <i>Gestern las ich ein Buch.</i>
+              <span class="wo-say">ikh LEH-zuh ine BOOKH · GESS-tern lahs ikh ine BOOKH</span>
+              <span class="wo-en">I read a book · Yesterday I read a book.</span></dd>
+            <dt>Danish</dt><dd>Subject, verb, object, like English: <i>Jeg læser en bog.</i>
+              <span class="wo-say">yay LEH-ser en boh</span>
+              <span class="wo-en">I read a book.</span></dd>
+            <dt>Chinese</dt><dd>Subject, verb, object, no verb endings: <i>我看书.</i>
+              <span class="wo-say">wǒ kàn shū (pinyin)</span>
+              <span class="wo-en">I read a book.</span></dd>
+            <dt>Japanese</dt><dd>Subject, object, verb — the verb always last, particles mark each part: <i>わたしは ほんを よみます.</i>
+              <span class="wo-say">watashi wa hon o yomimasu (romaji)</span>
+              <span class="wo-en">I read a book.</span></dd>
+          </dl>
+        </details>
+
+        <details class="legend">
+          <summary>Rule codes</summary>
+          <dl id="rulecodes"></dl>
+        </details>
         </div>
       </div>
-
-      <p class="roundnote" id="roundnote" hidden></p>
-      <div class="turnpips" id="turnpips" aria-hidden="true"></div>
-
-      <h3 class="loghead">Attempts</h3>
-      <div class="log" id="log">
-        <p class="empty" id="logempty">No turns yet. Each player places three or more cards from their hand and ends the turn.</p>
-      </div>
-
-      <details class="legend">
-        <summary>How the five rules are read</summary>
-        <ol>
-          <li><b>One finite verb per clause.</b> A clause is split at a joining connector. A verb is a verb card, a phrase or a picture that carries one.</li>
-          <li><b>One frame, slots strictly increase.</b> A is subject–verb–object (English order); B is subject–object–verb (Japanese order). A word can carry a position in both frames. Connectors, particles and fixed sayings are slot-free glue.</li>
-          <li><b>Pronoun matches the conjugation.</b> A pro-drop verb may stand alone; an R1 verb may not.</li>
-          <li><b>Determiners and adjectives agree with their noun.</b> Wildcards and picture nouns satisfy anything and create no agreement.</li>
-          <li><b>One live tense per clause.</b> A time marker with another tense is a clash unless an R6 card licenses it.</li>
-        </ol>
-      </details>
-
-      <details class="legend">
-        <summary>How the points are counted</summary>
-        <ol>
-          <li><b>Card points.</b> Every card prints its value. A legal sentence scores the sum of its cards, so more cards means more points.</li>
-          <li><b>Grammar first.</b> The sentence has to pass all five rules — that is the English read of the table. Break one and it scores nothing.</li>
-          <li><b>Second-language bonus.</b> For every other language the sentence also reads in: the highest card value in that language, multiplied by the total value of that language's cards. A mixed sentence that reads in both languages collects both.</li>
-          <li><b>Picture cards.</b> No written word: the image is the card, and the strip still gives its pronoun, tense, conjugation, agreement, slot, context and rule.</li>
-        </ol>
-      </details>
-
-      <details class="legend" open>
-        <summary>Word order in each language</summary>
-        <dl class="wordorder">
-          <dt>English</dt><dd>Subject, verb, object: <i>I read a book.</i>
-            <span class="wo-en">No endings to learn; the word order carries the meaning.</span></dd>
-          <dt>Spanish</dt><dd>Subject, verb, object; adjectives after the noun: <i>Yo leo un libro pequeño.</i>
-            <span class="wo-say">YOH LEH-oh oon LEE-broh peh-KEH-nyoh</span>
-            <span class="wo-en">I read a small book.</span></dd>
-          <dt>French</dt><dd>Subject, verb, object; adjectives mostly after the noun: <i>Je lis un livre.</i>
-            <span class="wo-say">zhuh LEE uh LEEVR</span>
-            <span class="wo-en">I read a book.</span></dd>
-          <dt>Italian</dt><dd>Subject, verb, object; adjectives after the noun: <i>Io leggo un libro.</i>
-            <span class="wo-say">EE-oh LEHG-goh oon LEE-broh</span>
-            <span class="wo-en">I read a book.</span></dd>
-          <dt>German</dt><dd>The verb goes second, and last in a clause that opens with a time word: <i>Ich lese ein Buch</i> / <i>Gestern las ich ein Buch.</i>
-            <span class="wo-say">ikh LEH-zuh ine BOOKH · GESS-tern lahs ikh ine BOOKH</span>
-            <span class="wo-en">I read a book · Yesterday I read a book.</span></dd>
-          <dt>Danish</dt><dd>Subject, verb, object, like English: <i>Jeg læser en bog.</i>
-            <span class="wo-say">yay LEH-ser en boh</span>
-            <span class="wo-en">I read a book.</span></dd>
-          <dt>Chinese</dt><dd>Subject, verb, object, no verb endings: <i>我看书.</i>
-            <span class="wo-say">wǒ kàn shū (pinyin)</span>
-            <span class="wo-en">I read a book.</span></dd>
-          <dt>Japanese</dt><dd>Subject, object, verb — the verb always last, particles mark each part: <i>わたしは ほんを よみます.</i>
-            <span class="wo-say">watashi wa hon o yomimasu (romaji)</span>
-            <span class="wo-en">I read a book.</span></dd>
-        </dl>
-      </details>
-
-      <details class="legend">
-        <summary>Rule codes</summary>
-        <dl id="rulecodes"></dl>
-      </details>
     </section>
   </main>
 
   <footer class="foot">
     <span id="deckname">ComboLingo deck</span>
-    <span>Four seats, seven cards each, one sentence per turn. A legal sentence clears its cards and passes the deal clockwise; a rejected one returns them to the hand. Colour on the left edge of a card is its category: verb, pronoun, noun, determiner or adjective, connector, phrase, expression, picture.</span>
+    <span>Four seats, seven cards each, one submission per turn — a sentence of three or more cards, or the same word in two languages. A legal sentence stays on the table for the next player to extend; a translation set clears its cards; a rejected turn returns them to the hand. Colour on the left edge of a card is its category: verb, pronoun, noun, determiner or adjective, connector, phrase, expression, picture.</span>
   </footer>
 </div>
 

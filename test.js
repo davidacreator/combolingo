@@ -48,7 +48,10 @@ const cases = [
   // picture cards
   { name: 'Picture verb in English', cards: B('EN-P2', 'EN-I1', 'EN-D1', 'EN-N2'), legal: true, score: 7, note: 'face 7, no bonus' },
   { name: 'Picture noun and verb in Chinese', cards: B('ZH-P1', 'ZH-I2', 'ZH-D1', 'ZH-I1'), legal: true, score: 15, note: 'face 9 + ZH 2x3; pictures carry no language' },
-  { name: 'Japanese picture verb, frame B', cards: B('JA-P1', 'JA-N1', 'JA-C2', 'JA-I1'), legal: true, score: 9, note: 'face 6 + JA 1x3; pictures carry no language' }
+  { name: 'Japanese picture verb, frame B', cards: B('JA-P1', 'JA-N1', 'JA-C2', 'JA-I1'), legal: true, score: 9, note: 'face 6 + JA 1x3; pictures carry no language' },
+  { name: 'Translation pair, one card per language', cards: B('ES-P1', 'FR-P1'), legal: true, score: 1, translation: true, note: 'the same word in two languages scores one point' },
+  { name: 'Two cards of one language are no translation', cards: B('ES-P1', 'ES-P2'), legal: false, field: 'COUNT' },
+  { name: 'Punctuation floats in an English clause', cards: B('EN-P1', 'EN-V1', 'EN-D1', 'EN-D2', 'EN-N1', 'EN-PN1'), legal: true, score: 9, note: 'the full stop floats and adds its face value' }
 ];
 
 // synthetic: a card with no A position forces the frame decision
@@ -61,6 +64,7 @@ cases.forEach((c, i) => {
   let ok = r.legal === c.legal;
   if (ok && c.field) ok = r.primary && r.primary.field === c.field;
   if (ok && c.score != null) ok = r.score === c.score;
+  if (ok && c.translation) ok = !!r.translation;
   if (!ok) {
     fails++;
     console.log(`FAIL ${i + 1}. ${c.name}`);
@@ -80,7 +84,8 @@ const expr = deck.cards.filter(c => c.group === 'expression');
 if (expr.length !== 34) { fails++; console.log('FAIL expression card count ' + expr.length); }
 if (expr.filter(c => c.floats).length !== 17) { fails++; console.log('FAIL floating sayings ' + expr.filter(c => c.floats).length); }
 if (deck.handLimit !== 7) { fails++; console.log('FAIL hand limit ' + deck.handLimit); }
-if (deck.cards.length !== 273) { fails++; console.log('FAIL deck size ' + deck.cards.length); }
+if (deck.cards.length !== 309) { fails++; console.log('FAIL deck size ' + deck.cards.length); }
+if (deck.cards.filter(function (c) { return c.punctuation; }).length !== 36) { fails++; console.log('FAIL punctuation cards ' + deck.cards.filter(function (c) { return c.punctuation; }).length); }
 
 console.log(fails ? `\n${fails} failing` : '\nall cases pass');
 process.exit(fails ? 1 : 0);
